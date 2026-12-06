@@ -1,0 +1,37 @@
+KST: 2026-12-07 01:21:33 +09:00
+Create new personal ~/adder_demo, only if absent; exit=0
+drwx------. 8 DM26_060 DM26_060 109 12월  7 01:23 /home/DM26_060/adder_demo
+KST: 2026-12-07 01:21:34 +09:00
+Transfer verified rtl/adder4.v; exit=0
+KST: 2026-12-07 01:21:34 +09:00
+Transfer verified tb/tb_adder4.v; exit=0
+KST: 2026-12-07 01:21:35 +09:00
+Transfer original config/2ns SDC; exit=0
+KST: 2026-12-07 01:21:36 +09:00
+Transfer phase2 scripts and expected manifests, inactive 1ns SDC; exit=0
+KST: 2026-12-07 01:21:37 +09:00
+Remote input hash and Bash syntax verification (no flow); exit=0
+rtl/adder4.v: 성공
+tb/tb_adder4.v: 성공
+orfs/config.mk: 성공
+orfs/constraint.sdc: 성공
+orfs:
+합계 8
+-rw-rw-rw-. 1 DM26_060 DM26_060 292 12월  6 21:27 config.mk
+-rw-rw-rw-. 1 DM26_060 DM26_060 454 12월  6 21:27 constraint.sdc
+
+rtl:
+합계 4
+-rw-rw-rw-. 1 DM26_060 DM26_060 573 12월  7 01:08 adder4.v
+
+scripts:
+합계 20
+-rw-rw-rw-. 1 DM26_060 DM26_060  454 12월  7 01:18 constraint_1p0.sdc
+-rw-rw-rw-. 1 DM26_060 DM26_060  327 12월  7 01:21 expected_clk_1p0.sha256
+-rw-rw-rw-. 1 DM26_060 DM26_060  327 12월  7 01:21 expected_clk_2p0.sha256
+-rw-rw-rw-. 1 DM26_060 DM26_060 3506 12월  7 01:21 server_flow.sh
+-rw-rw-rw-. 1 DM26_060 DM26_060 1398 12월  7 01:20 server_functional.sh
+
+tb:
+합계 4
+-rw-rw-rw-. 1 DM26_060 DM26_060 1155 12월  7 01:08 tb_adder4.v

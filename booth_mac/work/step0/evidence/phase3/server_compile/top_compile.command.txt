@@ -1,0 +1,1 @@
+iverilog -g2005 -Wall -s booth_mac_seq -o /home/DM26_060/booth_mac/evidence/phase3/rtl_check.vvp rtl/adder.v rtl/booth_enc.v rtl/booth_mac_seq.v

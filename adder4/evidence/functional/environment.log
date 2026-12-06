@@ -1,0 +1,9 @@
+Functional execution: WSL Ubuntu-22.04 / local Windows workspace
+Course server SSH: connection timed out; server run NOT RUN
+Work directory: /mnt/c/Users/super/DigitalMicroelectronics_Project3/adder4
+Package: iverilog_11.0-1.1_amd64.deb
+Package SHA-256: 56B2B91E23F51C571B8CF43EF2DF3A137A1BF4B6BCBFF0FA3463B5B89403A852
+Downloaded via Ubuntu jammy/universe apt-get download; dpkg-deb -x to TEMP; no package installation.
+Icarus compiler: /mnt/c/Users/super/AppData/Local/Temp/p3-iverilog-20261207/extracted/usr/bin/iverilog
+Icarus runtime: /mnt/c/Users/super/AppData/Local/Temp/p3-iverilog-20261207/extracted/usr/bin/vvp
+Ivl path: /mnt/c/Users/super/AppData/Local/Temp/p3-iverilog-20261207/extracted/usr/lib/x86_64-linux-gnu/ivl

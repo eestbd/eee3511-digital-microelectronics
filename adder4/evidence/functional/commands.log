@@ -1,0 +1,9 @@
+wsl -d Ubuntu-22.04 --cd /mnt/c/Users/super/DigitalMicroelectronics_Project3/adder4 -- /mnt/c/Users/super/AppData/Local/Temp/p3-iverilog-20261207/extracted/usr/bin/iverilog -B /mnt/c/Users/super/AppData/Local/Temp/p3-iverilog-20261207/extracted/usr/lib/x86_64-linux-gnu/ivl -g2005 -s adder4 -tnull rtl/adder4.v
+exit=0
+
+wsl -d Ubuntu-22.04 --cd /mnt/c/Users/super/DigitalMicroelectronics_Project3/adder4 -- /mnt/c/Users/super/AppData/Local/Temp/p3-iverilog-20261207/extracted/usr/bin/iverilog -B /mnt/c/Users/super/AppData/Local/Temp/p3-iverilog-20261207/extracted/usr/lib/x86_64-linux-gnu/ivl -g2005 -s tb_adder4 -o sim/tb_adder4.vvp tb/tb_adder4.v rtl/adder4.v
+exit=0
+
+wsl -d Ubuntu-22.04 --cd /mnt/c/Users/super/DigitalMicroelectronics_Project3/adder4 -- /mnt/c/Users/super/AppData/Local/Temp/p3-iverilog-20261207/extracted/usr/bin/vvp -M /mnt/c/Users/super/AppData/Local/Temp/p3-iverilog-20261207/extracted/usr/lib/x86_64-linux-gnu/ivl -n sim/tb_adder4.vvp
+exit=0
+

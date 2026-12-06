@@ -1,0 +1,25 @@
+KST: 2026-12-07 01:52:43 +09:00
+Create new personal ~/booth_mac only if absent, mode700; exit=0
+drwx------. 7 DM26_060 DM26_060 94 12월  7 01:55 /home/DM26_060/booth_mac
+KST: 2026-12-07 01:52:44 +09:00
+Transfer only new Step0 RTL work copy; exit=0
+KST: 2026-12-07 01:52:44 +09:00
+Transfer untouched starter TB copy; exit=0
+KST: 2026-12-07 01:52:45 +09:00
+Transfer unchanged starter orfs/seq config and SDC; exit=0
+KST: 2026-12-07 01:52:46 +09:00
+Transfer unchanged README and compile-only evidence script; exit=0
+KST: 2026-12-07 01:52:46 +09:00
+Transfer compiler script and expected source manifest; exit=0
+KST: 2026-12-07 01:52:47 +09:00
+Verify uploaded files byte hashes and script syntax, no simulation; exit=0
+README.md: 성공
+rtl/adder.v: 성공
+rtl/booth_enc.v: 성공
+rtl/booth_mac_seq.v: 성공
+tb/tb_booth_mac.v: 성공
+orfs/seq/config.mk: 성공
+orfs/seq/constraint.sdc: 성공
+drwx------. 7 DM26_060 DM26_060 115 12월  7 01:55 /home/DM26_060/booth_mac
+drwx------. 2 DM26_060 DM26_060  57 12월  7 01:55 /home/DM26_060/booth_mac/orfs/seq
+drwx------. 2 DM26_060 DM26_060  79 12월  7 01:55 /home/DM26_060/booth_mac/rtl

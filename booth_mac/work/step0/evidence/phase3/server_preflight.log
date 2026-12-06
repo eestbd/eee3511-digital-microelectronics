@@ -1,0 +1,21 @@
+KST: 2026-12-07 01:50:21 +09:00
+SSH exit: 0
+Command: id -un; pwd; echo OWN_PROCESSES; ps -u $(id -u) -o pid,ppid,stat,comm; echo PART2_DIR; if test -e ~/booth_mac; then ls -ld ~/booth_mac; else echo BOOTH_MAC_ABSENT; fi; echo STARTER_ZIP; if test -f ~/booth_mac_skeleton.zip; then ls -l ~/booth_mac_skeleton.zip; unzip -l ~/booth_mac_skeleton.zip; else echo STARTER_ZIP_ABSENT; fi; export PATH=$PATH:/opt/oss-cad-suite/bin; echo TOOLS; command -v iverilog vvp; iverilog -V 2>&1 | head -n 1; echo SPACE; df -h ~
+DM26_060
+/home/DM26_060
+OWN_PROCESSES
+   PID   PPID STAT COMMAND
+ 70109  70097 S    sshd
+ 70113  70109 Ss   bash
+ 70134  70113 R    ps
+PART2_DIR
+BOOTH_MAC_ABSENT
+STARTER_ZIP
+STARTER_ZIP_ABSENT
+TOOLS
+/opt/oss-cad-suite/bin/iverilog
+/opt/oss-cad-suite/bin/vvp
+Icarus Verilog version 13.0 (devel) (s20221226-533-g676b36e45)
+SPACE
+Filesystem                   Size  Used Avail Use% Mounted on
+/dev/mapper/vg_home-lv_home   30T  991G   29T   4% /home

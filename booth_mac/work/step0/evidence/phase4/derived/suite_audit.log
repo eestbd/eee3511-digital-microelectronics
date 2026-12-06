@@ -1,0 +1,79 @@
+PHASE 4 STEP 0 RUN_01 - INDEPENDENT RAW-LOG AUDIT: PASS
+Scope: downloaded raw log/manifest inspection only; no re-simulation, RTL/TB modifications or ORFS. VCD edge-level verification separately audited.
+Integrity: 36/36 SHA-256 manifest entries matched. All 6 compile/simulation exit=0 and tee_exit=0. Runner exit=0. Three compile logs empty. VCD nonempty (21856 bytes).
+Unit: checked all 8 unique Booth patterns with independent signed recoding formula; all 20 adder actual and expected outputs equal Python arbitrary-precision a+b+cin split at W32/W41. Three named L p174 examples each width.
+UNIT PLAN ENCODER=8 RCA32=10 RCA41=10 TOTAL=28
+UNIT COUNTS ENCODER=8 RCA32=10 RCA41=10
+UNIT SUMMARY PLANNED=28 EXECUTED=28 PASS=28 FAIL=0 TIMEOUT=0
+UNIT SUITE PASS
+Full: all 8 planned group counts matched actual and expected counts, each group passed; all 39 LITERAL actual=expected. Signed saturation boundary values also independently checked. Planned/actual arithmetic for 34045 assertions = 30907+4+39+3083+3+8+1.
+PLAN MODE=0 FULL_ASSERTIONS=34045 WAVE_ASSERTIONS=31 RANDOM_N=2000 SEED=13579bdf
+COVERAGE T-01 REQUESTS=10/10 COMPLETED=10/10 OBSERVED=10/10 OP_PASS=10/10 ABORTS=0/0 EDGES=100/100 LITERALS=10/10 ASYNC=0/0 LATENCY=10/10
+GROUP T-01 PASS
+COVERAGE T-02 REQUESTS=31/31 COMPLETED=31/31 OBSERVED=31/31 OP_PASS=31/31 ABORTS=0/0 EDGES=310/310 LITERALS=10/10 ASYNC=0/0 LATENCY=31/31
+GROUP T-02 PASS
+COVERAGE T-03 REQUESTS=514/514 COMPLETED=514/514 OBSERVED=514/514 OP_PASS=514/514 ABORTS=0/0 EDGES=5140/5140 LITERALS=3/3 ASYNC=0/0 LATENCY=514/514
+GROUP T-03 PASS
+COVERAGE T-04 REQUESTS=515/515 COMPLETED=515/515 OBSERVED=515/515 OP_PASS=515/515 ABORTS=0/0 EDGES=5150/5150 LITERALS=3/3 ASYNC=0/0 LATENCY=515/515
+GROUP T-04 PASS
+COVERAGE T-06 REQUESTS=5/5 COMPLETED=5/5 OBSERVED=5/5 OP_PASS=5/5 ABORTS=0/0 EDGES=52/52 LITERALS=5/5 ASYNC=0/0 LATENCY=5/5
+GROUP T-06 PASS
+COVERAGE T-07 REQUESTS=2/2 COMPLETED=2/2 OBSERVED=2/2 OP_PASS=2/2 ABORTS=0/0 EDGES=32/32 LITERALS=2/2 ASYNC=0/0 LATENCY=2/2
+GROUP T-07 PASS
+COVERAGE T-08 REQUESTS=8/8 COMPLETED=6/6 OBSERVED=6/6 OP_PASS=6/6 ABORTS=2/2 EDGES=109/109 LITERALS=6/6 ASYNC=3/3 LATENCY=6/6
+GROUP T-08 PASS
+COVERAGE T-05 REQUESTS=2000/2000 COMPLETED=2000/2000 OBSERVED=2000/2000 OP_PASS=2000/2000 ABORTS=0/0 EDGES=20012/20012 LITERALS=0/0 ASYNC=0/0 LATENCY=2000/2000
+GROUP T-05 PASS
+Saturation: independently checked six decimal literal values against 40-bit bounds (and pre-crossing value).
+LITERAL T-03 positive before crossing actual=548682072064 expected=548682072064 PASS
+LITERAL T-03 positive clamp MAX40 actual=549755813887 expected=549755813887 PASS
+LITERAL T-03 positive recovery MAX40-1 actual=549755813886 expected=549755813886 PASS
+LITERAL T-04 negative exact MIN40 actual=-549755813888 expected=-549755813888 PASS
+LITERAL T-04 negative crossing clamp actual=-549755813888 expected=-549755813888 PASS
+LITERAL T-04 negative recovery MIN40+1 actual=-549755813887 expected=-549755813887 PASS
+Random: 2000 requests, opcode counts and four sign-pair counts separately sum to 2000. Zero random operand count=0; directed zero case exists in T-02.
+RANDOM START seed=13579bdf requests=2000
+RANDOM END initial_seed=13579bdf final_seed=c1ca7cef count=2000 MUL=475 MAC=520 MSUB=540 CLR=465 sign00=496 sign01=486 sign10=517 sign11=501 zero=0
+Protocol: all 5 named T-06 actual transactions E9-E0=90 ns, four named E0-to-next-E0 intervals=100 ns, out_valid=1. T-07 busy poison and no phantom request passed. All operation latencies in aggregate matched. T-08 reset sampled 1 ns after assertion Result=0 and out_valid=0; aborts after E3 and E8; each state 12 idle samples and recovery Result=6.
+PROTOCOL T-06 op=11 A=0 B=0 E0_ns=107035 E9_ns=107125 latency_ns=90 Result=0 out_valid=1
+PROTOCOL B2B T-06 previous_E0_ns=107035 next_E0_ns=107135 interval_ns=100
+PROTOCOL T-06 op=00 A=3 B=27 E0_ns=107135 E9_ns=107225 latency_ns=90 Result=81 out_valid=1
+PROTOCOL B2B T-06 previous_E0_ns=107135 next_E0_ns=107235 interval_ns=100
+PROTOCOL T-06 op=01 A=2 B=5 E0_ns=107235 E9_ns=107325 latency_ns=90 Result=91 out_valid=1
+PROTOCOL B2B T-06 previous_E0_ns=107235 next_E0_ns=107335 interval_ns=100
+PROTOCOL T-06 op=10 A=2 B=3 E0_ns=107335 E9_ns=107425 latency_ns=90 Result=85 out_valid=1
+PROTOCOL B2B T-06 previous_E0_ns=107335 next_E0_ns=107435 interval_ns=100
+PROTOCOL T-06 op=11 A=-32768 B=32767 E0_ns=107435 E9_ns=107525 latency_ns=90 Result=0 out_valid=1
+EXTRA T-06 four exact 10T intervals including sustained valid E0..E10 PASS
+EXTRA T-07 poisoned E1..E9 and no phantom request PASS
+RESET T-08 IDLE prior_golden=81 assert_ns=107961 async_sample_ns=107962 Result=0 out_valid=0
+RESET T-08 IDLE 12 idle samples after release completed
+LITERAL T-08 IDLE recovery actual=6 expected=6 PASS
+ABORT T-08 after_E3 op=01 A=100 B=100 held=56
+RESET T-08 CALC prior_golden=56 assert_ns=108321 async_sample_ns=108322 Result=0 out_valid=0
+RESET T-08 CALC 12 idle samples after release completed
+LITERAL T-08 CALC recovery actual=6 expected=6 PASS
+ABORT T-08 after_E8 op=10 A=-8 B=9 held=42
+RESET T-08 DONE prior_golden=42 assert_ns=108731 async_sample_ns=108732 Result=0 out_valid=0
+RESET T-08 DONE 12 idle samples after release completed
+LITERAL T-08 DONE recovery actual=6 expected=6 PASS
+TOTAL REQUESTS=3085 COMPLETED=3083 OBSERVED=3083 OP_PASS=3083 ABORTED=2
+CHECK COUNTS EDGES=30907 ASYNC=4 LITERALS=39 LATENCY=3083 EXTRA=3 GROUPS=8
+PROTOCOL COUNTS B2B=3076 BUSY_POISON=18
+ASSERTIONS PLANNED=34045 EXECUTED=34045
+PASS 34045  FAIL 0  TIMEOUT 0
+FULL SUITE PASS
+Wave-mode: both named transactions E9-E0=90 ns; one exact 100 ns acceptance interval; 31 assertions (24+1+2+2+1+0+1).
+PROTOCOL T-06 op=00 A=3 B=27 E0_ns=25 E9_ns=115 latency_ns=90 Result=81 out_valid=1
+LITERAL T-06 lecture MUL 3x27 actual=81 expected=81 PASS
+PROTOCOL B2B T-06 previous_E0_ns=25 next_E0_ns=125 interval_ns=100
+PROTOCOL T-06 op=01 A=2 B=5 E0_ns=125 E9_ns=215 latency_ns=90 Result=91 out_valid=1
+LITERAL T-06 next MAC at E10 actual=91 expected=91 PASS
+EXTRA T-06 exact one back-to-back acceptance PASS
+TOTAL REQUESTS=2 COMPLETED=2 OBSERVED=2 OP_PASS=2 ABORTED=0
+CHECK COUNTS EDGES=24 ASYNC=1 LITERALS=2 LATENCY=2 EXTRA=1 GROUPS=0
+PROTOCOL COUNTS B2B=1 BUSY_POISON=0
+ASSERTIONS PLANNED=31 EXECUTED=31
+PASS 31  FAIL 0  TIMEOUT 0
+WAVE SUITE PASS
+END OF AUDIT - PASS

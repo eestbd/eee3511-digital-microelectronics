@@ -1,0 +1,50 @@
+KST: 2026-12-07 01:54:45 +09:00
+SSH exit: 0
+Command: cd ~/booth_mac && sha256sum -c scripts/expected_work_inputs.sha256 && echo OWN_PROCESSES && ps -u $(id -u) -o pid,ppid,stat,comm && echo PART2_FILES && find . -type f && echo PART1_NATIVE_CHECK && cd ~/adder_demo && sha256sum orfs/results/nangate45/adder4/clk_2p0/6_final.gds orfs/reports/nangate45/adder4/clk_2p0/6_finish.rpt orfs/results/nangate45/adder4/clk_1p0/6_final.gds orfs/reports/nangate45/adder4/clk_1p0/6_finish.rpt
+README.md: 성공
+rtl/adder.v: 성공
+rtl/booth_enc.v: 성공
+rtl/booth_mac_seq.v: 성공
+tb/tb_booth_mac.v: 성공
+orfs/seq/config.mk: 성공
+orfs/seq/constraint.sdc: 성공
+OWN_PROCESSES
+   PID   PPID STAT COMMAND
+ 75705  75691 S    sshd
+ 75709  75705 Ss   bash
+ 75727  75709 R    ps
+PART2_FILES
+./rtl/adder.v
+./rtl/booth_enc.v
+./rtl/booth_mac_seq.v
+./tb/tb_booth_mac.v
+./orfs/seq/config.mk
+./orfs/seq/constraint.sdc
+./evidence/phase3/tools.log
+./evidence/phase3/iverilog_version.log
+./evidence/phase3/source_check.log
+./evidence/phase3/rtl_snapshot/adder.v
+./evidence/phase3/rtl_snapshot/booth_enc.v
+./evidence/phase3/rtl_snapshot/booth_mac_seq.v
+./evidence/phase3/encoder_elaboration.command.txt
+./evidence/phase3/encoder_elaboration.log
+./evidence/phase3/encoder_elaboration.exit.txt
+./evidence/phase3/adder32_elaboration.command.txt
+./evidence/phase3/adder32_elaboration.log
+./evidence/phase3/adder32_elaboration.exit.txt
+./evidence/phase3/adder41_elaboration.command.txt
+./evidence/phase3/adder41_elaboration.log
+./evidence/phase3/adder41_elaboration.exit.txt
+./evidence/phase3/top_compile.command.txt
+./evidence/phase3/top_compile.log
+./evidence/phase3/rtl_check.vvp
+./evidence/phase3/top_compile.exit.txt
+./evidence/phase3/evidence.sha256
+./scripts/server_rtl_elaborate.sh
+./scripts/expected_work_inputs.sha256
+./README.md
+PART1_NATIVE_CHECK
+efa5dcb96379c26fa369a099bfd1c9ae383fc74cceaa30f78b1eee28594ab920  orfs/results/nangate45/adder4/clk_2p0/6_final.gds
+99dc3d7a44df4b6475452b9c723f903feda7d69228e30cfe2342278d90f47eac  orfs/reports/nangate45/adder4/clk_2p0/6_finish.rpt
+0e7607e6d87636bf9c51215076642fb56aec35d8884319441d273192d00c2c25  orfs/results/nangate45/adder4/clk_1p0/6_final.gds
+f16b12b349c1ba7ea5bc889da46d2da1c1190f2577b911f6d0a7d5e24e007b0b  orfs/reports/nangate45/adder4/clk_1p0/6_finish.rpt

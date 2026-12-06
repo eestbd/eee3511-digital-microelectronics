@@ -1,0 +1,18 @@
+KST: 2026-12-07 01:29:41 +09:00
+SSH exit: 0
+Command: cd ~/adder_demo && echo FINAL_OWN_PROCESSES && ps -u $(id -u) -o pid,ppid,stat,comm && echo BOTH_NATIVE_ORIGINALS && sha256sum orfs/results/nangate45/adder4/clk_2p0/6_final.gds orfs/reports/nangate45/adder4/clk_2p0/6_finish.rpt orfs/results/nangate45/adder4/clk_1p0/6_final.gds orfs/reports/nangate45/adder4/clk_1p0/6_finish.rpt && echo FROZEN_SDC_PERIODS && grep -n clk_period evidence/clk_2p0/inputs/constraint.sdc evidence/clk_1p0/inputs/constraint.sdc
+FINAL_OWN_PROCESSES
+   PID   PPID STAT COMMAND
+ 50826  50821 S    sshd
+ 50830  50826 Ss   bash
+ 50847  50830 R    ps
+BOTH_NATIVE_ORIGINALS
+efa5dcb96379c26fa369a099bfd1c9ae383fc74cceaa30f78b1eee28594ab920  orfs/results/nangate45/adder4/clk_2p0/6_final.gds
+99dc3d7a44df4b6475452b9c723f903feda7d69228e30cfe2342278d90f47eac  orfs/reports/nangate45/adder4/clk_2p0/6_finish.rpt
+0e7607e6d87636bf9c51215076642fb56aec35d8884319441d273192d00c2c25  orfs/results/nangate45/adder4/clk_1p0/6_final.gds
+f16b12b349c1ba7ea5bc889da46d2da1c1190f2577b911f6d0a7d5e24e007b0b  orfs/reports/nangate45/adder4/clk_1p0/6_finish.rpt
+FROZEN_SDC_PERIODS
+evidence/clk_2p0/inputs/constraint.sdc:3:set clk_period 2.0         ;# ns  <- change only this value
+evidence/clk_2p0/inputs/constraint.sdc:6:  -period $clk_period [get_ports clk]
+evidence/clk_1p0/inputs/constraint.sdc:3:set clk_period 1.0         ;# ns  <- change only this value
+evidence/clk_1p0/inputs/constraint.sdc:6:  -period $clk_period [get_ports clk]

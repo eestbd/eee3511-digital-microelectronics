@@ -1,0 +1,3 @@
+variant,gds_sha256,top_cell,dbu_um,layers,top_bbox_um,top_instance_count,dffr_count,detail_cell,detail_cell_bbox_um,detail_view_bbox_um
+clk_2p0,efa5dcb96379c26fa369a099bfd1c9ae383fc74cceaa30f78b1eee28594ab920,adder4,0.0001,22,"(0,0;100,100)",1666,13,DFFR_X1,"(31.995,50.285;36.025,51.915)","(29.495,47.785;38.525,54.415)"
+clk_1p0,0e7607e6d87636bf9c51215076642fb56aec35d8884319441d273192d00c2c25,adder4,0.0001,22,"(0,0;100,100)",1666,13,DFFR_X1,"(31.995,50.285;36.025,51.915)","(29.495,47.785;38.525,54.415)"

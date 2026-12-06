@@ -1,0 +1,7 @@
+README.md: 성공
+rtl/adder.v: 성공
+rtl/booth_enc.v: 성공
+rtl/booth_mac_seq.v: 성공
+tb/tb_booth_mac.v: 성공
+orfs/seq/config.mk: 성공
+orfs/seq/constraint.sdc: 성공

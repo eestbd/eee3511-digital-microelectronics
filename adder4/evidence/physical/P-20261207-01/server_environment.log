@@ -1,0 +1,34 @@
+KST: 2026-12-07 01:19:31 +09:00
+Command: id -un; pwd; echo OWN_PROCESSES; ps -u $(id -u) -o pid,ppid,stat,comm; echo PLATFORM_AND_ENV; ls -ld /home/OpenROAD-flow-scripts/env.sh /home/OpenROAD-flow-scripts/flow/platforms/nangate45 /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib; export PATH=$PATH:/opt/oss-cad-suite/bin; source /home/OpenROAD-flow-scripts/env.sh; echo TOOLS; command -v iverilog vvp openroad yosys klayout make; echo VERSIONS; iverilog -V 2>&1 | head -n 1; vvp -V 2>&1 | head -n 1; openroad -version; yosys -V; klayout -v; make --version | head -n 1; echo STORAGE; df -h ~; echo WORKDIR; if test -e ~/adder_demo; then echo ADDER_DEMO_EXISTS; else echo ADDER_DEMO_ABSENT; fi
+SSH exit: 0
+DM26_060
+/home/DM26_060
+OWN_PROCESSES
+   PID   PPID STAT COMMAND
+ 38454  38449 S    sshd
+ 38464  38454 Ss   bash
+ 38482  38464 R    ps
+PLATFORM_AND_ENV
+-rwxr-xr-x. 1 root root  829  9월  5  2025 /home/OpenROAD-flow-scripts/env.sh
+drwxr-xr-x. 7 root root 4096  9월  5  2025 /home/OpenROAD-flow-scripts/flow/platforms/nangate45
+drwxr-xr-x. 2 root root 4096  9월  5  2025 /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib
+OPENROAD: /home/OpenROAD-flow-scripts/tools/OpenROAD
+TOOLS
+/opt/oss-cad-suite/bin/iverilog
+/opt/oss-cad-suite/bin/vvp
+/home/OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+/home/OpenROAD-flow-scripts/tools/install/yosys/bin/yosys
+/usr/bin/klayout
+/usr/bin/make
+VERSIONS
+Icarus Verilog version 13.0 (devel) (s20221226-533-g676b36e45)
+Icarus Verilog runtime version 13.0 (devel) (s20221226-533-g676b36e45)
+v2.0-24135-gb57dad1 
+Yosys 0.57 (git sha1 3aca86049, g++ 11.2.1 -fPIC -O3)
+KLayout 0.30.4
+GNU Make 3.82
+STORAGE
+Filesystem                   Size  Used Avail Use% Mounted on
+/dev/mapper/vg_home-lv_home   30T  991G   29T   4% /home
+WORKDIR
+ADDER_DEMO_ABSENT

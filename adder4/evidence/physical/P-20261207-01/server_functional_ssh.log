@@ -1,0 +1,16 @@
+KST: 2026-12-07 01:21:56 +09:00
+Command: bash ~/adder_demo/scripts/server_functional.sh
+SSH exit: 0
+rtl/adder4.v: 성공
+tb/tb_adder4.v: 성공
+orfs/config.mk: 성공
+orfs/constraint.sdc: 성공
+VCD info: dumpfile sim/adder4.vcd opened for output.
+PASS: 3 + 5 = 8
+PASS: 15 + 15 = 30
+ALL TESTS PASSED
+tb/tb_adder4.v:40: $finish called at 46000 (1ps)
+PASS: 3 + 5 = 8
+PASS: 15 + 15 = 30
+ALL TESTS PASSED
+SERVER FUNCTIONAL PASS

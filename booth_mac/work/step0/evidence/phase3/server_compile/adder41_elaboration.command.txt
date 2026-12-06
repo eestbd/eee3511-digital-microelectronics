@@ -1,0 +1,1 @@
+iverilog -g2005 -Wall -s adder -P adder.W=41 -tnull rtl/adder.v

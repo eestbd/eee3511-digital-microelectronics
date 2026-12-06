@@ -1,0 +1,1 @@
+iverilog -g2005 -Wall -s booth_enc -tnull rtl/booth_enc.v

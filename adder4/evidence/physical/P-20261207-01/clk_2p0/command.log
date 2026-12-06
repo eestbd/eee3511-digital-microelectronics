@@ -1,0 +1,2 @@
+cwd=/home/DM26_060/adder_demo/orfs
+nice -n 19 make --file=/home/OpenROAD-flow-scripts/flow/Makefile DESIGN_CONFIG=/home/DM26_060/adder_demo/orfs/config.mk WORK_HOME=/home/DM26_060/adder_demo/orfs FLOW_VARIANT=clk_2p0 NUM_CORES=2

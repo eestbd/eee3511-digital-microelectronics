@@ -1,0 +1,19 @@
+DM26_060
+/home/DM26_060
+   PID   PPID STAT COMMAND
+ 85359  85355 S    sshd
+ 85363  85359 Ss   bash
+ 85381  85363 R    ps
+README.md: 성공
+rtl/adder.v: 성공
+rtl/booth_enc.v: 성공
+rtl/booth_mac_seq.v: 성공
+tb/tb_booth_mac.v: 성공
+orfs/seq/config.mk: 성공
+orfs/seq/constraint.sdc: 성공
+/opt/oss-cad-suite/bin/iverilog
+/opt/oss-cad-suite/bin/vvp
+Icarus Verilog version 13.0 (devel) (s20221226-533-g676b36e45)
+drwx------. 7 DM26_060 DM26_060 115 12월  7 01:55 /home/DM26_060/booth_mac
+drwx------. 3 DM26_060 DM26_060 28 12월  7 01:55 /home/DM26_060/booth_mac/evidence
+SSH_EXIT=0

@@ -1,0 +1,10 @@
+--- planned_inputs/clk_2p0/constraint.sdc
++++ planned_inputs/clk_1p0/constraint.sdc
+@@ -1,6 +1,6 @@
+ current_design adder4
+ 
+-set clk_period 2.0         ;# ns  <- change only this value
++set clk_period 1.0         ;# ns  <- change only this value
+ 
+ create_clock -name core_clock \
+   -period $clk_period [get_ports clk]

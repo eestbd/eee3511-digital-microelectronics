@@ -1,0 +1,6 @@
+KLayout Python 0.30.4-1
+Wheel: klayout-0.30.4.post1-cp312-cp312-win_amd64.whl
+SHA256: 255d29a2d595512db52eca0254775c0ce9ae5749171abe13e51d44d0400a9263
+Isolated TEMP extraction, no system install; visualization only. Native GDS and original reports unchanged.
+Timing figures are faithful text renders of actual global report sections plus exact JSON values.
+GDS images are KLayout headless pixel exports from actual native GDS, with title/source outside the rendered geometry.

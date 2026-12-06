@@ -1,0 +1,1470 @@
+KST start: 2026-12-07 01:25:27 +09:00
+Remote command: bash ~/adder_demo/scripts/server_flow.sh clk_1p0
+ALL TESTS PASSED
+   PID   PPID STAT COMMAND
+ 45948  45937 S    sshd
+ 45952  45948 Ss   bash
+ 45969  45952 R    ps
+ 45970  45952 S    tee
+make exit = 0
+--- orfs/constraint.sdc	2026-12-06 21:27:12.000000000 +0900
++++ scripts/constraint_1p0.sdc	2026-12-07 01:18:07.000000000 +0900
+@@ -1,6 +1,6 @@
+ current_design adder4
+ 
+-set clk_period 2.0         ;# ns  <- change only this value
++set clk_period 1.0         ;# ns  <- change only this value
+ 
+ create_clock -name core_clock \
+   -period $clk_period [get_ports clk]
+rtl/adder4.v: 성공
+tb/tb_adder4.v: 성공
+orfs/config.mk: 성공
+orfs/constraint.sdc: 성공
+3ba4754232c1abadd33e6944d0676c535d465def70bcffc4bd0adf6e2b73b6fa  /home/DM26_060/adder_demo/evidence/clk_1p0/inputs/adder4.v
+df62d7f46d5bb14fac4356a5a721260432bd96a5a5afca50667d28af4779df86  /home/DM26_060/adder_demo/evidence/clk_1p0/inputs/config.mk
+3f12675c15fe498a319f2319cdbbcb67cb196700c84889d4ac8ee89920cbbcb1  /home/DM26_060/adder_demo/evidence/clk_1p0/inputs/constraint.sdc
+616daf6968b6dbbb0e09d024dfd1492160d01b34983e048291a2ef5d18f88c70  /home/DM26_060/adder_demo/evidence/clk_1p0/inputs/tb_adder4.v
+3:set clk_period 1.0         ;# ns  <- change only this value
+OPENROAD: /home/OpenROAD-flow-scripts/tools/OpenROAD
+/usr/bin/python3 /home/OpenROAD-flow-scripts/flow/util/preprocessLib.py -i /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib -o /home/DM26_060/adder_demo/orfs/objects/nangate45/adder4/clk_1p0/lib/NangateOpenCellLibrary_typical.lib
+Opening file for replace: /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Commented 0 lines containing "original_pin"
+Replaced malformed functions 0
+Replaced capacitive_load_unit 0
+Writing replaced file: /home/DM26_060/adder_demo/orfs/objects/nangate45/adder4/clk_1p0/lib/NangateOpenCellLibrary_typical.lib
+mkdir -p /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/
+echo 1.0 > /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/clock_period.txt
+/home/OpenROAD-flow-scripts/flow/scripts/synth.sh /home/OpenROAD-flow-scripts/flow/scripts/synth_canonicalize.tcl /home/DM26_060/adder_demo/orfs/logs/nangate45/adder4/clk_1p0/1_1_yosys_canonicalize.log
+Using ABC speed script.
+Extracting clock period from SDC file: /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/clock_period.txt
+Setting clock period to 1.0
+1. Executing Liberty frontend: /home/DM26_060/adder_demo/orfs/objects/nangate45/adder4/clk_1p0/lib/NangateOpenCellLibrary_typical.lib
+2. Executing Liberty frontend: /home/DM26_060/adder_demo/orfs/objects/nangate45/adder4/clk_1p0/lib/NangateOpenCellLibrary_typical.lib
+3. Executing Verilog-2005 frontend: /home/DM26_060/adder_demo/rtl/adder4.v
+4. Executing Verilog-2005 frontend: /home/OpenROAD-flow-scripts/flow/platforms/nangate45/cells_clkgate.v
+5. Executing HIERARCHY pass (managing design hierarchy).
+6. Executing AST frontend in derive mode using pre-parsed AST for module `\adder4'.
+6.1. Analyzing design hierarchy..
+6.2. Analyzing design hierarchy..
+7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Warning: Ignoring module adder4 because it contains processes (run 'proc' command first).
+8. Executing RTLIL backend.
+Warnings: 1 unique messages, 1 total
+End of script. Logfile hash: 91741a2377, CPU: user 0.20s system 0.02s, MEM: 27.79 MB peak
+Yosys 0.57 (git sha1 3aca86049, g++ 11.2.1 -fPIC -O3)
+Time spent: 90% 4x read_liberty (0 sec), 3% 4x read_verilog (0 sec), ...
+Elapsed time: 0:00.38[h:]min:sec. CPU time: user 0.34 sys 0.04 (99%). Peak memory: 28984KB.
+/home/OpenROAD-flow-scripts/flow/scripts/synth.sh /home/OpenROAD-flow-scripts/flow/scripts/synth.tcl /home/DM26_060/adder_demo/orfs/logs/nangate45/adder4/clk_1p0/1_2_yosys.log
+Using ABC speed script.
+Extracting clock period from SDC file: /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/clock_period.txt
+Setting clock period to 1.0
+1. Executing RTLIL frontend.
+2. Executing HIERARCHY pass (managing design hierarchy).
+2.1. Analyzing design hierarchy..
+2.2. Analyzing design hierarchy..
+3. Executing SYNTH pass.
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+3.1.1. Analyzing design hierarchy..
+3.1.2. Analyzing design hierarchy..
+3.2. Executing PROC pass (convert processes to netlists).
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+3.3. Executing FLATTEN pass (flatten design).
+3.4. Executing OPT_EXPR pass (perform const folding).
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.6. Executing CHECK pass (checking for obvious problems).
+3.7. Executing OPT pass (performing simple optimizations).
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+3.7.9. Finished OPT passes. (There is nothing left to do.)
+3.8. Executing FSM pass (extract and optimize FSM).
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+3.9. Executing OPT pass (performing simple optimizations).
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+3.9.9. Finished OPT passes. (There is nothing left to do.)
+3.10. Executing WREDUCE pass (reducing word size of cells).
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+3.14. Executing SHARE pass (SAT-based resource sharing).
+3.15. Executing OPT pass (performing simple optimizations).
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+3.15.9. Finished OPT passes. (There is nothing left to do.)
+3.16. Executing MEMORY pass.
+3.16.1. Executing OPT_MEM pass (optimize memories).
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+4. Executing SYNTH pass.
+4.1. Executing OPT pass (performing simple optimizations).
+4.1.1. Executing OPT_EXPR pass (perform const folding).
+4.1.2. Executing OPT_MERGE pass (detect identical cells).
+4.1.3. Executing OPT_DFF pass (perform DFF optimizations).
+4.1.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+4.1.5. Finished fast OPT passes.
+4.2. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+4.3. Executing OPT pass (performing simple optimizations).
+4.3.1. Executing OPT_EXPR pass (perform const folding).
+4.3.2. Executing OPT_MERGE pass (detect identical cells).
+4.3.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+4.3.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+4.3.5. Executing OPT_MERGE pass (detect identical cells).
+4.3.6. Executing OPT_SHARE pass.
+4.3.7. Executing OPT_DFF pass (perform DFF optimizations).
+4.3.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+4.3.9. Executing OPT_EXPR pass (perform const folding).
+4.3.10. Finished OPT passes. (There is nothing left to do.)
+4.4. Executing TECHMAP pass (map to technology primitives).
+4.4.1. Executing Verilog-2005 frontend: /usr/local/bin/../share/yosys/techmap.v
+4.4.2. Executing Verilog-2005 frontend: /home/OpenROAD-flow-scripts/flow/platforms/common/lcu_kogge_stone.v
+4.4.3. Continuing TECHMAP pass.
+4.5. Executing OPT pass (performing simple optimizations).
+4.5.1. Executing OPT_EXPR pass (perform const folding).
+4.5.2. Executing OPT_MERGE pass (detect identical cells).
+4.5.3. Executing OPT_DFF pass (perform DFF optimizations).
+4.5.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+4.5.5. Finished fast OPT passes.
+4.6. Executing ABC pass (technology mapping using ABC).
+4.6.1. Extracting gate netlist of module `\adder4' to `<abc-temp-dir>/input.blif'..
+4.7. Executing OPT pass (performing simple optimizations).
+4.7.1. Executing OPT_EXPR pass (perform const folding).
+4.7.2. Executing OPT_MERGE pass (detect identical cells).
+4.7.3. Executing OPT_DFF pass (perform DFF optimizations).
+4.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+4.7.5. Finished fast OPT passes.
+4.8. Executing HIERARCHY pass (managing design hierarchy).
+4.8.1. Analyzing design hierarchy..
+4.8.2. Analyzing design hierarchy..
+4.9. Printing statistics.
+4.10. Executing CHECK pass (checking for obvious problems).
+5. Executing OPT pass (performing simple optimizations).
+5.1. Executing OPT_EXPR pass (perform const folding).
+5.2. Executing OPT_MERGE pass (detect identical cells).
+5.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+5.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+5.5. Executing OPT_MERGE pass (detect identical cells).
+5.6. Executing OPT_DFF pass (perform DFF optimizations).
+5.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+5.8. Executing OPT_EXPR pass (perform const folding).
+5.9. Finished OPT passes. (There is nothing left to do.)
+6. Executing EXTRACT_FA pass (find and extract full/half adders).
+7. Executing TECHMAP pass (map to technology primitives).
+7.1. Executing Verilog-2005 frontend: /home/OpenROAD-flow-scripts/flow/platforms/nangate45/cells_adders.v
+7.2. Continuing TECHMAP pass.
+8. Executing TECHMAP pass (map to technology primitives).
+8.1. Executing Verilog-2005 frontend: /usr/local/bin/../share/yosys/techmap.v
+8.2. Continuing TECHMAP pass.
+9. Executing OPT pass (performing simple optimizations).
+9.1. Executing OPT_EXPR pass (perform const folding).
+9.2. Executing OPT_MERGE pass (detect identical cells).
+9.3. Executing OPT_DFF pass (perform DFF optimizations).
+9.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+9.5. Finished fast OPT passes.
+10. Executing TECHMAP pass (map to technology primitives).
+10.1. Executing Verilog-2005 frontend: /home/OpenROAD-flow-scripts/flow/platforms/nangate45/cells_latch.v
+10.2. Continuing TECHMAP pass.
+11. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+11.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+12. Executing OPT pass (performing simple optimizations).
+12.1. Executing OPT_EXPR pass (perform const folding).
+12.2. Executing OPT_MERGE pass (detect identical cells).
+12.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+12.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+12.5. Executing OPT_MERGE pass (detect identical cells).
+12.6. Executing OPT_DFF pass (perform DFF optimizations).
+12.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+12.8. Executing OPT_EXPR pass (perform const folding).
+12.9. Finished OPT passes. (There is nothing left to do.)
+13. Executing SETUNDEF pass (replace undef values with defined constants).
+abc -script /home/OpenROAD-flow-scripts/flow/scripts/abc_speed.script -liberty /home/DM26_060/adder_demo/orfs/objects/nangate45/adder4/clk_1p0/lib/NangateOpenCellLibrary_typical.lib -constr /home/DM26_060/adder_demo/orfs/objects/nangate45/adder4/clk_1p0/abc.constr -dont_use TAPCELL_X1 -dont_use FILLCELL_X1 -dont_use AOI211_X1 -dont_use OAI211_X1 -D 1.0
+14. Executing ABC pass (technology mapping using ABC).
+14.1. Extracting gate netlist of module `\adder4' to `<abc-temp-dir>/input.blif'..
+14.1.1. Executing ABC.
+14.1.2. Re-integrating ABC results.
+15. Executing SPLITNETS pass (splitting up multi-bit signals).
+16. Executing OPT_CLEAN pass (remove unused cells and wires).
+17. Executing HILOMAP pass (mapping to constant drivers).
+18. Executing INSBUF pass (insert buffer cells for connected wires).
+19. Executing CHECK pass (checking for obvious problems).
+20. Printing statistics.
+21. Executing CHECK pass (checking for obvious problems).
+22. Executing Verilog backend.
+22.1. Executing BMUXMAP pass.
+22.2. Executing DEMUXMAP pass.
+exec cp /home/DM26_060/adder_demo/orfs/constraint.sdc /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/1_synth.sdc
+End of script. Logfile hash: d655b2b215, CPU: user 0.52s system 0.04s, MEM: 31.25 MB peak
+Yosys 0.57 (git sha1 3aca86049, g++ 11.2.1 -fPIC -O3)
+Time spent: 40% 2x abc (0 sec), 12% 2x stat (0 sec), ...
+Elapsed time: 0:01.15[h:]min:sec. CPU time: user 1.04 sys 0.11 (100%). Peak memory: 32140KB.
+mkdir -p /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0 /home/DM26_060/adder_demo/orfs/logs/nangate45/adder4/clk_1p0 /home/DM26_060/adder_demo/orfs/reports/nangate45/adder4/clk_1p0
+cp /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/1_2_yosys.v /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/1_synth.v
+OpenROAD v2.0-24135-gb57dad1 
+Features included (+) or not (-): +GPU -GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+mkdir -p /home/DM26_060/adder_demo/orfs/objects/nangate45/adder4/clk_1p0
+/home/OpenROAD-flow-scripts/flow/scripts/flow.sh 2_1_floorplan floorplan
+Running floorplan.tcl, stage 2_1_floorplan
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+[INFO ODB-0227] LEF file: /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.tech.lef, created 22 layers, 27 vias
+[INFO ODB-0227] LEF file: /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef, created 135 library cells
+link_design adder4
+
+==========================================================================
+Floorplan check_setup
+--------------------------------------------------------------------------
+Warning: There is 1 input port missing set_input_delay.
+number instances in verilog is 26
+[WARNING IFP-0028] Core area lower left (10.000, 10.000) snapped to (10.070, 11.200).
+[INFO IFP-0001] Added 56 rows of 420 site FreePDK45_38x28_10R_NP_162NW_34O.
+source /home/OpenROAD-flow-scripts/flow/platforms/nangate45/make_tracks.tcl
+source /home/OpenROAD-flow-scripts/flow/platforms/nangate45/fastroute.tcl
+Repair tie lo fanout...
+Repair tie hi fanout...
+repair_timing -setup -verbose -setup_margin 0 -sequence unbuffer,sizeup,swap,buffer,vt_swap -repair_tns 100 -skip_last_gasp
+[WARNING EST-0027] no estimated parasitics. Using wire load models.
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove 
+[INFO RSZ-0098] No setup violations found
+Default units for flow
+ time 1ns
+ capacitance 1fF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1nW
+ distance 1um
+Report metrics stage 2, floorplan final...
+
+==========================================================================
+floorplan final report_design_area
+--------------------------------------------------------------------------
+Design area 95 u^2 2% utilization.
+Elapsed time: 0:00.75[h:]min:sec. CPU time: user 0.63 sys 0.13 (101%). Peak memory: 86924KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+2_1_floorplan                      0             84 3039e14950114752be96
+/home/OpenROAD-flow-scripts/flow/scripts/flow.sh 2_2_floorplan_macro macro_place
+Running macro_place.tcl, stage 2_2_floorplan_macro
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/2_1_floorplan.odb
+No macros found: Skipping macro_placement
+Elapsed time: 0:00.66[h:]min:sec. CPU time: user 0.58 sys 0.05 (97%). Peak memory: 63676KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+2_2_floorplan_macro                0             62 3039e14950114752be96
+/home/OpenROAD-flow-scripts/flow/scripts/flow.sh 2_3_floorplan_tapcell tapcell
+Running tapcell.tcl, stage 2_3_floorplan_tapcell
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/2_2_floorplan_macro.odb
+[INFO TAP-0004] Inserted 112 endcaps.
+[INFO TAP-0005] Inserted 0 tapcells.
+Elapsed time: 0:00.64[h:]min:sec. CPU time: user 0.59 sys 0.05 (100%). Peak memory: 63896KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+2_3_floorplan_tapcell              0             62 3471d9a4e994ae1c0919
+/home/OpenROAD-flow-scripts/flow/scripts/flow.sh 2_4_floorplan_pdn pdn
+Running pdn.tcl, stage 2_4_floorplan_pdn
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/2_3_floorplan_tapcell.odb
+[INFO PDN-0001] Inserting grid: grid
+Elapsed time: 0:00.66[h:]min:sec. CPU time: user 0.61 sys 0.05 (100%). Peak memory: 65288KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+2_4_floorplan_pdn                  0             63 6d1a04df23725d717fcd
+cp /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/2_4_floorplan_pdn.odb /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/2_floorplan.odb
+cp /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/2_1_floorplan.sdc /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/2_floorplan.sdc
+/home/OpenROAD-flow-scripts/flow/scripts/flow.sh 3_1_place_gp_skip_io global_place_skip_io
+Running global_place_skip_io.tcl, stage 3_1_place_gp_skip_io
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/2_floorplan.odb
+global_placement -skip_io -density 0.3 -pad_left 0 -pad_right 0
+[INFO GPL-0005] Execute conjugate gradient initial placement.
+[INFO GPL-0002] DBU: 2000
+[INFO GPL-0003] SiteSize: (  0.190  1.400 ) um
+[INFO GPL-0004] CoreBBox: ( 10.070 11.200 ) ( 89.870 89.600 ) um
+[INFO GPL-0006] Number of instances:               138
+[INFO GPL-0007] Movable instances:                  26
+[INFO GPL-0008] Fixed instances:                   112
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                     54
+[INFO GPL-0011] Number of pins:                    113
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 100.000 100.000 ) um
+[INFO GPL-0013] Core BBox: ( 10.070 11.200 ) ( 89.870 89.600 ) um
+[INFO GPL-0016] Core area:                    6256.320 um^2
+[INFO GPL-0017] Fixed instances area:           29.792 um^2
+[INFO GPL-0018] Movable instances area:         94.696 um^2
+[INFO GPL-0019] Utilization:                     1.521 %
+[INFO GPL-0020] Standard cells area:            94.696 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0023] Placement target density:       0.3000
+[INFO GPL-0024] Movable insts average area:      3.642 um^2
+[INFO GPL-0025] Ideal bin area:                 12.141 um^2
+[INFO GPL-0026] Ideal bin count:                   515
+[INFO GPL-0027] Total bin area:               6256.320 um^2
+[INFO GPL-0028] Bin count (X, Y):          16 ,     16
+[INFO GPL-0029] Bin size (W * H):       4.987 *  4.900 um
+[INFO GPL-0030] Number of bins:                    256
+[INFO GPL-0007] Execute nesterov global placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.6902 |  4.101500e+01 |   +0.00% |  3.67e-14 |      
+       10 |   0.6878 |  2.340450e+01 |  -42.94% |  5.97e-14 |      
+       20 |   0.6882 |  2.348250e+01 |   +0.33% |  9.73e-14 |      
+       30 |   0.6882 |  2.347650e+01 |   -0.03% |  1.59e-13 |      
+       40 |   0.6882 |  2.346750e+01 |   -0.04% |  2.58e-13 |      
+       50 |   0.6882 |  2.347050e+01 |   +0.01% |  4.21e-13 |      
+       60 |   0.6882 |  2.347200e+01 |   +0.01% |  6.85e-13 |      
+       70 |   0.6883 |  2.348000e+01 |   +0.03% |  1.12e-12 |      
+       80 |   0.6883 |  2.351850e+01 |   +0.16% |  1.82e-12 |      
+       90 |   0.6884 |  2.364750e+01 |   +0.55% |  2.96e-12 |      
+      100 |   0.6886 |  2.393300e+01 |   +1.21% |  4.82e-12 |      
+      110 |   0.6888 |  2.449900e+01 |   +2.36% |  7.86e-12 |      
+      120 |   0.6890 |  2.539650e+01 |   +3.66% |  1.28e-11 |      
+      130 |   0.6888 |  2.665250e+01 |   +4.95% |  2.08e-11 |      
+      140 |   0.6866 |  2.818300e+01 |   +5.74% |  3.40e-11 |      
+      150 |   0.6805 |  2.894600e+01 |   +2.71% |  5.53e-11 |      
+      160 |   0.6693 |  2.728650e+01 |   -5.73% |  9.01e-11 |      
+      170 |   0.6577 |  2.541150e+01 |   -6.87% |  1.47e-10 |      
+      180 |   0.6515 |  2.804800e+01 |  +10.38% |  2.39e-10 |      
+      190 |   0.6549 |  2.585150e+01 |   -7.83% |  3.89e-10 |      
+      200 |   0.6613 |  2.713950e+01 |   +4.98% |  6.34e-10 |      
+      210 |   0.6556 |  2.661400e+01 |   -1.94% |  1.03e-09 |      
+      220 |   0.6483 |  2.593200e+01 |   -2.56% |  1.68e-09 |      
+      230 |   0.6408 |  2.541250e+01 |   -2.00% |  2.74e-09 |      
+      240 |   0.6231 |  2.770550e+01 |   +9.02% |  4.46e-09 |      
+      250 |   0.5863 |  3.426350e+01 |  +23.67% |  7.27e-09 |      
+      260 |   0.5421 |  4.395150e+01 |  +28.27% |  1.18e-08 |      
+      270 |   0.4653 |  6.607250e+01 |  +50.33% |  1.93e-08 |      
+      280 |   0.4095 |  7.760600e+01 |  +17.46% |  3.14e-08 |      
+      290 |   0.3561 |  8.541050e+01 |  +10.06% |  5.12e-08 |      
+      300 |   0.3151 |  9.317450e+01 |   +9.09% |  7.77e-08 |      
+      310 |   0.2665 |  9.748650e+01 |   +4.63% |  1.15e-07 |      
+      320 |   0.2155 |  1.038955e+02 |   +6.57% |  1.69e-07 |      
+      330 |   0.1894 |  1.099940e+02 |   +5.87% |  2.49e-07 |      
+      340 |   0.1664 |  1.158015e+02 |   +5.28% |  3.66e-07 |      
+      350 |   0.1297 |  1.188115e+02 |   +2.60% |  5.39e-07 |      
+      360 |   0.1164 |  1.236915e+02 |   +4.11% |  7.94e-07 |      
+      369 |   0.0973 |  1.301885e+02 |          |  1.17e-06 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 369
+[INFO GPL-1002] Placed Cell Area               94.6960
+[INFO GPL-1003] Available Free Area          6226.5280
+[INFO GPL-1004] Minimum Feasible Density        0.0200 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.0169
+[INFO GPL-1008]     - For 80% usage of free space: 0.0190
+[INFO GPL-1009]     - For 50% usage of free space: 0.0304
+[INFO GPL-1014] Final placement area: 94.70 (+0.00%)
+Elapsed time: 0:00.72[h:]min:sec. CPU time: user 0.74 sys 0.05 (109%). Peak memory: 64776KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+3_1_place_gp_skip_io               0             63 640532e9a2e61846dd82
+/home/OpenROAD-flow-scripts/flow/scripts/flow.sh 3_2_place_iop io_placement
+Running io_placement.tcl, stage 3_2_place_iop
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/3_1_place_gp_skip_io.odb
+place_pins -hor_layers metal5 -ver_layers metal6
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 700
+[INFO PPL-0002] Number of I/O             15
+[INFO PPL-0003] Number of I/O w/sink      15
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 688.52 um.
+Elapsed time: 0:00.66[h:]min:sec. CPU time: user 0.60 sys 0.06 (99%). Peak memory: 64384KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+3_2_place_iop                      0             62 c4302c2ef298b0a72353
+/home/OpenROAD-flow-scripts/flow/scripts/flow.sh 3_3_place_gp global_place
+Running global_place.tcl, stage 3_3_place_gp
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/3_2_place_iop.odb
+[INFO RSZ-0026] Removed 0 buffers.
+Perform port buffering...
+[INFO RSZ-0027] Inserted 9 BUF_X1 input buffers.
+[INFO RSZ-0028] Inserted 5 BUF_X1 output buffers.
+global_placement -density 0.3 -pad_left 0 -pad_right 0 -routability_driven -timing_driven
+[INFO GPL-0005] Execute conjugate gradient initial placement.
+[INFO GPL-0002] DBU: 2000
+[INFO GPL-0003] SiteSize: (  0.190  1.400 ) um
+[INFO GPL-0004] CoreBBox: ( 10.070 11.200 ) ( 89.870 89.600 ) um
+[INFO GPL-0006] Number of instances:               152
+[INFO GPL-0007] Movable instances:                  40
+[INFO GPL-0008] Fixed instances:                   112
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                     68
+[INFO GPL-0011] Number of pins:                    156
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 100.000 100.000 ) um
+[INFO GPL-0013] Core BBox: ( 10.070 11.200 ) ( 89.870 89.600 ) um
+[INFO GPL-0016] Core area:                    6256.320 um^2
+[INFO GPL-0017] Fixed instances area:           29.792 um^2
+[INFO GPL-0018] Movable instances area:        105.868 um^2
+[INFO GPL-0019] Utilization:                     1.700 %
+[INFO GPL-0020] Standard cells area:           105.868 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00000009 HPWL: 2113238
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00000006 HPWL: 2058975
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00000010 HPWL: 2039077
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00000009 HPWL: 2033918
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00000007 HPWL: 2026951
+[INFO GPL-0023] Placement target density:       0.3000
+[INFO GPL-0024] Movable insts average area:      2.647 um^2
+[INFO GPL-0025] Ideal bin area:                  8.822 um^2
+[INFO GPL-0026] Ideal bin count:                   709
+[INFO GPL-0027] Total bin area:               6256.320 um^2
+[INFO GPL-0028] Bin count (X, Y):          16 ,     16
+[INFO GPL-0029] Bin size (W * H):       4.987 *  4.900 um
+[INFO GPL-0030] Number of bins:                    256
+[INFO GPL-0007] Execute nesterov global placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.3650 |  7.591785e+02 |   +0.00% |  4.81e-13 |      
+[INFO GPL-0100] Timing-driven iteration 1/2, virtual: false.
+[INFO GPL-0101]    Iter: 1, overflow: 0.365, keep resizer changes at: 1, HPWL: 1518357
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |        68
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |        58
+        5 |     +0.0% |       0 |        0 |        53
+       10 |     +0.0% |       0 |        0 |        48
+       15 |     +0.0% |       0 |        0 |        43
+       20 |     +0.0% |       0 |        0 |        38
+       25 |     +0.0% |       0 |        0 |        33
+       30 |     +0.0% |       0 |        0 |        28
+       35 |     +0.0% |       0 |        0 |        23
+       40 |     +0.0% |       0 |        0 |        18
+       45 |     +0.0% |       0 |        0 |        13
+       50 |     +0.0% |       0 |        0 |         8
+       55 |     +0.0% |       0 |        0 |         3
+    final |     +0.0% |       0 |        0 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack 6.64e-10
+[INFO GPL-0107] Timing-driven: repair_design delta area: 0.000 um^2 (+0.00%)
+[INFO GPL-0108] Timing-driven: repair_design, gpl cells created: 0 (+0.00%)
+[INFO GPL-0110] Timing-driven: new target density: 0.3
+[INFO GPL-0038] Routability snapshot saved at iter = 0
+[INFO GPL-0040] Routability iteration: 1
+[INFO GPL-0041] Total routing overflow: 0.0000
+[INFO GPL-0042] Number of overflowed tiles: 0 (0.00%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 0.5635
+[INFO GPL-0044] Average top 1.0% routing congestion: 0.5406
+[INFO GPL-0045] Average top 2.0% routing congestion: 0.5150
+[INFO GPL-0046] Average top 5.0% routing congestion: 0.4894
+[INFO GPL-0047] Routability iteration weighted routing congestion: 0.5520
+[INFO GPL-0050] Weighted routing congestion is lower than target routing congestion(1.0100), end routability optimization.
+[INFO GPL-0090] Routability finished. Target routing congestion achieved succesfully.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+       10 |   0.2019 |  7.568915e+02 |   -0.30% |  7.24e-13 |      
+       20 |   0.2236 |  7.559085e+02 |   -0.13% |  1.07e-12 |      
+       30 |   0.2273 |  7.578745e+02 |   +0.26% |  1.57e-12 |      
+[INFO GPL-0100] Timing-driven iteration 2/2, virtual: false.
+[INFO GPL-0101]    Iter: 39, overflow: 0.194, keep resizer changes at: 1, HPWL: 1514568
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |        68
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |        58
+        5 |     +0.0% |       0 |        0 |        53
+       10 |     +0.0% |       0 |        0 |        48
+       15 |     +0.0% |       0 |        0 |        43
+       20 |     +0.0% |       0 |        0 |        38
+       25 |     +0.0% |       0 |        0 |        33
+       30 |     +0.0% |       0 |        0 |        28
+       35 |     +0.0% |       0 |        0 |        23
+       40 |     +0.0% |       0 |        0 |        18
+       45 |     +0.0% |       0 |        0 |        13
+       50 |     +0.0% |       0 |        0 |         8
+       55 |     +0.0% |       0 |        0 |         3
+    final |     +0.0% |       0 |        0 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack 6.66e-10
+[INFO GPL-0107] Timing-driven: repair_design delta area: 0.000 um^2 (+0.00%)
+[INFO GPL-0108] Timing-driven: repair_design, gpl cells created: 0 (+0.00%)
+[INFO GPL-0110] Timing-driven: new target density: 0.3
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+       40 |   0.1902 |  7.567600e+02 |   -0.15% |  2.31e-12 |      
+       50 |   0.1944 |  7.540320e+02 |   -0.36% |  3.41e-12 |      
+       60 |   0.2267 |  7.531900e+02 |   -0.11% |  5.02e-12 |      
+       70 |   0.2041 |  7.532760e+02 |   +0.01% |  7.40e-12 |      
+       80 |   0.1791 |  7.514205e+02 |   -0.25% |  1.09e-11 |      
+       90 |   0.2241 |  7.501235e+02 |   -0.17% |  1.60e-11 |      
+      100 |   0.2388 |  7.492340e+02 |   -0.12% |  2.36e-11 |      
+      110 |   0.2043 |  7.479590e+02 |   -0.17% |  3.48e-11 |      
+      120 |   0.2482 |  7.464050e+02 |   -0.21% |  5.13e-11 |      
+      130 |   0.2498 |  7.490930e+02 |   +0.36% |  7.56e-11 |      
+      140 |   0.1919 |  7.484300e+02 |   -0.09% |  1.11e-10 |      
+      150 |   0.2491 |  7.476440e+02 |   -0.11% |  1.64e-10 |      
+      160 |   0.2408 |  7.519695e+02 |   +0.58% |  2.42e-10 |      
+      170 |   0.1514 |  7.496475e+02 |   -0.31% |  3.56e-10 |      
+      180 |   0.2463 |  7.489910e+02 |   -0.09% |  5.24e-10 |      
+      190 |   0.2434 |  7.556240e+02 |   +0.89% |  7.72e-10 |      
+      200 |   0.1137 |  7.521395e+02 |   -0.46% |  1.14e-09 |      
+      210 |   0.1860 |  7.487295e+02 |   -0.45% |  1.68e-09 |      
+      220 |   0.2857 |  7.544115e+02 |   +0.76% |  2.47e-09 |      
+      230 |   0.1457 |  7.519465e+02 |   -0.33% |  3.64e-09 |      
+      240 |   0.1467 |  7.520080e+02 |   +0.01% |  5.36e-09 |      
+      250 |   0.2982 |  7.587545e+02 |   +0.90% |  7.89e-09 |      
+      260 |   0.1713 |  7.531385e+02 |   -0.74% |  1.16e-08 |      
+      264 |   0.0989 |  7.517375e+02 |          |  1.41e-08 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 264
+[INFO GPL-1003] Routability mode iteration count: 2
+[INFO GPL-1005] Routability final weighted congestion: 0.5481
+[INFO GPL-1002] Placed Cell Area              105.8680
+[INFO GPL-1003] Available Free Area          6226.5280
+[INFO GPL-1004] Minimum Feasible Density        0.0200 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.0189
+[INFO GPL-1008]     - For 80% usage of free space: 0.0213
+[INFO GPL-1009]     - For 50% usage of free space: 0.0340
+[INFO GPL-1011] Original area (um^2): 105.87
+[INFO GPL-1012] Total routability artificial inflation: 0.00 (+0.00%)
+[INFO GPL-1013] Total timing-driven delta area: 0.00 (+0.00%)
+[INFO GPL-1014] Final placement area: 105.87 (+0.00%)
+Report metrics stage 3, global place...
+
+==========================================================================
+global place report_design_area
+--------------------------------------------------------------------------
+Design area 106 u^2 2% utilization.
+Elapsed time: 0:00.88[h:]min:sec. CPU time: user 0.87 sys 0.15 (115%). Peak memory: 181156KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+3_3_place_gp                       0            176 09fee328ea4e88c9ac99
+/home/OpenROAD-flow-scripts/flow/scripts/flow.sh 3_4_place_resized resize
+Running resize.tcl, stage 3_4_place_resized
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/3_3_place_gp.odb
+Perform buffer insertion and gate resizing...
+repair_design -verbose
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |        68
+       10 |     +0.0% |       0 |       0 |             0 |        58
+       20 |     +0.0% |       0 |       0 |             0 |        48
+       30 |     +0.0% |       0 |       0 |             0 |        38
+       40 |     +0.0% |       0 |       0 |             0 |        28
+       50 |     +0.0% |       0 |       0 |             0 |        18
+       60 |     +0.0% |       0 |       0 |             0 |         8
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+Floating nets: 
+Report metrics stage 3, resizer...
+
+==========================================================================
+resizer report_design_area
+--------------------------------------------------------------------------
+Design area 106 u^2 2% utilization.
+Instance count before 152, after 152
+Pin count before 141, after 141
+Elapsed time: 0:00.74[h:]min:sec. CPU time: user 0.63 sys 0.13 (103%). Peak memory: 85608KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+3_4_place_resized                  0             83 09fee328ea4e88c9ac99
+/home/OpenROAD-flow-scripts/flow/scripts/flow.sh 3_5_place_dp detail_place
+Running detail_place.tcl, stage 3_5_place_dp
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/3_4_place_resized.odb
+Placement Analysis
+---------------------------------
+total displacement         29.7 u
+average displacement        0.2 u
+max displacement            2.7 u
+original HPWL             751.9 u
+legalized HPWL            772.2 u
+delta HPWL                    3 %
+
+Detailed placement improvement.
+[INFO DPL-0401] Setting random seed to 1.
+[INFO DPL-0402] Setting maximum displacement 5 1 to 14000 2800 units.
+[INFO DPL-0320] Collected 127 fixed cells.
+[INFO DPL-0318] Collected 40 single height cells.
+[INFO DPL-0321] Collected 0 wide cells.
+[INFO DPL-0322] Image (20140, 22400) - (179740, 179200)
+[INFO DPL-0310] Assigned 40 cells into segments.  Movement in X-direction is 0.000000, movement in Y-direction is 0.000000.
+[INFO DPL-0313] Found 0 cells in wrong regions.
+[INFO DPL-0315] Found 0 row alignment problems.
+[INFO DPL-0314] Found 0 site alignment problems.
+[INFO DPL-0311] Found 0 overlaps between adjacent cells.
+[INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+[INFO DPL-0303] Running algorithm for independent set matching.
+[INFO DPL-0300] Set matching objective is wirelength.
+[INFO DPL-0301] Pass   1 of matching; objective is 1.542220e+06.
+[INFO DPL-0302] End of matching; objective is 1.542220e+06, improvement is 0.00 percent.
+[INFO DPL-0303] Running algorithm for global swaps.
+[INFO DPL-0306] Pass   1 of global swaps; hpwl is 1.514660e+06.
+[INFO DPL-0306] Pass   2 of global swaps; hpwl is 1.514500e+06.
+[INFO DPL-0307] End of global swaps; objective is 1.514500e+06, improvement is 1.80 percent.
+[INFO DPL-0303] Running algorithm for vertical swaps.
+[INFO DPL-0308] Pass   1 of vertical swaps; hpwl is 1.514500e+06.
+[INFO DPL-0309] End of vertical swaps; objective is 1.514500e+06, improvement is 0.00 percent.
+[INFO DPL-0303] Running algorithm for reordering.
+[INFO DPL-0304] Pass   1 of reordering; objective is 1.514500e+06.
+[INFO DPL-0305] End of reordering; objective is 1.514500e+06, improvement is 0.00 percent.
+[INFO DPL-0303] Running algorithm for random improvement.
+[INFO DPL-0324] Random improver is using displacement generator.
+[INFO DPL-0325] Random improver is using hpwl objective.
+[INFO DPL-0326] Random improver cost string is (a).
+[INFO DPL-0332] End of pass, Generator displacement called 800 times.
+[INFO DPL-0335] Generator displacement, Cumulative attempts 800, swaps 34, moves   376 since last reset.
+[INFO DPL-0333] End of pass, Objective hpwl, Initial cost 1.514500e+06, Scratch cost 1.513190e+06, Incremental cost 1.513190e+06, Mismatch? N
+[INFO DPL-0338] End of pass, Total cost is 1.513190e+06.
+[INFO DPL-0327] Pass   1 of random improver; improvement in cost is 0.09 percent.
+[INFO DPL-0328] End of random improver; improvement is 0.086497 percent.
+[INFO DPL-0380] Cell flipping.
+[INFO DPL-0382] Changed 0 cell orientations for row compatibility.
+[INFO DPL-0383] Performed 6 cell flips.
+[INFO DPL-0384] End of flipping; objective is 1.498595e+06, improvement is 0.96 percent.
+[INFO DPL-0313] Found 0 cells in wrong regions.
+[INFO DPL-0315] Found 0 row alignment problems.
+[INFO DPL-0314] Found 0 site alignment problems.
+[INFO DPL-0311] Found 0 overlaps between adjacent cells.
+[INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+Detailed Improvement Results
+------------------------------------------
+Original HPWL              772.2 u (     551.3,      221.0)
+Final HPWL                 749.9 u (     537.8,      212.1)
+Delta HPWL                  -2.9 % (      -2.4,       -4.0)
+
+[INFO FLW-0012] Placement violations .
+Report metrics stage 3, detailed place...
+
+==========================================================================
+detailed place report_design_area
+--------------------------------------------------------------------------
+Design area 106 u^2 2% utilization.
+Elapsed time: 0:00.74[h:]min:sec. CPU time: user 0.67 sys 0.09 (103%). Peak memory: 68288KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+3_5_place_dp                       0             66 93c17f7832fe5e9f2cb0
+cp /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/3_5_place_dp.odb /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/3_place.odb
+cp /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/2_floorplan.sdc /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/3_place.sdc
+/home/OpenROAD-flow-scripts/flow/scripts/flow.sh 4_1_cts cts
+Running cts.tcl, stage 4_1_cts
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/3_place.odb
+clock_tree_synthesis -sink_clustering_enable -balance_levels -repair_clock_nets
+[INFO CTS-0050] Root buffer is CLKBUF_X3.
+[INFO CTS-0051] Sink buffer is CLKBUF_X3.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    CLKBUF_X3
+[INFO CTS-0049] Characterization buffer is CLKBUF_X3.
+[INFO CTS-0007] Net "clk" found for clock "core_clock".
+[INFO CTS-0010]  Clock net "clk" has 13 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 13.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0023]  Original sink region: [(32035, 79380), (70185, 105420)].
+[INFO CTS-0024]  Normalized sink region: [(2.28821, 5.67), (5.01321, 7.53)].
+[INFO CTS-0025]     Width:  2.7250.
+[INFO CTS-0026]     Height: 1.8600.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 7
+    Sub-region size: 1.3625 X 1.8600
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 13.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 6:1, 7:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 14
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 44.73 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Leaf load cells 1
+Placement Analysis
+---------------------------------
+total displacement          5.4 u
+average displacement        0.0 u
+max displacement            1.8 u
+original HPWL             781.2 u
+legalized HPWL            790.0 u
+delta HPWL                    1 %
+
+repair_timing -verbose -setup_margin 0 -repair_tns 100
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0046] Found 8 endpoints with hold violations.
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   | Endpoint
+--------------------------------------------------------------------------------------
+        0 |       0 |       0 |            0 |    +0.0% |  -0.051 |  -0.398 | a_reg[2]$_DFF_PN0_/D
+    final |       0 |      16 |            0 |   +11.5% |   0.001 |   0.000 | a_reg[0]$_DFF_PN0_/D
+--------------------------------------------------------------------------------------
+[INFO RSZ-0032] Inserted 16 hold buffers.
+Placement Analysis
+---------------------------------
+total displacement         10.0 u
+average displacement        0.1 u
+max displacement            1.3 u
+original HPWL             794.8 u
+legalized HPWL            801.6 u
+delta HPWL                    1 %
+
+Report metrics stage 4, cts final...
+
+==========================================================================
+cts final report_design_area
+--------------------------------------------------------------------------
+Design area 123 u^2 2% utilization.
+Elapsed time: 0:01.81[h:]min:sec. CPU time: user 1.74 sys 0.12 (102%). Peak memory: 92352KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+4_1_cts                            1             90 80b071cb03482f81057f
+cp /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/4_1_cts.odb /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/4_cts.odb
+/home/OpenROAD-flow-scripts/flow/scripts/flow.sh 5_1_grt global_route
+Running global_route.tcl, stage 5_1_grt
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/4_cts.odb
+[INFO DRT-0149] Reading tech and libs.
+
+Units:                2000
+Number of layers:     21
+Number of macros:     135
+Number of vias:       33
+Number of viarulegen: 19
+
+[INFO DRT-0150] Reading design.
+
+Design:                   adder4
+Die area:                 ( 0 0 ) ( 200000 200000 )
+Number of track patterns: 20
+Number of DEF vias:       0
+Number of components:     172
+Number of terminals:      15
+Number of snets:          2
+Number of nets:           87
+
+[INFO DRT-0167] List of default vias:
+  Layer via2
+    default via: via2_5
+  Layer via3
+    default via: via3_2
+  Layer via4
+    default via: via4_0
+  Layer via5
+    default via: via5_0
+  Layer via6
+    default via: via6_0
+  Layer via7
+    default via: via7_0
+  Layer via8
+    default via: via8_0
+  Layer via9
+    default via: via9_0
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 22.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete active.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete metal1.
+[INFO DRT-0024]   Complete via1.
+[INFO DRT-0024]   Complete metal2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete metal3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete metal4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete metal5.
+[INFO DRT-0024]   Complete via5.
+[INFO DRT-0024]   Complete metal6.
+[INFO DRT-0024]   Complete via6.
+[INFO DRT-0024]   Complete metal7.
+[INFO DRT-0024]   Complete via7.
+[INFO DRT-0024]   Complete metal8.
+[INFO DRT-0024]   Complete via8.
+[INFO DRT-0024]   Complete metal9.
+[INFO DRT-0024]   Complete via9.
+[INFO DRT-0024]   Complete metal10.
+[INFO DRT-0033] active shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] metal1 shape region query size = 1987.
+[INFO DRT-0033] via1 shape region query size = 258.
+[INFO DRT-0033] metal2 shape region query size = 172.
+[INFO DRT-0033] via2 shape region query size = 258.
+[INFO DRT-0033] metal3 shape region query size = 172.
+[INFO DRT-0033] via3 shape region query size = 258.
+[INFO DRT-0033] metal4 shape region query size = 95.
+[INFO DRT-0033] via4 shape region query size = 60.
+[INFO DRT-0033] metal5 shape region query size = 24.
+[INFO DRT-0033] via5 shape region query size = 60.
+[INFO DRT-0033] metal6 shape region query size = 15.
+[INFO DRT-0033] via6 shape region query size = 24.
+[INFO DRT-0033] metal7 shape region query size = 9.
+[INFO DRT-0033] via7 shape region query size = 0.
+[INFO DRT-0033] metal8 shape region query size = 0.
+[INFO DRT-0033] via8 shape region query size = 0.
+[INFO DRT-0033] metal9 shape region query size = 0.
+[INFO DRT-0033] via9 shape region query size = 0.
+[INFO DRT-0033] metal10 shape region query size = 0.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0078]   Complete 104 pins.
+[INFO DRT-0081]   Complete 22 unique inst patterns.
+[INFO DRT-0084]   Complete 44 groups.
+#scanned instances     = 172
+#unique  instances     = 22
+#stdCellGenAp          = 519
+#stdCellValidPlanarAp  = 0
+#stdCellValidViaAp     = 370
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 180
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:00:11, elapsed time = 00:00:04, memory = 65.62 (MB), peak = 66.55 (MB)
+global_route -congestion_report_file /home/DM26_060/adder_demo/orfs/reports/nangate45/adder4/clk_1p0/congestion.rpt -congestion_iterations 30 -congestion_report_iter_step 5 -verbose
+[INFO GRT-0020] Min routing layer: metal2
+[INFO GRT-0021] Max routing layer: metal10
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer metal1  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1350
+[INFO GRT-0088] Layer metal2  Track-Pitch = 0.1900  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal3  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal4  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal5  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal6  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal7  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal8  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal9  Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0088] Layer metal10 Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 0
+[INFO GRT-0019] Found 4 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 14
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+metal1     Horizontal          0             0          0.00%
+metal2     Vertical        24581         10862          55.81%
+metal3     Horizontal      33558         15364          54.22%
+metal4     Vertical        15698         10731          31.64%
+metal5     Horizontal      15698         10966          30.14%
+metal6     Vertical        15698         10980          30.05%
+metal7     Horizontal       4512          2170          51.91%
+metal8     Vertical         4512          2254          50.04%
+metal9     Horizontal       2256          2116          6.21%
+metal10    Vertical         2256          2116          6.21%
+---------------------------------------------------------------
+
+[INFO GRT-0197] Via related to pin nodes: 328
+[INFO GRT-0198] Via related Steiner nodes: 3
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 442
+[INFO GRT-0112] Final usage 3D: 1710
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+metal1               0             0            0.00%             0 /  0 /  0
+metal2           10862           106            0.98%             0 /  0 /  0
+metal3           15364           223            1.45%             0 /  0 /  0
+metal4           10731            17            0.16%             0 /  0 /  0
+metal5           10966            36            0.33%             0 /  0 /  0
+metal6           10980             2            0.02%             0 /  0 /  0
+metal7            2170             0            0.00%             0 /  0 /  0
+metal8            2254             0            0.00%             0 /  0 /  0
+metal9            2116             0            0.00%             0 /  0 /  0
+metal10           2116             0            0.00%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total            67559           384            0.57%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 1115 um
+[INFO GRT-0014] Routed nets: 74
+Perform buffer insertion and gate resizing...
+repair_design -verbose
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |        88
+       10 |     +0.0% |       0 |       0 |             0 |        78
+       20 |     +0.0% |       0 |       0 |             0 |        68
+       30 |     +0.0% |       0 |       0 |             0 |        58
+       40 |     +0.0% |       0 |       0 |             0 |        48
+       50 |     +0.0% |       0 |       0 |             0 |        38
+       60 |     +0.0% |       0 |       0 |             0 |        28
+       70 |     +0.0% |       0 |       0 |             0 |        18
+       80 |     +0.0% |       0 |       0 |             0 |         8
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+global_route -start_incremental
+detailed_placement
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL             801.6 u
+legalized HPWL            801.6 u
+delta HPWL                    0 %
+
+global_route -end_incremental -congestion_report_file /home/DM26_060/adder_demo/orfs/reports/nangate45/adder4/clk_1p0/congestion_post_repair_design.rpt
+Repair setup and hold violations...
+repair_timing -verbose -setup_margin 0 -repair_tns 100
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0033] No hold violations found.
+global_route -start_incremental
+detailed_placement
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL             801.6 u
+legalized HPWL            801.6 u
+delta HPWL                    0 %
+
+global_route -end_incremental -congestion_report_file /home/DM26_060/adder_demo/orfs/reports/nangate45/adder4/clk_1p0/congestion_post_repair_timing.rpt
+global_route -start_incremental
+global_route -end_incremental -congestion_report_file /home/DM26_060/adder_demo/orfs/reports/nangate45/adder4/clk_1p0/congestion_post_recover_power.rpt
+Repair antennas...
+[WARNING GRT-0246] No diode with LEF class CORE ANTENNACELL found.
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Estimate parasitics...
+Report metrics stage 5, global route...
+
+==========================================================================
+global route report_design_area
+--------------------------------------------------------------------------
+Design area 123 u^2 2% utilization.
+[INFO FLW-0007] clock core_clock period 1.000000
+[INFO FLW-0008] Clock core_clock period 0.376
+[INFO FLW-0009] Clock core_clock slack 0.604
+[INFO FLW-0011] Path endpoint path count 45
+Elapsed time: 0:05.66[h:]min:sec. CPU time: user 12.61 sys 0.23 (226%). Peak memory: 182388KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+5_1_grt                            5            178 f64722406140d8c9a3c1
+/home/OpenROAD-flow-scripts/flow/scripts/flow.sh 5_2_route detail_route
+Running detail_route.tcl, stage 5_2_route
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/5_1_grt.odb
+detailed_route -output_drc /home/DM26_060/adder_demo/orfs/reports/nangate45/adder4/clk_1p0/5_route_drc.rpt -output_maze /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/maze.log -droute_end_iter 64 -verbose 1 -drc_report_iter_step 5
+[INFO DRT-0149] Reading tech and libs.
+
+Units:                2000
+Number of layers:     21
+Number of macros:     135
+Number of vias:       33
+Number of viarulegen: 19
+
+[INFO DRT-0150] Reading design.
+
+Design:                   adder4
+Die area:                 ( 0 0 ) ( 200000 200000 )
+Number of track patterns: 20
+Number of DEF vias:       0
+Number of components:     172
+Number of terminals:      15
+Number of snets:          2
+Number of nets:           87
+
+[INFO DRT-0167] List of default vias:
+  Layer via2
+    default via: via2_5
+  Layer via3
+    default via: via3_2
+  Layer via4
+    default via: via4_0
+  Layer via5
+    default via: via5_0
+  Layer via6
+    default via: via6_0
+  Layer via7
+    default via: via7_0
+  Layer via8
+    default via: via8_0
+  Layer via9
+    default via: via9_0
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 22.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete active.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete metal1.
+[INFO DRT-0024]   Complete via1.
+[INFO DRT-0024]   Complete metal2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete metal3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete metal4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete metal5.
+[INFO DRT-0024]   Complete via5.
+[INFO DRT-0024]   Complete metal6.
+[INFO DRT-0024]   Complete via6.
+[INFO DRT-0024]   Complete metal7.
+[INFO DRT-0024]   Complete via7.
+[INFO DRT-0024]   Complete metal8.
+[INFO DRT-0024]   Complete via8.
+[INFO DRT-0024]   Complete metal9.
+[INFO DRT-0024]   Complete via9.
+[INFO DRT-0024]   Complete metal10.
+[INFO DRT-0033] active shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] metal1 shape region query size = 1987.
+[INFO DRT-0033] via1 shape region query size = 258.
+[INFO DRT-0033] metal2 shape region query size = 172.
+[INFO DRT-0033] via2 shape region query size = 258.
+[INFO DRT-0033] metal3 shape region query size = 172.
+[INFO DRT-0033] via3 shape region query size = 258.
+[INFO DRT-0033] metal4 shape region query size = 95.
+[INFO DRT-0033] via4 shape region query size = 60.
+[INFO DRT-0033] metal5 shape region query size = 24.
+[INFO DRT-0033] via5 shape region query size = 60.
+[INFO DRT-0033] metal6 shape region query size = 15.
+[INFO DRT-0033] via6 shape region query size = 24.
+[INFO DRT-0033] metal7 shape region query size = 9.
+[INFO DRT-0033] via7 shape region query size = 0.
+[INFO DRT-0033] metal8 shape region query size = 0.
+[INFO DRT-0033] via8 shape region query size = 0.
+[INFO DRT-0033] metal9 shape region query size = 0.
+[INFO DRT-0033] via9 shape region query size = 0.
+[INFO DRT-0033] metal10 shape region query size = 0.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0078]   Complete 104 pins.
+[INFO DRT-0081]   Complete 22 unique inst patterns.
+[INFO DRT-0084]   Complete 44 groups.
+#scanned instances     = 172
+#unique  instances     = 22
+#stdCellGenAp          = 519
+#stdCellValidPlanarAp  = 0
+#stdCellValidViaAp     = 370
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 180
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:00:07, elapsed time = 00:00:03, memory = 152.69 (MB), peak = 152.69 (MB)
+
+[INFO DRT-0157] Number of guides:     479
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 47 STEP 4200 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 47 STEP 4200 ;
+[INFO DRT-0028]   Complete active.
+[INFO DRT-0028]   Complete Fr_VIA.
+[INFO DRT-0028]   Complete metal1.
+[INFO DRT-0028]   Complete via1.
+[INFO DRT-0028]   Complete metal2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete metal3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete metal4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete metal5.
+[INFO DRT-0028]   Complete via5.
+[INFO DRT-0028]   Complete metal6.
+[INFO DRT-0028]   Complete via6.
+[INFO DRT-0028]   Complete metal7.
+[INFO DRT-0028]   Complete via7.
+[INFO DRT-0028]   Complete metal8.
+[INFO DRT-0028]   Complete via8.
+[INFO DRT-0028]   Complete metal9.
+[INFO DRT-0028]   Complete via9.
+[INFO DRT-0028]   Complete metal10.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0035]   Complete active (guide).
+[INFO DRT-0035]   Complete Fr_VIA (guide).
+[INFO DRT-0035]   Complete metal1 (guide).
+[INFO DRT-0035]   Complete via1 (guide).
+[INFO DRT-0035]   Complete metal2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete metal3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete metal4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete metal5 (guide).
+[INFO DRT-0035]   Complete via5 (guide).
+[INFO DRT-0035]   Complete metal6 (guide).
+[INFO DRT-0035]   Complete via6 (guide).
+[INFO DRT-0035]   Complete metal7 (guide).
+[INFO DRT-0035]   Complete via7 (guide).
+[INFO DRT-0035]   Complete metal8 (guide).
+[INFO DRT-0035]   Complete via8 (guide).
+[INFO DRT-0035]   Complete metal9 (guide).
+[INFO DRT-0035]   Complete via9 (guide).
+[INFO DRT-0035]   Complete metal10 (guide).
+[INFO DRT-0036] active guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] metal1 guide region query size = 153.
+[INFO DRT-0036] via1 guide region query size = 0.
+[INFO DRT-0036] metal2 guide region query size = 137.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] metal3 guide region query size = 74.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] metal4 guide region query size = 19.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] metal5 guide region query size = 18.
+[INFO DRT-0036] via5 guide region query size = 0.
+[INFO DRT-0036] metal6 guide region query size = 3.
+[INFO DRT-0036] via6 guide region query size = 0.
+[INFO DRT-0036] metal7 guide region query size = 0.
+[INFO DRT-0036] via7 guide region query size = 0.
+[INFO DRT-0036] metal8 guide region query size = 0.
+[INFO DRT-0036] via8 guide region query size = 0.
+[INFO DRT-0036] metal9 guide region query size = 0.
+[INFO DRT-0036] via9 guide region query size = 0.
+[INFO DRT-0036] metal10 guide region query size = 0.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 152.83 (MB), peak = 152.83 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0185] Post process initialize RPin region query.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 159 vertical wires in 1 frboxes and 245 horizontal wires in 1 frboxes.
+[INFO DRT-0186] Done with 11 vertical wires in 1 frboxes and 20 horizontal wires in 1 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 154.40 (MB), peak = 154.40 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 154.53 (MB), peak = 154.53 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:00, memory = 159.19 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:00, memory = 159.21 (MB).
+    Completing 30% with 0 violations.
+    elapsed time = 00:00:00, memory = 159.21 (MB).
+    Completing 40% with 0 violations.
+    elapsed time = 00:00:00, memory = 168.21 (MB).
+    Completing 50% with 0 violations.
+    elapsed time = 00:00:00, memory = 168.28 (MB).
+    Completing 60% with 1 violations.
+    elapsed time = 00:00:00, memory = 163.67 (MB).
+    Completing 70% with 1 violations.
+    elapsed time = 00:00:00, memory = 166.76 (MB).
+    Completing 80% with 1 violations.
+    elapsed time = 00:00:00, memory = 166.96 (MB).
+    Completing 90% with 1 violations.
+    elapsed time = 00:00:00, memory = 166.98 (MB).
+    Completing 100% with 1 violations.
+    elapsed time = 00:00:00, memory = 167.49 (MB).
+[INFO DRT-0199]   Number of violations = 1.
+Viol/Layer      metal2
+Short                1
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 170.58 (MB), peak = 716.63 (MB)
+Total wire length = 819 um.
+Total wire length on LAYER metal1 = 0 um.
+Total wire length on LAYER metal2 = 218 um.
+Total wire length on LAYER metal3 = 469 um.
+Total wire length on LAYER metal4 = 35 um.
+Total wire length on LAYER metal5 = 87 um.
+Total wire length on LAYER metal6 = 7 um.
+Total wire length on LAYER metal7 = 0 um.
+Total wire length on LAYER metal8 = 0 um.
+Total wire length on LAYER metal9 = 0 um.
+Total wire length on LAYER metal10 = 0 um.
+Total number of vias = 354.
+Up-via summary (total 354):
+
+--------------
+ active      0
+ metal1    172
+ metal2    143
+ metal3     17
+ metal4     19
+ metal5      3
+ metal6      0
+ metal7      0
+ metal8      0
+ metal9      0
+--------------
+       354
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+    Completing 10% with 1 violations.
+    elapsed time = 00:00:00, memory = 170.61 (MB).
+    Completing 20% with 1 violations.
+    elapsed time = 00:00:00, memory = 170.64 (MB).
+    Completing 30% with 1 violations.
+    elapsed time = 00:00:00, memory = 170.64 (MB).
+    Completing 40% with 1 violations.
+    elapsed time = 00:00:00, memory = 170.64 (MB).
+    Completing 50% with 1 violations.
+    elapsed time = 00:00:00, memory = 170.64 (MB).
+    Completing 60% with 1 violations.
+    elapsed time = 00:00:00, memory = 171.16 (MB).
+    Completing 70% with 1 violations.
+    elapsed time = 00:00:00, memory = 171.16 (MB).
+    Completing 80% with 1 violations.
+    elapsed time = 00:00:00, memory = 171.16 (MB).
+    Completing 90% with 1 violations.
+    elapsed time = 00:00:00, memory = 172.45 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:00:00, memory = 172.45 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 172.44 (MB), peak = 718.49 (MB)
+Total wire length = 812 um.
+Total wire length on LAYER metal1 = 0 um.
+Total wire length on LAYER metal2 = 211 um.
+Total wire length on LAYER metal3 = 474 um.
+Total wire length on LAYER metal4 = 34 um.
+Total wire length on LAYER metal5 = 84 um.
+Total wire length on LAYER metal6 = 7 um.
+Total wire length on LAYER metal7 = 0 um.
+Total wire length on LAYER metal8 = 0 um.
+Total wire length on LAYER metal9 = 0 um.
+Total wire length on LAYER metal10 = 0 um.
+Total number of vias = 346.
+Up-via summary (total 346):
+
+--------------
+ active      0
+ metal1    171
+ metal2    140
+ metal3     15
+ metal4     17
+ metal5      3
+ metal6      0
+ metal7      0
+ metal8      0
+ metal9      0
+--------------
+       346
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 812 um.
+Total wire length on LAYER metal1 = 0 um.
+Total wire length on LAYER metal2 = 211 um.
+Total wire length on LAYER metal3 = 474 um.
+Total wire length on LAYER metal4 = 34 um.
+Total wire length on LAYER metal5 = 84 um.
+Total wire length on LAYER metal6 = 7 um.
+Total wire length on LAYER metal7 = 0 um.
+Total wire length on LAYER metal8 = 0 um.
+Total wire length on LAYER metal9 = 0 um.
+Total wire length on LAYER metal10 = 0 um.
+Total number of vias = 346.
+Up-via summary (total 346):
+
+--------------
+ active      0
+ metal1    171
+ metal2    140
+ metal3     15
+ metal4     17
+ metal5      3
+ metal6      0
+ metal7      0
+ metal8      0
+ metal9      0
+--------------
+       346
+
+
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 172.44 (MB), peak = 718.49 (MB)
+
+[INFO DRT-0180] Post processing.
+Took 5 seconds: detailed_route -output_drc /home/DM26_060/adder_demo/orfs/reports/nangate45/adder4/clk_1p0/5_route_drc.rpt -output_maze /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/maze.log -droute_end_iter 64 -verbose 1 -drc_report_iter_step 5
+[WARNING GRT-0246] No diode with LEF class CORE ANTENNACELL found.
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Elapsed time: 0:06.14[h:]min:sec. CPU time: user 9.22 sys 0.76 (162%). Peak memory: 735736KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+5_2_route                          6            718 f9877fe239726044ecdc
+/home/OpenROAD-flow-scripts/flow/scripts/flow.sh 5_3_fillcell fillcell
+Running fillcell.tcl, stage 5_3_fillcell
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/5_2_route.odb
+filler_placement "FILLCELL_X1 FILLCELL_X2 FILLCELL_X4 FILLCELL_X8 FILLCELL_X16 FILLCELL_X32"
+[INFO DPL-0001] Placed 872 filler instances.
+Elapsed time: 0:00.63[h:]min:sec. CPU time: user 0.57 sys 0.05 (100%). Peak memory: 67168KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+5_3_fillcell                       0             65 794331612292e9d3385b
+cp /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/5_3_fillcell.odb /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/5_route.odb
+cp /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/5_1_grt.sdc /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/5_route.sdc
+/home/OpenROAD-flow-scripts/flow/scripts/flow.sh 6_1_fill density_fill
+Running density_fill.tcl, stage 6_1_fill
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/5_route.odb
+exec cp /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/5_route.odb /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/6_1_fill.odb
+Elapsed time: 0:00.66[h:]min:sec. CPU time: user 0.60 sys 0.05 (100%). Peak memory: 64492KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+6_1_fill                           0             62 794331612292e9d3385b
+cp /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/5_route.sdc /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/6_1_fill.sdc
+/home/OpenROAD-flow-scripts/flow/scripts/flow.sh 6_report final_report
+Running final_report.tcl, stage 6_report
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/6_1_fill.odb
+Deleted 0 routing obstructions
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file /home/OpenROAD-flow-scripts/flow/platforms/nangate45/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation adder4 (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 159 rc segments
+[INFO RCX-0439] Coupling Cap extraction adder4 ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 59% of 311 wires extracted
+[INFO RCX-0442] 100% of 311 wires extracted
+[INFO RCX-0045] Extract 87 nets, 233 rsegs, 233 caps, 203 ccs
+[INFO RCX-0443] 87 nets finished
+[INFO PSM-0040] All shapes on net VDD are connected.
+[INFO PSM-0073] Using bump pattern with x-pitch 140.0000um, y-pitch 140.0000um, and size 70.0000um with an reduction factor of 3x.
+########## IR report #################
+Net              : VDD
+Corner           : default
+Supply voltage   : 1.10e+00 V
+Worstcase voltage: 1.10e+00 V
+Average voltage  : 1.10e+00 V
+Average IR drop  : 2.52e-04 V
+Worstcase IR drop: 1.59e-03 V
+Percentage drop  : 0.14 %
+######################################
+[INFO PSM-0040] All shapes on net VSS are connected.
+[INFO PSM-0073] Using bump pattern with x-pitch 140.0000um, y-pitch 140.0000um, and size 70.0000um with an reduction factor of 3x.
+########## IR report #################
+Net              : VSS
+Corner           : default
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 1.45e-03 V
+Average voltage  : 2.88e-04 V
+Average IR drop  : 2.88e-04 V
+Worstcase IR drop: 1.45e-03 V
+Percentage drop  : 0.13 %
+######################################
+Cell type report:                       Count       Area
+  Fill cell                               872    6103.10
+  Tap cell                                112      29.79
+  Clock buffer                              4       4.79
+  Timing Repair Buffer                     30      23.94
+  Inverter                                  2       1.06
+  Sequential cell                          13      69.16
+  Multi-Input combinational cell           11      24.47
+  Total                                  1044    6256.32
+Report metrics stage 6, finish...
+
+==========================================================================
+finish report_design_area
+--------------------------------------------------------------------------
+Design area 123 u^2 2% utilization.
+Elapsed time: 0:00.88[h:]min:sec. CPU time: user 0.82 sys 0.09 (103%). Peak memory: 94944KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+6_report                           0             92                  N/A
+cp /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/5_route.sdc /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/6_final.sdc
+cp /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.tech.lef /home/DM26_060/adder_demo/orfs/objects/nangate45/adder4/clk_1p0/klayout_tech.lef
+SC_LEF_RELATIVE_PATH="../../../../../../../OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef"; \
+OTHER_LEFS_RELATIVE_PATHS=$(echo "<lef-files>$(realpath --relative-to=/home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0 /home/DM26_060/adder_demo/orfs/objects/nangate45/adder4/clk_1p0/klayout_tech.lef)</lef-files>"); \
+sed 's,<lef-files>.*</lef-files>,<lef-files>'"$SC_LEF_RELATIVE_PATH"'</lef-files>'"$OTHER_LEFS_RELATIVE_PATHS"',g' /home/OpenROAD-flow-scripts/flow/platforms/nangate45/FreePDK45.lyt > /home/DM26_060/adder_demo/orfs/objects/nangate45/adder4/clk_1p0/klayout.lyt
+sed -i 's,<map-file>.*</map-file>,<map-file>/home/OpenROAD-flow-scripts/flow/platforms/nangate45/*map</map-file>,g' /home/DM26_060/adder_demo/orfs/objects/nangate45/adder4/clk_1p0/klayout.lyt
+(env time -f 'Elapsed time: %E[h:]min:sec. CPU time: user %U sys %S (%P). Peak memory: %MKB.' stdbuf -o L /home/OpenROAD-flow-scripts/flow/scripts/klayout.sh -zz -rd design_name=adder4 \
+        -rd in_def=/home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/6_final.def \
+        -rd in_files="/home/OpenROAD-flow-scripts/flow/platforms/nangate45/gds/NangateOpenCellLibrary.gds  " \
+        -rd seal_file="" \
+        -rd out_file=/home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/6_1_merged.gds \
+        -rd tech_file=/home/DM26_060/adder_demo/orfs/objects/nangate45/adder4/clk_1p0/klayout.lyt \
+        -rd layer_map= \
+        -r /home/OpenROAD-flow-scripts/flow/util/def2stream.py) 2>&1 | tee /home/DM26_060/adder_demo/orfs/logs/nangate45/adder4/clk_1p0/6_1_merge.log
+KLayout 0.30.4
+Warning: DEF UNITS does not match reader DBU (DEF UNITS is 2000 and corresponds to a DBU of 0.0005, but reader DBU is set to 0.0001) (line=5, cell=, file=6_final.def)
+[INFO] Reporting cells prior to loading DEF ...
+	/home/OpenROAD-flow-scripts/flow/platforms/nangate45/gds/NangateOpenCellLibrary.gds
+[INFO] GDS_ALLOW_EMPTY=fakeram.*
+[INFO] All LEF cells have matching GDS/OAS cells
+[INFO] No orphan cells in the final layout
+Elapsed time: 0:01.74[h:]min:sec. CPU time: user 1.56 sys 0.17 (99%). Peak memory: 264148KB.
+cp /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/6_1_merged.gds /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/6_final.gds
+/home/DM26_060/adder_demo/orfs/logs/nangate45/adder4/clk_1p0
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+1_1_yosys_canonicalize             0             28 c46b951b8e3d6c5b9a1d
+1_2_yosys                          1             31 8f835286c661a7bfcf50
+2_1_floorplan                      0             84 3039e14950114752be96
+2_2_floorplan_macro                0             62 3039e14950114752be96
+2_3_floorplan_tapcell              0             62 3471d9a4e994ae1c0919
+2_4_floorplan_pdn                  0             63 6d1a04df23725d717fcd
+3_1_place_gp_skip_io               0             63 640532e9a2e61846dd82
+3_2_place_iop                      0             62 c4302c2ef298b0a72353
+3_3_place_gp                       0            176 09fee328ea4e88c9ac99
+3_4_place_resized                  0             83 09fee328ea4e88c9ac99
+3_5_place_dp                       0             66 93c17f7832fe5e9f2cb0
+4_1_cts                            1             90 80b071cb03482f81057f
+5_1_grt                            5            178 f64722406140d8c9a3c1
+5_2_route                          6            718 f9877fe239726044ecdc
+5_3_fillcell                       0             65 794331612292e9d3385b
+6_1_fill                           0             62 794331612292e9d3385b
+6_1_merge                          1            257                  N/A
+6_report                           0             92                  N/A
+Total                             14            718                     
+make exit = 0
+-rw-------. 1 DM26_060 DM26_060  17K 12월  7 01:28 /home/DM26_060/adder_demo/orfs/reports/nangate45/adder4/clk_1p0/6_finish.rpt
+-rw-------. 1 DM26_060 DM26_060 177K 12월  7 01:28 /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_1p0/6_final.gds
+   PID   PPID STAT COMMAND
+ 45948  45937 S    sshd
+ 45952  45948 Ss   bash
+ 48821  45952 R    ps
+ 48822  45952 S    tee
+FLOW COMPLETE: clk_1p0; timing status must be separately judged from final report.
+SSH remote command exit=0; KST end: 01:26:19 +09:00

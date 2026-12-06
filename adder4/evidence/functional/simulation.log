@@ -1,0 +1,4 @@
+VCD info: dumpfile sim/adder4.vcd opened for output.
+PASS: 3 + 5 = 8
+PASS: 15 + 15 = 30
+ALL TESTS PASSED

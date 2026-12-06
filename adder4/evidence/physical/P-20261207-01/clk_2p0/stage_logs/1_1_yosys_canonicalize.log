@@ -1,0 +1,20 @@
+Yosys 0.57 (git sha1 3aca86049, g++ 11.2.1 -fPIC -O3)
+Using ABC speed script.
+Extracting clock period from SDC file: /home/DM26_060/adder_demo/orfs/results/nangate45/adder4/clk_2p0/clock_period.txt
+Setting clock period to 2.0
+1. Executing Liberty frontend: /home/DM26_060/adder_demo/orfs/objects/nangate45/adder4/clk_2p0/lib/NangateOpenCellLibrary_typical.lib
+2. Executing Liberty frontend: /home/DM26_060/adder_demo/orfs/objects/nangate45/adder4/clk_2p0/lib/NangateOpenCellLibrary_typical.lib
+3. Executing Verilog-2005 frontend: /home/DM26_060/adder_demo/rtl/adder4.v
+4. Executing Verilog-2005 frontend: /home/OpenROAD-flow-scripts/flow/platforms/nangate45/cells_clkgate.v
+5. Executing HIERARCHY pass (managing design hierarchy).
+6. Executing AST frontend in derive mode using pre-parsed AST for module `\adder4'.
+6.1. Analyzing design hierarchy..
+6.2. Analyzing design hierarchy..
+7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Warning: Ignoring module adder4 because it contains processes (run 'proc' command first).
+8. Executing RTLIL backend.
+Warnings: 1 unique messages, 1 total
+End of script. Logfile hash: 103607c5a4, CPU: user 0.20s system 0.02s, MEM: 27.79 MB peak
+Yosys 0.57 (git sha1 3aca86049, g++ 11.2.1 -fPIC -O3)
+Time spent: 90% 4x read_liberty (0 sec), 3% 4x read_verilog (0 sec), ...
+Elapsed time: 0:00.34[h:]min:sec. CPU time: user 0.31 sys 0.03 (99%). Peak memory: 28984KB.

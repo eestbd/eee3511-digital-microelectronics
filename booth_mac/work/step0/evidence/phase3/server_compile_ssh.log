@@ -1,0 +1,11 @@
+KST: 2026-12-07 01:53:27 +09:00
+Command: bash ~/booth_mac/scripts/server_rtl_elaborate.sh
+SSH exit: 0
+README.md: 성공
+rtl/adder.v: 성공
+rtl/booth_enc.v: 성공
+rtl/booth_mac_seq.v: 성공
+tb/tb_booth_mac.v: 성공
+orfs/seq/config.mk: 성공
+orfs/seq/constraint.sdc: 성공
+RTL-ONLY ELABORATION PASS; no vvp or ORFS execution.

@@ -1,0 +1,12 @@
+Initial distributed/PDF/project original hash: 13/13 PASS
+Phase1 manifest: 24/24 PASS
+Phase2 remote run manifests: 126/126 PASS
+Phase2 derived manifest: 16/16 PASS
+Phase3 historical: 41/41 unchanged; prior working TB separately retained 1/1 (42/42 recoverable; active TB intentionally updated)
+Phase4 active work input hashes: 9/9 PASS
+Phase4 raw remote archive manifest: 36/36 PASS
+Frozen Phase3 RTL and actual Phase4 run RTL byte-identical (3/3); active common TB matches raw snapshot.
+Six compile/simulation command and tee exits 0/0; all compile diagnostic logs empty.
+Runner exit 0; no RTL modifications required.
+No local Part2 GDS/6_finish.rpt; no Phase5 run.
+Remote prior Part1 native GDS and final timing reports same checksums 4/4 PASS.

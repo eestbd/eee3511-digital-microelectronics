@@ -1,0 +1,4 @@
+ssh -G (effective config read; no connection); exit=0
+user DM26_060
+hostname 165.132.46.232
+port 22

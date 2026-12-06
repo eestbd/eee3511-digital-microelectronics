@@ -1,0 +1,5 @@
+Source: sim\adder4.vcd (actual Icarus VCD)
+VCD end: 46 ns; display range: 0-50 ns
+Waveform comparisons: PASS 41 / 41
+Syntax/compile/simulation exit codes: {'rtl_syntax': 'exit=0', 'compile': 'exit=0', 'simulation': 'exit=0'}
+Exact required PASS lines, no FAIL: PASS

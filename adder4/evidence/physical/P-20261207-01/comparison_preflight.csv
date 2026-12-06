@@ -1,0 +1,3 @@
+variant,clock_period_ns,target_frequency_MHz,flow_state,make_exit,post_route_setup_slack_ns,post_route_hold_slack_ns,timing_status,native_gds
+clk_2p0,2.0,500,NOT RUN,,,,NOT RUN,NOT GENERATED
+clk_1p0,1.0,1000,NOT RUN,,,,NOT RUN,NOT GENERATED

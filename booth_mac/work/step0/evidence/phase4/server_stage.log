@@ -1,0 +1,14 @@
+Initial staging: archived prior TB and transferred all inputs; verification command encountered remote cut delimiter quoting error before active TB copy. Retry uses grep hash match.
+536cb688e8d347a6b99bc43eec6ff4dbcebd3d3a5be190c2c3d55e6dbf0ae1bb  evidence/phase4/pre_phase4_inputs/tb_booth_mac.v
+231c28316cc29d0b651ba488aea3497c5c12c5654e6206dfd202801255d6b77a  evidence/phase4/incoming_tb.v
+README.md: OK
+rtl/adder.v: OK
+rtl/booth_enc.v: OK
+rtl/booth_mac_seq.v: OK
+tb/tb_booth_mac.v: OK
+orfs/seq/config.mk: OK
+orfs/seq/constraint.sdc: OK
+evidence/phase4/tb_step0_units.v: OK
+evidence/phase4/server_run_suite.sh: OK
+drwx------. 3 DM26_060 DM26_060 164 12월  7 02:11 evidence/phase4
+SSH_EXIT=0

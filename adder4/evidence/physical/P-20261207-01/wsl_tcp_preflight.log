@@ -1,0 +1,10 @@
+KST: 2026-12-07 01:17:31 +09:00
+WSL Ubuntu-22.04 TCP probe of specified course SSH endpoint only (165.132.46.232:22).
+Exit: 1
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/usr/lib/python3.10/socket.py", line 845, in create_connection
+    raise err
+  File "/usr/lib/python3.10/socket.py", line 833, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out

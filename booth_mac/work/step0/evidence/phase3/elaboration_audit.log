@@ -1,0 +1,11 @@
+Remote-to-PC evidence SHA-256: 19/19 PASS
+Active work source manifest: PASS
+Active work RTL = server compiler snapshot: 3/3 PASS
+encoder_elaboration: exit=0, tee_exit=0, no diagnostics
+adder32_elaboration: exit=0, tee_exit=0, no diagnostics
+adder41_elaboration: exit=0, tee_exit=0, no diagnostics
+top_compile: exit=0, tee_exit=0, no diagnostics
+Actual elaborated top port map and Booth encoder connections: PASS
+u_calc: W=32, connected ports {'a': ('INPUT', 32), 'b': ('INPUT', 32), 'cin': ('INPUT', 1), 's': ('OUTPUT', 32), 'cout': ('OUTPUT', 1)}, g_bit[0..31] (32 stages) PASS
+u_final: W=41, connected ports {'a': ('INPUT', 41), 'b': ('INPUT', 41), 'cin': ('INPUT', 1), 's': ('OUTPUT', 41), 'cout': ('OUTPUT', 1)}, g_bit[0..40] (41 stages) PASS
+Elaboration artifact only; no vvp execution, no unit/full functional simulation, no synthesis.

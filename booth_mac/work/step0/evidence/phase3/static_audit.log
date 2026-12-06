@@ -1,0 +1,36 @@
+PASS | Exactly the three baseline RTL modules
+PASS | adder.v: one module and one endmodule
+PASS | booth_enc.v: one module and one endmodule
+PASS | booth_mac_seq.v: one module and one endmodule
+PASS | Top module name, ordered ports, directions, signed widths unchanged
+PASS | adder.v: no multiplication or synthesis-time run-only Verilog
+PASS | adder.v: no datapath addition/subtraction
+PASS | booth_enc.v: no multiplication or synthesis-time run-only Verilog
+PASS | booth_enc.v: no datapath addition/subtraction
+PASS | booth_mac_seq.v: no multiplication or synthesis-time run-only Verilog
+PASS | booth_mac_seq.v: no datapath addition/subtraction
+PASS | RCA direct bit carry: assigncarry[0]=cin;
+PASS | RCA direct bit carry: for(i=0;i<W;i=i+1)
+PASS | RCA direct bit carry: assignp=a[i]^b[i];
+PASS | RCA direct bit carry: assigns[i]=p^carry[i];
+PASS | RCA direct bit carry: assigncarry[i+1]=(a[i]&b[i])|(p&carry[i]);
+PASS | RCA direct bit carry: assigncout=carry[W];
+PASS | L p.173 encoder expression: assignone=bits[1]^bits[0];
+PASS | L p.173 encoder expression: assigntwo=(~bits[2]&bits[1]&bits[0])|(bits[2]&~bits[1]&~bits[0]);
+PASS | L p.173 encoder expression: assignneg=bits[2]&~(bits[1]&bits[0]);
+PASS | 32-bit S/R and 16-bit unsigned q
+PASS | CALC recoding from {q[1:0], q_prev}
+PASS | CALC MUX/XOR/neg carry-in
+PASS | DONE 41-bit sign extensions
+PASS | DONE 41-bit RCA with XOR/cin-based subtraction
+PASS | Async reset of existing and datapath regs
+PASS | E0 input capture and zero-initialization; no early Booth group
+PASS | E1-E8 D capture + shifts, final group stored before DONE
+PASS | MUL sign extension, MAC/MSUB compare-after-add saturation, CLR
+PASS | E9 one-cycle out_valid and IDLE return; subsequent new accept
+PASS | README.md: identical to original starter
+PASS | tb/tb_booth_mac.v: identical to original starter
+PASS | orfs/seq/config.mk: identical to original starter
+PASS | orfs/seq/constraint.sdc: identical to original starter
+Static checks: 34/34 PASS
+Static structure only. Functional unit/full suite, actual latency, synthesis and timing: NOT RUN.

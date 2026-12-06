@@ -1,0 +1,4 @@
+KST: 2026-12-07 01:17:00 +09:00
+Read-only command: ssh -o BatchMode=yes -o ConnectTimeout=12 -o StrictHostKeyChecking=yes -T DM26_060@165.132.46.232 id -un; pwd; ls -ld ~/adder_demo /home/OpenROAD-flow-scripts /home/OpenROAD-flow-scripts/flow/Makefile; df -h ~
+Exit: 255
+ssh: connect to host 165.132.46.232 port 22: Connection timed out
