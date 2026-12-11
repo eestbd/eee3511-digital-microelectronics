@@ -1,0 +1,5 @@
+tb_step0_units.v: OK
+tb_block_cla.v: OK
+server_run_functional_step1.sh: OK
+reference/constraint_parent.sdc: OK
+expected_step1_inputs.sha256: OK

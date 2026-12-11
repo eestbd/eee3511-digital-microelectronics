@@ -1,0 +1,95 @@
+OpenROAD v2.0-24135-gb57dad1 
+Features included (+) or not (-): +GPU -GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/booth_mac/phase5_work/orfs/seq/results/nangate45/booth_mac_seq/s0_03_p1p45/2_floorplan.odb
+[INFO GPL-0022] Initialize gpl and calculate uniform density.
+Placement density is 0.5459999895095825, computed from PLACE_DENSITY_LB_ADDON  0.20 and lower bound 0.41999998688697815
+global_placement -skip_io -density 0.5459999895095825 -pad_left 0 -pad_right 0
+[INFO GPL-0005] Execute conjugate gradient initial placement.
+[INFO GPL-0002] DBU: 2000
+[INFO GPL-0003] SiteSize: (  0.190  1.400 ) um
+[INFO GPL-0004] CoreBBox: (  1.140  1.400 ) ( 71.440 71.400 ) um
+[INFO GPL-0006] Number of instances:              1295
+[INFO GPL-0007] Movable instances:                1195
+[INFO GPL-0008] Fixed instances:                   100
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                   1361
+[INFO GPL-0011] Number of pins:                   3993
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 72.585 72.585 ) um
+[INFO GPL-0013] Core BBox: (  1.140  1.400 ) ( 71.440 71.400 ) um
+[INFO GPL-0016] Core area:                    4921.000 um^2
+[INFO GPL-0017] Fixed instances area:           26.600 um^2
+[INFO GPL-0018] Movable instances area:       2023.728 um^2
+[INFO GPL-0019] Utilization:                    41.348 %
+[INFO GPL-0020] Standard cells area:          2023.728 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0023] Placement target density:       0.5460
+[INFO GPL-0024] Movable insts average area:      1.693 um^2
+[INFO GPL-0025] Ideal bin area:                  3.102 um^2
+[INFO GPL-0026] Ideal bin count:                  1586
+[INFO GPL-0027] Total bin area:               4921.000 um^2
+[INFO GPL-0028] Bin count (X, Y):          32 ,     32
+[INFO GPL-0029] Bin size (W * H):       2.197 *  2.188 um
+[INFO GPL-0030] Number of bins:                   1024
+[INFO GPL-0007] Execute nesterov global placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9867 |  1.388133e+03 |   +0.00% |  1.07e-14 |      
+       10 |   0.9881 |  8.744140e+02 |  -37.01% |  1.75e-14 |      
+       20 |   0.9879 |  8.611145e+02 |   -1.52% |  2.85e-14 |      
+       30 |   0.9878 |  8.561730e+02 |   -0.57% |  4.63e-14 |      
+       40 |   0.9878 |  8.557300e+02 |   -0.05% |  7.55e-14 |      
+       50 |   0.9878 |  8.554710e+02 |   -0.03% |  1.23e-13 |      
+       60 |   0.9878 |  8.554195e+02 |   -0.01% |  2.00e-13 |      
+       70 |   0.9878 |  8.559115e+02 |   +0.06% |  3.26e-13 |      
+       80 |   0.9877 |  8.575205e+02 |   +0.19% |  5.31e-13 |      
+       90 |   0.9876 |  8.622865e+02 |   +0.56% |  8.66e-13 |      
+      100 |   0.9873 |  8.749290e+02 |   +1.47% |  1.41e-12 |      
+      110 |   0.9863 |  9.087945e+02 |   +3.87% |  2.30e-12 |      
+      120 |   0.9769 |  9.922960e+02 |   +9.19% |  3.74e-12 |      
+      130 |   0.9734 |  1.132014e+03 |  +14.08% |  6.09e-12 |      
+      140 |   0.9643 |  1.330273e+03 |  +17.51% |  9.93e-12 |      
+      150 |   0.9474 |  1.643955e+03 |  +23.58% |  1.62e-11 |      
+      160 |   0.9215 |  1.947856e+03 |  +18.49% |  2.63e-11 |      
+      170 |   0.9037 |  2.144092e+03 |  +10.07% |  4.29e-11 |      
+      180 |   0.8767 |  2.413593e+03 |  +12.57% |  6.99e-11 |      
+      190 |   0.8448 |  2.744265e+03 |  +13.70% |  1.14e-10 |      
+      200 |   0.8072 |  3.052466e+03 |  +11.23% |  1.85e-10 |      
+      210 |   0.7640 |  3.294461e+03 |   +7.93% |  3.02e-10 |      
+      220 |   0.7256 |  3.587595e+03 |   +8.90% |  4.92e-10 |      
+      230 |   0.6743 |  3.883953e+03 |   +8.26% |  8.01e-10 |      
+      240 |   0.6323 |  4.173128e+03 |   +7.45% |  1.30e-09 |      
+      250 |   0.5791 |  4.483413e+03 |   +7.44% |  2.12e-09 |      
+      260 |   0.5312 |  4.791264e+03 |   +6.87% |  3.46e-09 |      
+      270 |   0.4846 |  5.056280e+03 |   +5.53% |  5.64e-09 |      
+      280 |   0.4381 |  5.233001e+03 |   +3.50% |  9.18e-09 |      
+      290 |   0.3933 |  5.400356e+03 |   +3.20% |  1.50e-08 |      
+      300 |   0.3551 |  5.496814e+03 |   +1.79% |  2.44e-08 |      
+      310 |   0.3235 |  5.562923e+03 |   +1.20% |  3.70e-08 |      
+      320 |   0.2975 |  5.635778e+03 |   +1.31% |  5.45e-08 |      
+      330 |   0.2676 |  5.682466e+03 |   +0.83% |  8.03e-08 |      
+      340 |   0.2424 |  5.732148e+03 |   +0.87% |  1.18e-07 |      
+      350 |   0.2195 |  5.795431e+03 |   +1.10% |  1.74e-07 |      
+      360 |   0.1952 |  5.847795e+03 |   +0.90% |  2.57e-07 |      
+      370 |   0.1708 |  5.877867e+03 |   +0.51% |  3.78e-07 |      
+      380 |   0.1482 |  5.920909e+03 |   +0.73% |  5.57e-07 |      
+      390 |   0.1242 |  5.953012e+03 |   +0.54% |  8.20e-07 |      
+      400 |   0.1056 |  5.981878e+03 |   +0.48% |  1.21e-06 |      
+      403 |   0.0988 |  5.992976e+03 |          |  1.41e-06 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 403
+[INFO GPL-1002] Placed Cell Area             2023.7280
+[INFO GPL-1003] Available Free Area          4894.4000
+[INFO GPL-1004] Minimum Feasible Density        0.4200 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.4594
+[INFO GPL-1008]     - For 80% usage of free space: 0.5168
+[INFO GPL-1009]     - For 50% usage of free space: 0.8270
+[INFO GPL-1014] Final placement area: 2023.73 (+0.00%)
+Elapsed time: 0:01.04[h:]min:sec. CPU time: user 1.27 sys 0.07 (129%). Peak memory: 68768KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+3_1_place_gp_skip_io               1             67 261831b84b8b407334eb

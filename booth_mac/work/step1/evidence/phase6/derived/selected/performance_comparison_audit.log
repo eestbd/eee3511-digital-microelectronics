@@ -1,0 +1,23 @@
+STEP0/STEP1 measured performance audit; raw native SDC, 6_report.json, 6_report.log, make/tee/runner, SHA256 manifest and summary.csv cross-check
+s0_01_p2p00: raw manifest 85/85 exact coverage; period 2.00 ns; make/tee/runner 0; global setup 0.360527 ns / 0 violations; hold 0.109862 / 0; area 2029 um2; PASS; CSV match
+s0_02_p1p70: raw manifest 85/85 exact coverage; period 1.70 ns; make/tee/runner 0; global setup 0.12608 ns / 0 violations; hold 0.11001 / 0; area 2034 um2; PASS; CSV match
+s0_03_p1p45: raw manifest 85/85 exact coverage; period 1.45 ns; make/tee/runner 0; global setup 0.00155953 ns / 0 violations; hold 0.111559 / 0; area 2207 um2; PASS; CSV match
+s0_04_p1p40: raw manifest 85/85 exact coverage; period 1.40 ns; make/tee/runner 0; global setup -0.0231956 ns / 39 violations; hold 0.11004 / 0; area 2254 um2; FAIL; CSV match
+Step0: selected measured minimum PASS=s0_03_p1p45, adjacent actual FAIL=s0_04_p1p40
+s1_01_p1p45: raw manifest 97/97 exact coverage; period 1.45 ns; make/tee/runner 0; global setup 0.507517 ns / 0 violations; hold 0.110767 / 0; area 2095 um2; PASS; CSV match
+s1_02_p1p25: raw manifest 97/97 exact coverage; period 1.25 ns; make/tee/runner 0; global setup 0.306824 ns / 0 violations; hold 0.11011 / 0; area 2097 um2; PASS; CSV match
+s1_03_p1p05: raw manifest 97/97 exact coverage; period 1.05 ns; make/tee/runner 0; global setup 0.150047 ns / 0 violations; hold 0.109718 / 0; area 2098 um2; PASS; CSV match
+s1_04_p0p90: raw manifest 97/97 exact coverage; period 0.90 ns; make/tee/runner 0; global setup 0.0429712 ns / 0 violations; hold 0.110301 / 0; area 2105 um2; PASS; CSV match
+s1_05_p0p85: raw manifest 97/97 exact coverage; period 0.85 ns; make/tee/runner 0; global setup 0.0269598 ns / 0 violations; hold 0.101732 / 0; area 2123 um2; PASS; CSV match
+s1_06_p0p80: raw manifest 97/97 exact coverage; period 0.80 ns; make/tee/runner 0; global setup 0.0107865 ns / 0 violations; hold 0.0929134 / 0; area 2140 um2; PASS; CSV match
+s1_07_p0p75: raw manifest 97/97 exact coverage; period 0.75 ns; make/tee/runner 0; global setup 0.00884443 ns / 0 violations; hold 0.0837823 / 0; area 2189 um2; PASS; CSV match
+s1_08_p0p70: raw manifest 97/97 exact coverage; period 0.70 ns; make/tee/runner 0; global setup -0.0364916 ns / 39 violations; hold 0.0739952 / 0; area 2475 um2; FAIL; CSV match
+Step1: selected measured minimum PASS=s1_07_p0p75, adjacent actual FAIL=s1_08_p0p70
+CROSS_STEP PASS: same TB, config, SDC except clk_period, and only RTL adder.v differs
+Comparison uses native integer Design area printed by 6_report.log, not instance area JSON.
+Fmax gain = 100*(1.45/0.75 - 1) = 93.3333333333333333333333333333333333333330 %; threshold 5%; PASS
+Area absolute change = -18 um2; relative = -0.815586769370185772541912097870412324422300 %
+Period/latency/acceptance-interval relative change = -48.2758620689655172413793103448275862068966 %
+Fmax0 = 689.655172413793103448275862068965517241379 MHz; Fmax1 = 1333.33333333333333333333333333333333333333 MHz (derived from measured minimum passing period; not 6_report estimated frequency)
+9T latency 13.05 -> 6.75 ns; 10T acceptance interval 14.50 -> 7.50 ns
+AUDIT PASS: measured native results, all 12 trial archives, and independent arithmetic; no new timing runs.

@@ -1,0 +1,1 @@
+iverilog -g2005 -Wall -DDUMP -s tb_booth_mac -o wave.vvp inputs/tb/tb_booth_mac.v inputs/rtl/adder.v inputs/rtl/booth_enc.v inputs/rtl/booth_mac_seq.v 

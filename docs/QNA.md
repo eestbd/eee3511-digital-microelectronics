@@ -35,3 +35,8 @@ PDF 식별자와 페이지 표기는 [REQUIREMENTS](REQUIREMENTS.md)를 따른�
 | Q-18 | 예시 구분 | L p.58의 100 MHz는 10 ns TB 예시 설명. Part 1 실제 물리적 측정 주기는 L pp.64,76 및 A p.2/41의 2.0 ns/1.0 ns. TB 주기를 달성된 fmax로 보고하지 않는다. |
 
 새로운 공식 답변이 들어오면 날짜/시각, 원문 또는 확인된 요약, 변경되는 요구사항 ID 및 영향 Gate를 추가하고 관련 문서를 함께 갱신한다. 이전 결정을 조용히 삭제하지 않는다.
+
+## Phase 5 재확인 (2026-12-07, B-20261207-02)
+
+- **Q-13 미해결 유지:** PC 프로젝트 및 Downloads에서 대상 ZIP 파일명 후보 미발견, 교육용 서버 본인 홈 maxdepth 4에서도 booth/adder4 ZIP 파일명 후보 미발견. 이는 원본 archive의 존재/무결성 확인이 아니며, 이름이 다른 미확인 자료 및 공식 LearnUs 재다운로드 가능성은 배제하지 않는다. 사용자가 제공한 압축해제 배포본 7개는 Phase 3의 원본 hash와 모두 일치한다. 공식 ZIP을 확보하면 별도로 대조해야 한다.
+- **Q-02~05 적용 확인:** `booth_mac/orfs/seq/` 원본 및 Step 0 기능 작업본 보존. 물리 전용 복사본 `~/booth_mac/phase5_work/orfs/seq`의 실제 config는 배포 config와 byte-identical, SDC는 Q-03 reset false path 1개 마지막 줄 append + 각 run의 clk_period 값 변경만 허용. 증거는 `booth_mac/work/step0/evidence/phase5/reference/q03.diff` 및 각 trial의 `sdc_changes.diff`에 보존한다.

@@ -1,0 +1,449 @@
+OpenROAD v2.0-24135-gb57dad1 
+Features included (+) or not (-): +GPU -GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/booth_mac/step2_work/orfs/seq/results/nangate45/booth_mac_seq/s2_02_p0p70/4_cts.odb
+[INFO DRT-0149] Reading tech and libs.
+
+Units:                2000
+Number of layers:     21
+Number of macros:     135
+Number of vias:       33
+Number of viarulegen: 19
+
+[INFO DRT-0150] Reading design.
+
+Design:                   booth_mac_seq
+Die area:                 ( 0 0 ) ( 156560 156560 )
+Number of track patterns: 20
+Number of DEF vias:       0
+Number of components:     1939
+Number of terminals:      78
+Number of snets:          2
+Number of nets:           1982
+
+[INFO DRT-0167] List of default vias:
+  Layer via2
+    default via: via2_5
+  Layer via3
+    default via: via3_2
+  Layer via4
+    default via: via4_0
+  Layer via5
+    default via: via5_0
+  Layer via6
+    default via: via6_0
+  Layer via7
+    default via: via7_0
+  Layer via8
+    default via: via8_0
+  Layer via9
+    default via: via9_0
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 71.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete active.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete metal1.
+[INFO DRT-0024]   Complete via1.
+[INFO DRT-0024]   Complete metal2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete metal3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete metal4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete metal5.
+[INFO DRT-0024]   Complete via5.
+[INFO DRT-0024]   Complete metal6.
+[INFO DRT-0024]   Complete via6.
+[INFO DRT-0024]   Complete metal7.
+[INFO DRT-0024]   Complete via7.
+[INFO DRT-0024]   Complete metal8.
+[INFO DRT-0024]   Complete via8.
+[INFO DRT-0024]   Complete metal9.
+[INFO DRT-0024]   Complete via9.
+[INFO DRT-0024]   Complete metal10.
+[INFO DRT-0033] active shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] metal1 shape region query size = 27860.
+[INFO DRT-0033] via1 shape region query size = 249.
+[INFO DRT-0033] metal2 shape region query size = 166.
+[INFO DRT-0033] via2 shape region query size = 249.
+[INFO DRT-0033] metal3 shape region query size = 166.
+[INFO DRT-0033] via3 shape region query size = 249.
+[INFO DRT-0033] metal4 shape region query size = 92.
+[INFO DRT-0033] via4 shape region query size = 60.
+[INFO DRT-0033] metal5 shape region query size = 63.
+[INFO DRT-0033] via5 shape region query size = 60.
+[INFO DRT-0033] metal6 shape region query size = 39.
+[INFO DRT-0033] via6 shape region query size = 24.
+[INFO DRT-0033] metal7 shape region query size = 9.
+[INFO DRT-0033] via7 shape region query size = 0.
+[INFO DRT-0033] metal8 shape region query size = 0.
+[INFO DRT-0033] via8 shape region query size = 0.
+[INFO DRT-0033] metal9 shape region query size = 0.
+[INFO DRT-0033] via9 shape region query size = 0.
+[INFO DRT-0033] metal10 shape region query size = 0.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0078]   Complete 366 pins.
+[INFO DRT-0081]   Complete 71 unique inst patterns.
+[INFO DRT-0084]   Complete 922 groups.
+#scanned instances     = 1939
+#unique  instances     = 71
+#stdCellGenAp          = 1791
+#stdCellValidPlanarAp  = 0
+#stdCellValidViaAp     = 1327
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 5841
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:00:38, elapsed time = 00:00:17, memory = 72.54 (MB), peak = 73.07 (MB)
+global_route -congestion_report_file /home/DM26_060/booth_mac/step2_work/orfs/seq/reports/nangate45/booth_mac_seq/s2_02_p0p70/congestion.rpt -congestion_iterations 30 -congestion_report_iter_step 5 -verbose
+[INFO GRT-0020] Min routing layer: metal2
+[INFO GRT-0021] Max routing layer: metal10
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer metal1  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1350
+[INFO GRT-0088] Layer metal2  Track-Pitch = 0.1900  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal3  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal4  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal5  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal6  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal7  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal8  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal9  Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0088] Layer metal10 Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 0
+[INFO GRT-0019] Found 18 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 56
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+metal1     Horizontal          0             0          0.00%
+metal2     Vertical        15170          6651          56.16%
+metal3     Horizontal      20683          9396          54.57%
+metal4     Vertical         9657          6482          32.88%
+metal5     Horizontal       9657          6670          30.93%
+metal6     Vertical         9657          6684          30.79%
+metal7     Horizontal       2775          1284          53.73%
+metal8     Vertical         2775          1368          50.70%
+metal9     Horizontal       1369          1296          5.33%
+metal10    Vertical         1369          1296          5.33%
+---------------------------------------------------------------
+
+[INFO GRT-0197] Via related to pin nodes: 9990
+[INFO GRT-0198] Via related Steiner nodes: 176
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 12289
+[INFO GRT-0112] Final usage 3D: 43041
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+metal1               0             0            0.00%             0 /  0 /  0
+metal2            6651          2396           36.02%             0 /  0 /  0
+metal3            9396          2980           31.72%             0 /  0 /  0
+metal4            6482           512            7.90%             0 /  0 /  0
+metal5            6670           276            4.14%             0 /  0 /  0
+metal6            6684            10            0.15%             0 /  0 /  0
+metal7            1284             0            0.00%             0 /  0 /  0
+metal8            1368             0            0.00%             0 /  0 /  0
+metal9            1296             0            0.00%             0 /  0 /  0
+metal10           1296             0            0.00%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total            41127          6174           15.01%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 20934 um
+[INFO GRT-0014] Routed nets: 1876
+Perform buffer insertion and gate resizing...
+repair_design -verbose
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |      1997
+       10 |     +0.0% |       0 |       0 |             0 |      1987
+       20 |     +0.0% |       0 |       0 |             0 |      1977
+       30 |     +0.0% |       0 |       0 |             0 |      1967
+       40 |     +0.0% |       0 |       0 |             0 |      1957
+       50 |     +0.0% |       0 |       0 |             0 |      1947
+       60 |     +0.0% |       0 |       0 |             0 |      1937
+       70 |     +0.0% |       0 |       0 |             0 |      1927
+       80 |     +0.0% |       0 |       0 |             0 |      1917
+       90 |     +0.0% |       0 |       0 |             0 |      1907
+      100 |     +0.0% |       0 |       0 |             0 |      1897
+      110 |     +0.0% |       0 |       0 |             0 |      1887
+      120 |     +0.0% |       0 |       0 |             0 |      1877
+      130 |     +0.0% |       0 |       0 |             0 |      1867
+      140 |     +0.0% |       0 |       0 |             0 |      1857
+      150 |     +0.0% |       0 |       0 |             0 |      1847
+      160 |     +0.0% |       0 |       0 |             0 |      1837
+      170 |     +0.0% |       0 |       0 |             0 |      1827
+      180 |     +0.0% |       0 |       0 |             0 |      1817
+      190 |     +0.0% |       0 |       0 |             0 |      1807
+      200 |     +0.0% |       0 |       0 |             0 |      1797
+      210 |     +0.0% |       0 |       0 |             0 |      1787
+      220 |     +0.0% |       0 |       0 |             0 |      1777
+      230 |     +0.0% |       0 |       0 |             0 |      1767
+      240 |     +0.0% |       0 |       0 |             0 |      1757
+      250 |     +0.0% |       0 |       0 |             0 |      1747
+      260 |     +0.0% |       0 |       0 |             0 |      1737
+      270 |     +0.0% |       0 |       0 |             0 |      1727
+      280 |     +0.0% |       0 |       0 |             0 |      1717
+      290 |     +0.0% |       0 |       0 |             0 |      1707
+      300 |     +0.0% |       0 |       0 |             0 |      1697
+      310 |     +0.0% |       0 |       0 |             0 |      1687
+      320 |     +0.0% |       0 |       0 |             0 |      1677
+      330 |     +0.0% |       0 |       0 |             0 |      1667
+      340 |     +0.0% |       0 |       0 |             0 |      1657
+      350 |     +0.0% |       0 |       0 |             0 |      1647
+      360 |     +0.0% |       0 |       0 |             0 |      1637
+      370 |     +0.0% |       0 |       0 |             0 |      1627
+      380 |     +0.0% |       0 |       0 |             0 |      1617
+      390 |     +0.0% |       0 |       0 |             0 |      1607
+      400 |     +0.0% |       0 |       0 |             0 |      1597
+      410 |     +0.0% |       0 |       0 |             0 |      1587
+      420 |     +0.0% |       0 |       0 |             0 |      1577
+      430 |     +0.0% |       0 |       0 |             0 |      1567
+      440 |     +0.0% |       0 |       0 |             0 |      1557
+      450 |     +0.0% |       0 |       0 |             0 |      1547
+      460 |     +0.0% |       0 |       0 |             0 |      1537
+      470 |     +0.0% |       0 |       0 |             0 |      1527
+      480 |     +0.0% |       0 |       0 |             0 |      1517
+      490 |     +0.0% |       0 |       0 |             0 |      1507
+      500 |     +0.0% |       0 |       0 |             0 |      1497
+      510 |     +0.0% |       0 |       0 |             0 |      1487
+      520 |     +0.0% |       0 |       0 |             0 |      1477
+      530 |     +0.0% |       0 |       0 |             0 |      1467
+      540 |     +0.0% |       0 |       0 |             0 |      1457
+      550 |     +0.0% |       0 |       0 |             0 |      1447
+      560 |     +0.0% |       0 |       0 |             0 |      1437
+      570 |     +0.0% |       0 |       0 |             0 |      1427
+      580 |     +0.0% |       0 |       0 |             0 |      1417
+      590 |     +0.0% |       0 |       0 |             0 |      1407
+      600 |     +0.0% |       0 |       0 |             0 |      1397
+      610 |     +0.0% |       0 |       0 |             0 |      1387
+      620 |     +0.0% |       0 |       0 |             0 |      1377
+      630 |     +0.0% |       0 |       0 |             0 |      1367
+      640 |     +0.0% |       0 |       0 |             0 |      1357
+      650 |     +0.0% |       0 |       0 |             0 |      1347
+      660 |     +0.0% |       0 |       0 |             0 |      1337
+      670 |     +0.0% |       0 |       0 |             0 |      1327
+      680 |     +0.0% |       0 |       0 |             0 |      1317
+      690 |     +0.0% |       0 |       0 |             0 |      1307
+      700 |     +0.0% |       0 |       0 |             0 |      1297
+      710 |     +0.0% |       0 |       0 |             0 |      1287
+      720 |     +0.0% |       0 |       0 |             0 |      1277
+      730 |     +0.0% |       0 |       0 |             0 |      1267
+      740 |     +0.0% |       0 |       0 |             0 |      1257
+      750 |     +0.0% |       0 |       0 |             0 |      1247
+      760 |     +0.0% |       0 |       0 |             0 |      1237
+      770 |     +0.0% |       0 |       0 |             0 |      1227
+      780 |     +0.0% |       0 |       0 |             0 |      1217
+      790 |     +0.0% |       0 |       0 |             0 |      1207
+      800 |     +0.0% |       0 |       0 |             0 |      1197
+      810 |     +0.0% |       0 |       0 |             0 |      1187
+      820 |     +0.0% |       0 |       0 |             0 |      1177
+      830 |     +0.0% |       0 |       0 |             0 |      1167
+      840 |     +0.0% |       0 |       0 |             0 |      1157
+      850 |     +0.0% |       0 |       0 |             0 |      1147
+      860 |     +0.0% |       0 |       0 |             0 |      1137
+      870 |     +0.0% |       0 |       0 |             0 |      1127
+      880 |     +0.0% |       0 |       0 |             0 |      1117
+      890 |     +0.0% |       0 |       0 |             0 |      1107
+      900 |     +0.0% |       0 |       0 |             0 |      1097
+      910 |     +0.0% |       0 |       0 |             0 |      1087
+      920 |     +0.0% |       0 |       0 |             0 |      1077
+      930 |     +0.0% |       0 |       0 |             0 |      1067
+      940 |     +0.0% |       0 |       0 |             0 |      1057
+      950 |     +0.0% |       0 |       0 |             0 |      1047
+      960 |     +0.0% |       0 |       0 |             0 |      1037
+      970 |     +0.0% |       0 |       0 |             0 |      1027
+      980 |     +0.0% |       0 |       0 |             0 |      1017
+      990 |     +0.0% |       0 |       0 |             0 |      1007
+     1000 |     +0.0% |       0 |       0 |             0 |       997
+     1010 |     +0.0% |       0 |       0 |             0 |       987
+     1020 |     +0.0% |       0 |       0 |             0 |       977
+     1030 |     +0.0% |       0 |       0 |             0 |       967
+     1040 |     +0.0% |       0 |       0 |             0 |       957
+     1050 |     +0.0% |       0 |       0 |             0 |       947
+     1060 |     +0.0% |       0 |       0 |             0 |       937
+     1070 |     +0.0% |       0 |       0 |             0 |       927
+     1080 |     +0.0% |       0 |       0 |             0 |       917
+     1090 |     +0.0% |       0 |       0 |             0 |       907
+     1100 |     +0.0% |       0 |       0 |             0 |       897
+     1110 |     +0.0% |       0 |       0 |             0 |       887
+     1120 |     +0.0% |       0 |       0 |             0 |       877
+     1130 |     +0.0% |       0 |       0 |             0 |       867
+     1140 |     +0.0% |       0 |       0 |             0 |       857
+     1150 |     +0.0% |       0 |       0 |             0 |       847
+     1160 |     +0.0% |       0 |       0 |             0 |       837
+     1170 |     +0.0% |       0 |       0 |             0 |       827
+     1180 |     +0.0% |       0 |       0 |             0 |       817
+     1190 |     +0.0% |       0 |       0 |             0 |       807
+     1200 |     +0.0% |       0 |       0 |             0 |       797
+     1210 |     +0.0% |       0 |       0 |             0 |       787
+     1220 |     +0.0% |       0 |       0 |             0 |       777
+     1230 |     +0.0% |       0 |       0 |             0 |       767
+     1240 |     +0.0% |       0 |       0 |             0 |       757
+     1250 |     +0.0% |       0 |       0 |             0 |       747
+     1260 |     +0.0% |       0 |       0 |             0 |       737
+     1270 |     +0.0% |       0 |       0 |             0 |       727
+     1280 |     +0.0% |       0 |       0 |             0 |       717
+     1290 |     +0.0% |       0 |       0 |             0 |       707
+     1300 |     +0.0% |       0 |       0 |             0 |       697
+     1310 |     +0.0% |       0 |       0 |             0 |       687
+     1320 |     +0.0% |       0 |       0 |             0 |       677
+     1330 |     +0.0% |       0 |       0 |             0 |       667
+     1340 |     +0.0% |       0 |       0 |             0 |       657
+     1350 |     +0.0% |       0 |       0 |             0 |       647
+     1360 |     +0.0% |       0 |       0 |             0 |       637
+     1370 |     +0.0% |       0 |       0 |             0 |       627
+     1380 |     +0.0% |       0 |       0 |             0 |       617
+     1390 |     +0.0% |       0 |       0 |             0 |       607
+     1400 |     +0.0% |       0 |       0 |             0 |       597
+     1410 |     +0.0% |       0 |       0 |             0 |       587
+     1420 |     +0.0% |       0 |       0 |             0 |       577
+     1430 |     +0.0% |       0 |       0 |             0 |       567
+     1440 |     +0.0% |       0 |       0 |             0 |       557
+     1450 |     +0.0% |       0 |       0 |             0 |       547
+     1460 |     +0.0% |       0 |       0 |             0 |       537
+     1470 |     +0.0% |       0 |       0 |             0 |       527
+     1480 |     +0.0% |       0 |       0 |             0 |       517
+     1490 |     +0.0% |       0 |       0 |             0 |       507
+     1500 |     +0.0% |       0 |       0 |             0 |       497
+     1510 |     +0.0% |       0 |       0 |             0 |       487
+     1520 |     +0.0% |       0 |       0 |             0 |       477
+     1530 |     +0.0% |       0 |       0 |             0 |       467
+     1540 |     +0.0% |       0 |       0 |             0 |       457
+     1550 |     +0.0% |       0 |       0 |             0 |       447
+     1560 |     +0.0% |       0 |       0 |             0 |       437
+     1570 |     +0.0% |       0 |       0 |             0 |       427
+     1580 |     +0.0% |       0 |       0 |             0 |       417
+     1590 |     +0.0% |       0 |       0 |             0 |       407
+     1600 |     +0.0% |       0 |       0 |             0 |       397
+     1610 |     +0.0% |       0 |       0 |             0 |       387
+     1620 |     +0.0% |       0 |       0 |             0 |       377
+     1630 |     +0.0% |       0 |       0 |             0 |       367
+     1640 |     +0.0% |       0 |       0 |             0 |       357
+     1650 |     +0.0% |       0 |       0 |             0 |       347
+     1660 |     +0.0% |       0 |       0 |             0 |       337
+     1670 |     +0.0% |       0 |       0 |             0 |       327
+     1680 |     +0.0% |       0 |       0 |             0 |       317
+     1690 |     +0.0% |       0 |       0 |             0 |       307
+     1700 |     +0.0% |       0 |       0 |             0 |       297
+     1710 |     +0.0% |       0 |       0 |             0 |       287
+     1720 |     +0.0% |       0 |       0 |             0 |       277
+     1730 |     +0.0% |       0 |       0 |             0 |       267
+     1740 |     +0.0% |       0 |       0 |             0 |       257
+     1750 |     +0.0% |       0 |       0 |             0 |       247
+     1760 |     +0.0% |       0 |       0 |             0 |       237
+     1770 |     +0.0% |       0 |       0 |             0 |       227
+     1780 |     +0.0% |       0 |       0 |             0 |       217
+     1790 |     +0.0% |       0 |       0 |             0 |       207
+     1800 |     +0.0% |       0 |       0 |             0 |       197
+     1810 |     +0.0% |       0 |       0 |             0 |       187
+     1820 |     +0.0% |       0 |       0 |             0 |       177
+     1830 |     +0.0% |       0 |       0 |             0 |       167
+     1840 |     +0.0% |       0 |       0 |             0 |       157
+     1850 |     +0.0% |       0 |       0 |             0 |       147
+     1860 |     +0.0% |       0 |       0 |             0 |       137
+     1870 |     +0.0% |       0 |       0 |             0 |       127
+     1880 |     +0.0% |       0 |       0 |             0 |       117
+     1890 |     +0.0% |       0 |       0 |             0 |       107
+     1900 |     +0.0% |       0 |       0 |             0 |        97
+     1910 |     +0.0% |       0 |       0 |             0 |        87
+     1920 |     +0.0% |       0 |       0 |             0 |        77
+     1930 |     +0.0% |       0 |       0 |             0 |        67
+     1940 |     +0.0% |       0 |       0 |             0 |        57
+     1950 |     +0.0% |       0 |       0 |             0 |        47
+     1960 |     +0.0% |       0 |       0 |             0 |        37
+     1970 |     +0.0% |       0 |       0 |             0 |        27
+     1980 |     +0.0% |       0 |       0 |             0 |        17
+     1990 |     +0.0% |       0 |       0 |             0 |         7
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+global_route -start_incremental
+detailed_placement
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL           10792.1 u
+legalized HPWL          10792.1 u
+delta HPWL                    0 %
+
+global_route -end_incremental -congestion_report_file /home/DM26_060/booth_mac/step2_work/orfs/seq/reports/nangate45/booth_mac_seq/s2_02_p0p70/congestion_post_repair_design.rpt
+Repair setup and hold violations...
+repair_timing -verbose -setup_margin 0 -repair_tns 100
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 16 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 16 out of 16 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   TNS      |  Viol  | Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpt
+--------------------------------------------------------------------------------------------------------------
+        0 |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.009 |       -0.1 |     16 | Result[25]$_DFFE_PN0P_/D
+        3 |       0 |       2 |        0 |      0 |     0 |    +0.0% |   -0.003 |       -0.0 |     14 | Result[9]$_DFFE_PN0P_/D
+        4 |       0 |       2 |        0 |      0 |     0 |    +0.0% |   -0.003 |       -0.0 |     13 | Result[9]$_DFFE_PN0P_/D
+        5 |       0 |       2 |        0 |      0 |     0 |    +0.0% |   -0.003 |       -0.0 |     12 | Result[9]$_DFFE_PN0P_/D
+        6 |       0 |       2 |        0 |      0 |     0 |    +0.0% |   -0.003 |       -0.0 |     11 | Result[9]$_DFFE_PN0P_/D
+        7 |       0 |       2 |        0 |      0 |     0 |    +0.0% |   -0.003 |       -0.0 |     10 | Result[9]$_DFFE_PN0P_/D
+        8 |       0 |       2 |        0 |      0 |     0 |    +0.0% |   -0.003 |       -0.0 |      9 | Result[9]$_DFFE_PN0P_/D
+       10 |       0 |       2 |        2 |      0 |     0 |    +0.1% |    0.002 |        0.0 |      8 | Result[19]$_DFFE_PN0P_/D
+       10 |       0 |       2 |        2 |      0 |     0 |    +0.1% |    0.002 |        0.0 |      7 | Result[19]$_DFFE_PN0P_/D
+       11 |       0 |       2 |        2 |      0 |     0 |    +0.1% |    0.002 |        0.0 |      6 | Result[19]$_DFFE_PN0P_/D
+       12 |       0 |       2 |        2 |      0 |     0 |    +0.1% |    0.002 |        0.0 |      5 | Result[19]$_DFFE_PN0P_/D
+       13 |       0 |       2 |        2 |      0 |     0 |    +0.1% |    0.002 |        0.0 |      4 | Result[19]$_DFFE_PN0P_/D
+       14 |       0 |       2 |        2 |      0 |     0 |    +0.1% |    0.002 |        0.0 |      3 | Result[19]$_DFFE_PN0P_/D
+       15 |       0 |       2 |        2 |      0 |     0 |    +0.1% |    0.002 |        0.0 |      2 | Result[19]$_DFFE_PN0P_/D
+       16 |       0 |       2 |        2 |      0 |     0 |    +0.1% |    0.002 |        0.0 |      1 | Result[19]$_DFFE_PN0P_/D
+       17 |       0 |       2 |        2 |      0 |     0 |    +0.1% |    0.002 |        0.0 |      0 | Result[19]$_DFFE_PN0P_/D
+       18 |       0 |       2 |        2 |      0 |     0 |    +0.1% |    0.002 |        0.0 |      0 | Result[19]$_DFFE_PN0P_/D
+       19 |       0 |       2 |        2 |      0 |     0 |    +0.1% |    0.002 |        0.0 |      0 | Result[19]$_DFFE_PN0P_/D
+    final |       0 |       2 |        2 |      0 |     0 |    +0.1% |    0.002 |        0.0 |      0 | Result[19]$_DFFE_PN0P_/D
+--------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0040] Inserted 2 buffers.
+[INFO RSZ-0051] Resized 2 instances: 2 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0033] No hold violations found.
+global_route -start_incremental
+detailed_placement
+Placement Analysis
+---------------------------------
+total displacement          4.5 u
+average displacement        0.0 u
+max displacement            1.4 u
+original HPWL           10798.4 u
+legalized HPWL          10801.8 u
+delta HPWL                    0 %
+
+global_route -end_incremental -congestion_report_file /home/DM26_060/booth_mac/step2_work/orfs/seq/reports/nangate45/booth_mac_seq/s2_02_p0p70/congestion_post_repair_timing.rpt
+global_route -start_incremental
+global_route -end_incremental -congestion_report_file /home/DM26_060/booth_mac/step2_work/orfs/seq/reports/nangate45/booth_mac_seq/s2_02_p0p70/congestion_post_recover_power.rpt
+Repair antennas...
+[WARNING GRT-0246] No diode with LEF class CORE ANTENNACELL found.
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Estimate parasitics...
+Report metrics stage 5, global route...
+
+==========================================================================
+global route report_design_area
+--------------------------------------------------------------------------
+Design area 2382 u^2 41% utilization.
+[INFO FLW-0007] clock core_clock period 0.700000
+[INFO FLW-0008] Clock core_clock period 0.663
+[INFO FLW-0009] Clock core_clock slack 0.002
+[INFO FLW-0011] Path endpoint path count 420
+Elapsed time: 0:22.24[h:]min:sec. CPU time: user 45.36 sys 0.94 (208%). Peak memory: 203992KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+5_1_grt                           22            199 ee0614d8ac244b57fc4c

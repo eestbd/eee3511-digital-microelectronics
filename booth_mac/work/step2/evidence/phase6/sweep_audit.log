@@ -1,0 +1,17 @@
+FROZEN_INPUT_MATCH rtl/adder.v 7bfecff3a9aecd4b2d85f11f670a4aa00cf216cfd72b8fccbec19a6ab14ef465
+FROZEN_INPUT_MATCH rtl/booth_enc.v eaf9cd550dd97b586b98c272727eebf552751dd5da07098ed2a9c2eeb77b72a1
+FROZEN_INPUT_MATCH rtl/booth_mac_seq.v ed3fe28a2e7e782b15a200d1b5f62520ef7b3b54eed590b3c6b424da3d04d83e
+FROZEN_INPUT_MATCH tb/tb_booth_mac.v 231c28316cc29d0b651ba488aea3497c5c12c5654e6206dfd202801255d6b77a
+FROZEN_INPUT_MATCH orfs/seq/config.mk 54d7925d821d648253a04caf90ac0fa56850bd1813eba8340c3b6844b7d2ba98
+SOURCE: entire local 1/2/3/4-bit CLA body preserved; only interblock P/G prefix network changed
+  Prefix: truncated Brent-Kung up+down, every final carry from inclusive group prefix & cin
+  W32: 8 full groups; W41: 10 full groups + 1-bit group; every * is compile-time index/width only
+  Top frozen u_calc W32, u_final W41; Booth encoder/top RTL/TB/config unchanged.
+Parent selected archive 97/97; exact six parent input hashes; Step2 frozen 5/5; only adder changed
+Functional raw archive 55/55; actual CLA/legacy/full/wave PASS bound to physical sources
+Parent SDC exact SHA and Q03 reset false-path retained
+s2_01_p0p75: recorded/reparsed COMPLETE/PASS; archive 97/97; source 5/5; native hashes 4/4+5/5; SDC/environment/command/functional gate verified when present
+s2_02_p0p70: recorded/reparsed COMPLETE/PASS; archive 97/97; source 5/5; native hashes 4/4+5/5; SDC/environment/command/functional gate verified when present
+s2_03_p0p65: recorded/reparsed COMPLETE/FAIL; archive 97/97; source 5/5; native hashes 4/4+5/5; SDC/environment/command/functional gate verified when present
+Smallest observed complete PASS 0.70 ns (s2_02_p0p70); adjacent lower complete FAIL(s): ['s2_03_p0p65']
+SWEEP AUDIT PASS (3 sealed raw archives and exact summary reparse; CHECK/error never timing evidence). Not standalone Step2/gain/boundary judgment.

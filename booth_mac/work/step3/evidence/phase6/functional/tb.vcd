@@ -1,0 +1,3029 @@
+$date
+	Mon Dec  7 22:47:03 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_booth_mac $end
+$var wire 1 ! out_valid $end
+$var wire 40 " Result [39:0] $end
+$var parameter 32 # FULL_PLAN $end
+$var parameter 41 $ MAX40 $end
+$var parameter 41 % MIN40 $end
+$var parameter 32 & RANDOM_N $end
+$var parameter 32 ' RANDOM_SEED $end
+$var parameter 32 ( WAVE_PLAN $end
+$var reg 16 ) A [15:0] $end
+$var reg 16 * B [15:0] $end
+$var reg 16 + a_rand [15:0] $end
+$var reg 16 , b_rand [15:0] $end
+$var reg 1 - clk $end
+$var reg 1 . have_last_accept $end
+$var reg 1 / in_valid $end
+$var reg 64 0 last_accept [63:0] $end
+$var reg 2 1 op [1:0] $end
+$var reg 2 2 op_rand [1:0] $end
+$var reg 40 3 ref_result [39:0] $end
+$var reg 1 4 rst_n $end
+$var integer 32 5 g_abort [31:0] $end
+$var integer 32 6 g_async [31:0] $end
+$var integer 32 7 g_comp [31:0] $end
+$var integer 32 8 g_edge [31:0] $end
+$var integer 32 9 g_fail [31:0] $end
+$var integer 32 : g_latency [31:0] $end
+$var integer 32 ; g_literal [31:0] $end
+$var integer 32 < g_obs [31:0] $end
+$var integer 32 = g_op_pass [31:0] $end
+$var integer 32 > g_req [31:0] $end
+$var integer 32 ? i [31:0] $end
+$var integer 32 @ j [31:0] $end
+$var integer 32 A k [31:0] $end
+$var integer 32 B n_aborted [31:0] $end
+$var integer 32 C n_async [31:0] $end
+$var integer 32 D n_b2b [31:0] $end
+$var integer 32 E n_busy [31:0] $end
+$var integer 32 F n_completed [31:0] $end
+$var integer 32 G n_edges [31:0] $end
+$var integer 32 H n_extra [31:0] $end
+$var integer 32 I n_fail [31:0] $end
+$var integer 32 J n_groups [31:0] $end
+$var integer 32 K n_latency [31:0] $end
+$var integer 32 L n_literals [31:0] $end
+$var integer 32 M n_observed [31:0] $end
+$var integer 32 N n_op_pass [31:0] $end
+$var integer 32 O n_pass [31:0] $end
+$var integer 32 P n_random [31:0] $end
+$var integer 32 Q n_requests [31:0] $end
+$var integer 32 R n_timeout [31:0] $end
+$var integer 32 S random_zero [31:0] $end
+$var integer 32 T seed [31:0] $end
+$var integer 32 U wave_only [31:0] $end
+$scope function golden $end
+$var reg 32 V a32 [31:0] $end
+$var reg 32 W b32 [31:0] $end
+$var reg 40 X previous [39:0] $end
+$var reg 41 Y previous41 [40:0] $end
+$var reg 41 Z product41 [40:0] $end
+$var reg 32 [ product_ref [31:0] $end
+$var reg 16 \ t_a [15:0] $end
+$var reg 16 ] t_b [15:0] $end
+$var reg 2 ^ t_op [1:0] $end
+$var reg 41 _ wide_ref [40:0] $end
+$upscope $end
+$scope module dut $end
+$var wire 16 ` A [15:0] $end
+$var wire 16 a B [15:0] $end
+$var wire 32 b Y [31:0] $end
+$var wire 1 - clk $end
+$var wire 41 c final_b [40:0] $end
+$var wire 1 / in_valid $end
+$var wire 2 d op [1:0] $end
+$var wire 1 4 rst_n $end
+$var wire 1 e two $end
+$var wire 1 f sub_final $end
+$var wire 41 g result41 [40:0] $end
+$var wire 41 h product41 [40:0] $end
+$var wire 1 i one $end
+$var wire 1 j neg $end
+$var wire 41 k final_sum [40:0] $end
+$var wire 32 l e0_pp [31:0] $end
+$var wire 32 m e0_pos32 [31:0] $end
+$var wire 32 n e0_neg32 [31:0] $end
+$var wire 17 o e0_neg17 [16:0] $end
+$var wire 32 p X [31:0] $end
+$var wire 32 q D [31:0] $end
+$var parameter 2 r CALC $end
+$var parameter 2 s DONE $end
+$var parameter 2 t IDLE $end
+$var reg 32 u R [31:0] $end
+$var reg 40 v Result [39:0] $end
+$var reg 32 w S [31:0] $end
+$var reg 16 x a_r [15:0] $end
+$var reg 16 y b_r [15:0] $end
+$var reg 3 z cnt [2:0] $end
+$var reg 41 { final_sum_r [40:0] $end
+$var reg 2 | op_r [1:0] $end
+$var reg 1 ! out_valid $end
+$var reg 16 } q [15:0] $end
+$var reg 1 ~ q_prev $end
+$var reg 2 !" state [1:0] $end
+$scope module u_calc $end
+$var wire 32 "" a [31:0] $end
+$var wire 32 #" b [31:0] $end
+$var wire 32 $" up_p [31:0] $end
+$var wire 32 %" up_g [31:0] $end
+$var wire 32 &" s [31:0] $end
+$var wire 24 '" down_p [23:0] $end
+$var wire 24 (" down_g [23:0] $end
+$var wire 1 )" cout $end
+$var wire 1 j cin $end
+$var wire 9 *" block_carry [8:0] $end
+$var parameter 33 +" BLOCKS $end
+$var parameter 33 ," DOWN_LEVELS $end
+$var parameter 32 -" UP_LEVELS $end
+$var parameter 32 ." W $end
+$scope function ceil_log2 $end
+$var integer 32 /" n [31:0] $end
+$var integer 32 0" remainder [31:0] $end
+$upscope $end
+$scope begin g_block[0] $end
+$var wire 4 1" g [3:0] $end
+$var wire 4 2" p [3:0] $end
+$var wire 1 3" group_p $end
+$var wire 1 4" group_g $end
+$var wire 4 5" c [3:0] $end
+$var parameter 32 6" BW $end
+$var parameter 32 7" LOW $end
+$var parameter 2 8" k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[1] $end
+$var wire 4 9" g [3:0] $end
+$var wire 4 :" p [3:0] $end
+$var wire 1 ;" group_p $end
+$var wire 1 <" group_g $end
+$var wire 4 =" c [3:0] $end
+$var parameter 32 >" BW $end
+$var parameter 32 ?" LOW $end
+$var parameter 2 @" k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[2] $end
+$var wire 4 A" g [3:0] $end
+$var wire 4 B" p [3:0] $end
+$var wire 1 C" group_p $end
+$var wire 1 D" group_g $end
+$var wire 4 E" c [3:0] $end
+$var parameter 32 F" BW $end
+$var parameter 32 G" LOW $end
+$var parameter 3 H" k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[3] $end
+$var wire 4 I" g [3:0] $end
+$var wire 4 J" p [3:0] $end
+$var wire 1 K" group_p $end
+$var wire 1 L" group_g $end
+$var wire 4 M" c [3:0] $end
+$var parameter 32 N" BW $end
+$var parameter 32 O" LOW $end
+$var parameter 3 P" k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[4] $end
+$var wire 4 Q" g [3:0] $end
+$var wire 4 R" p [3:0] $end
+$var wire 1 S" group_p $end
+$var wire 1 T" group_g $end
+$var wire 4 U" c [3:0] $end
+$var parameter 32 V" BW $end
+$var parameter 32 W" LOW $end
+$var parameter 4 X" k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[5] $end
+$var wire 4 Y" g [3:0] $end
+$var wire 4 Z" p [3:0] $end
+$var wire 1 [" group_p $end
+$var wire 1 \" group_g $end
+$var wire 4 ]" c [3:0] $end
+$var parameter 32 ^" BW $end
+$var parameter 32 _" LOW $end
+$var parameter 4 `" k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[6] $end
+$var wire 4 a" g [3:0] $end
+$var wire 4 b" p [3:0] $end
+$var wire 1 c" group_p $end
+$var wire 1 d" group_g $end
+$var wire 4 e" c [3:0] $end
+$var parameter 32 f" BW $end
+$var parameter 32 g" LOW $end
+$var parameter 4 h" k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[7] $end
+$var wire 4 i" g [3:0] $end
+$var wire 4 j" p [3:0] $end
+$var wire 1 k" group_p $end
+$var wire 1 l" group_g $end
+$var wire 4 m" c [3:0] $end
+$var parameter 32 n" BW $end
+$var parameter 32 o" LOW $end
+$var parameter 4 p" k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_down[0] $end
+$var parameter 33 q" DIST $end
+$var parameter 2 r" d $end
+$scope begin g_node[0] $end
+$var parameter 2 s" di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[1] $end
+$var parameter 2 t" di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[2] $end
+$var parameter 3 u" di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[3] $end
+$var parameter 3 v" di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[4] $end
+$var parameter 4 w" di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[5] $end
+$var parameter 4 x" di $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[6] $end
+$var parameter 4 y" di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[7] $end
+$var parameter 4 z" di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin g_down[1] $end
+$var parameter 32 {" DIST $end
+$var parameter 2 |" d $end
+$scope begin g_node[0] $end
+$var parameter 2 }" di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[1] $end
+$var parameter 2 ~" di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[2] $end
+$var parameter 3 !# di $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[3] $end
+$var parameter 3 "# di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[4] $end
+$var parameter 4 ## di $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[5] $end
+$var parameter 4 $# di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[6] $end
+$var parameter 4 %# di $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[7] $end
+$var parameter 4 &# di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin g_prefix_carry[0] $end
+$var parameter 2 '# i $end
+$upscope $end
+$scope begin g_prefix_carry[1] $end
+$var parameter 2 (# i $end
+$upscope $end
+$scope begin g_prefix_carry[2] $end
+$var parameter 3 )# i $end
+$upscope $end
+$scope begin g_prefix_carry[3] $end
+$var parameter 3 *# i $end
+$upscope $end
+$scope begin g_prefix_carry[4] $end
+$var parameter 4 +# i $end
+$upscope $end
+$scope begin g_prefix_carry[5] $end
+$var parameter 4 ,# i $end
+$upscope $end
+$scope begin g_prefix_carry[6] $end
+$var parameter 4 -# i $end
+$upscope $end
+$scope begin g_prefix_carry[7] $end
+$var parameter 4 .# i $end
+$upscope $end
+$scope begin g_up[0] $end
+$var parameter 32 /# DIST $end
+$var parameter 2 0# u $end
+$scope begin g_node[0] $end
+$var parameter 2 1# ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[1] $end
+$var parameter 2 2# ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[2] $end
+$var parameter 3 3# ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[3] $end
+$var parameter 3 4# ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[4] $end
+$var parameter 4 5# ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[5] $end
+$var parameter 4 6# ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[6] $end
+$var parameter 4 7# ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[7] $end
+$var parameter 4 8# ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin g_up[1] $end
+$var parameter 33 9# DIST $end
+$var parameter 2 :# u $end
+$scope begin g_node[0] $end
+$var parameter 2 ;# ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[1] $end
+$var parameter 2 <# ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[2] $end
+$var parameter 3 =# ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[3] $end
+$var parameter 3 ># ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[4] $end
+$var parameter 4 ?# ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[5] $end
+$var parameter 4 @# ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[6] $end
+$var parameter 4 A# ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[7] $end
+$var parameter 4 B# ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin g_up[2] $end
+$var parameter 34 C# DIST $end
+$var parameter 3 D# u $end
+$scope begin g_node[0] $end
+$var parameter 2 E# ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[1] $end
+$var parameter 2 F# ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[2] $end
+$var parameter 3 G# ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[3] $end
+$var parameter 3 H# ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[4] $end
+$var parameter 4 I# ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[5] $end
+$var parameter 4 J# ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[6] $end
+$var parameter 4 K# ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[7] $end
+$var parameter 4 L# ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module u_e0_neg $end
+$var wire 17 M# a [16:0] $end
+$var wire 17 N# b [16:0] $end
+$var wire 1 O# cin $end
+$var wire 20 P# up_p [19:0] $end
+$var wire 20 Q# up_g [19:0] $end
+$var wire 17 R# s [16:0] $end
+$var wire 15 S# down_p [14:0] $end
+$var wire 15 T# down_g [14:0] $end
+$var wire 1 U# cout $end
+$var wire 6 V# block_carry [5:0] $end
+$var parameter 33 W# BLOCKS $end
+$var parameter 33 X# DOWN_LEVELS $end
+$var parameter 32 Y# UP_LEVELS $end
+$var parameter 32 Z# W $end
+$scope function ceil_log2 $end
+$var integer 32 [# n [31:0] $end
+$var integer 32 \# remainder [31:0] $end
+$upscope $end
+$scope begin g_block[0] $end
+$var wire 4 ]# g [3:0] $end
+$var wire 4 ^# p [3:0] $end
+$var wire 1 _# group_p $end
+$var wire 1 `# group_g $end
+$var wire 4 a# c [3:0] $end
+$var parameter 32 b# BW $end
+$var parameter 32 c# LOW $end
+$var parameter 2 d# k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[1] $end
+$var wire 4 e# g [3:0] $end
+$var wire 4 f# p [3:0] $end
+$var wire 1 g# group_p $end
+$var wire 1 h# group_g $end
+$var wire 4 i# c [3:0] $end
+$var parameter 32 j# BW $end
+$var parameter 32 k# LOW $end
+$var parameter 2 l# k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[2] $end
+$var wire 4 m# g [3:0] $end
+$var wire 4 n# p [3:0] $end
+$var wire 1 o# group_p $end
+$var wire 1 p# group_g $end
+$var wire 4 q# c [3:0] $end
+$var parameter 32 r# BW $end
+$var parameter 32 s# LOW $end
+$var parameter 3 t# k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[3] $end
+$var wire 4 u# g [3:0] $end
+$var wire 4 v# p [3:0] $end
+$var wire 1 w# group_p $end
+$var wire 1 x# group_g $end
+$var wire 4 y# c [3:0] $end
+$var parameter 32 z# BW $end
+$var parameter 32 {# LOW $end
+$var parameter 3 |# k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[4] $end
+$var wire 1 }# c $end
+$var wire 1 ~# g $end
+$var wire 1 !$ p $end
+$var wire 1 "$ group_p $end
+$var wire 1 #$ group_g $end
+$var parameter 32 $$ BW $end
+$var parameter 32 %$ LOW $end
+$var parameter 4 &$ k $end
+$scope begin g_width1 $end
+$upscope $end
+$upscope $end
+$scope begin g_down[0] $end
+$var parameter 33 '$ DIST $end
+$var parameter 2 ($ d $end
+$scope begin g_node[0] $end
+$var parameter 2 )$ di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[1] $end
+$var parameter 2 *$ di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[2] $end
+$var parameter 3 +$ di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[3] $end
+$var parameter 3 ,$ di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[4] $end
+$var parameter 4 -$ di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin g_down[1] $end
+$var parameter 32 .$ DIST $end
+$var parameter 2 /$ d $end
+$scope begin g_node[0] $end
+$var parameter 2 0$ di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[1] $end
+$var parameter 2 1$ di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[2] $end
+$var parameter 3 2$ di $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[3] $end
+$var parameter 3 3$ di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[4] $end
+$var parameter 4 4$ di $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin g_prefix_carry[0] $end
+$var parameter 2 5$ i $end
+$upscope $end
+$scope begin g_prefix_carry[1] $end
+$var parameter 2 6$ i $end
+$upscope $end
+$scope begin g_prefix_carry[2] $end
+$var parameter 3 7$ i $end
+$upscope $end
+$scope begin g_prefix_carry[3] $end
+$var parameter 3 8$ i $end
+$upscope $end
+$scope begin g_prefix_carry[4] $end
+$var parameter 4 9$ i $end
+$upscope $end
+$scope begin g_up[0] $end
+$var parameter 32 :$ DIST $end
+$var parameter 2 ;$ u $end
+$scope begin g_node[0] $end
+$var parameter 2 <$ ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[1] $end
+$var parameter 2 =$ ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[2] $end
+$var parameter 3 >$ ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[3] $end
+$var parameter 3 ?$ ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[4] $end
+$var parameter 4 @$ ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin g_up[1] $end
+$var parameter 33 A$ DIST $end
+$var parameter 2 B$ u $end
+$scope begin g_node[0] $end
+$var parameter 2 C$ ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[1] $end
+$var parameter 2 D$ ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[2] $end
+$var parameter 3 E$ ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[3] $end
+$var parameter 3 F$ ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[4] $end
+$var parameter 4 G$ ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin g_up[2] $end
+$var parameter 34 H$ DIST $end
+$var parameter 3 I$ u $end
+$scope begin g_node[0] $end
+$var parameter 2 J$ ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[1] $end
+$var parameter 2 K$ ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[2] $end
+$var parameter 3 L$ ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[3] $end
+$var parameter 3 M$ ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[4] $end
+$var parameter 4 N$ ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module u_enc $end
+$var wire 3 O$ bits [2:0] $end
+$var wire 1 j neg $end
+$var wire 1 i one $end
+$var wire 1 e two $end
+$upscope $end
+$scope module u_final $end
+$var wire 41 P$ a [40:0] $end
+$var wire 41 Q$ b [40:0] $end
+$var wire 1 f cin $end
+$var wire 55 R$ up_p [54:0] $end
+$var wire 55 S$ up_g [54:0] $end
+$var wire 41 T$ s [40:0] $end
+$var wire 44 U$ down_p [43:0] $end
+$var wire 44 V$ down_g [43:0] $end
+$var wire 1 W$ cout $end
+$var wire 12 X$ block_carry [11:0] $end
+$var parameter 33 Y$ BLOCKS $end
+$var parameter 33 Z$ DOWN_LEVELS $end
+$var parameter 32 [$ UP_LEVELS $end
+$var parameter 32 \$ W $end
+$scope function ceil_log2 $end
+$var integer 32 ]$ n [31:0] $end
+$var integer 32 ^$ remainder [31:0] $end
+$upscope $end
+$scope begin g_block[0] $end
+$var wire 4 _$ g [3:0] $end
+$var wire 4 `$ p [3:0] $end
+$var wire 1 a$ group_p $end
+$var wire 1 b$ group_g $end
+$var wire 4 c$ c [3:0] $end
+$var parameter 32 d$ BW $end
+$var parameter 32 e$ LOW $end
+$var parameter 2 f$ k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[1] $end
+$var wire 4 g$ g [3:0] $end
+$var wire 4 h$ p [3:0] $end
+$var wire 1 i$ group_p $end
+$var wire 1 j$ group_g $end
+$var wire 4 k$ c [3:0] $end
+$var parameter 32 l$ BW $end
+$var parameter 32 m$ LOW $end
+$var parameter 2 n$ k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[2] $end
+$var wire 4 o$ g [3:0] $end
+$var wire 4 p$ p [3:0] $end
+$var wire 1 q$ group_p $end
+$var wire 1 r$ group_g $end
+$var wire 4 s$ c [3:0] $end
+$var parameter 32 t$ BW $end
+$var parameter 32 u$ LOW $end
+$var parameter 3 v$ k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[3] $end
+$var wire 4 w$ g [3:0] $end
+$var wire 4 x$ p [3:0] $end
+$var wire 1 y$ group_p $end
+$var wire 1 z$ group_g $end
+$var wire 4 {$ c [3:0] $end
+$var parameter 32 |$ BW $end
+$var parameter 32 }$ LOW $end
+$var parameter 3 ~$ k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[4] $end
+$var wire 4 !% g [3:0] $end
+$var wire 4 "% p [3:0] $end
+$var wire 1 #% group_p $end
+$var wire 1 $% group_g $end
+$var wire 4 %% c [3:0] $end
+$var parameter 32 &% BW $end
+$var parameter 32 '% LOW $end
+$var parameter 4 (% k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[5] $end
+$var wire 4 )% g [3:0] $end
+$var wire 4 *% p [3:0] $end
+$var wire 1 +% group_p $end
+$var wire 1 ,% group_g $end
+$var wire 4 -% c [3:0] $end
+$var parameter 32 .% BW $end
+$var parameter 32 /% LOW $end
+$var parameter 4 0% k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[6] $end
+$var wire 4 1% g [3:0] $end
+$var wire 4 2% p [3:0] $end
+$var wire 1 3% group_p $end
+$var wire 1 4% group_g $end
+$var wire 4 5% c [3:0] $end
+$var parameter 32 6% BW $end
+$var parameter 32 7% LOW $end
+$var parameter 4 8% k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[7] $end
+$var wire 4 9% g [3:0] $end
+$var wire 4 :% p [3:0] $end
+$var wire 1 ;% group_p $end
+$var wire 1 <% group_g $end
+$var wire 4 =% c [3:0] $end
+$var parameter 32 >% BW $end
+$var parameter 32 ?% LOW $end
+$var parameter 4 @% k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[8] $end
+$var wire 4 A% g [3:0] $end
+$var wire 4 B% p [3:0] $end
+$var wire 1 C% group_p $end
+$var wire 1 D% group_g $end
+$var wire 4 E% c [3:0] $end
+$var parameter 32 F% BW $end
+$var parameter 32 G% LOW $end
+$var parameter 5 H% k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[9] $end
+$var wire 4 I% g [3:0] $end
+$var wire 4 J% p [3:0] $end
+$var wire 1 K% group_p $end
+$var wire 1 L% group_g $end
+$var wire 4 M% c [3:0] $end
+$var parameter 32 N% BW $end
+$var parameter 32 O% LOW $end
+$var parameter 5 P% k $end
+$scope begin g_carry1 $end
+$upscope $end
+$scope begin g_carry2 $end
+$upscope $end
+$scope begin g_carry3 $end
+$upscope $end
+$scope begin g_width4 $end
+$upscope $end
+$upscope $end
+$scope begin g_block[10] $end
+$var wire 1 Q% c $end
+$var wire 1 R% g $end
+$var wire 1 S% p $end
+$var wire 1 T% group_p $end
+$var wire 1 U% group_g $end
+$var parameter 32 V% BW $end
+$var parameter 32 W% LOW $end
+$var parameter 5 X% k $end
+$scope begin g_width1 $end
+$upscope $end
+$upscope $end
+$scope begin g_down[0] $end
+$var parameter 34 Y% DIST $end
+$var parameter 2 Z% d $end
+$scope begin g_node[0] $end
+$var parameter 2 [% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[1] $end
+$var parameter 2 \% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[2] $end
+$var parameter 3 ]% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[3] $end
+$var parameter 3 ^% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[4] $end
+$var parameter 4 _% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[5] $end
+$var parameter 4 `% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[6] $end
+$var parameter 4 a% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[7] $end
+$var parameter 4 b% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[8] $end
+$var parameter 5 c% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[9] $end
+$var parameter 5 d% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[10] $end
+$var parameter 5 e% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin g_down[1] $end
+$var parameter 33 f% DIST $end
+$var parameter 2 g% d $end
+$scope begin g_node[0] $end
+$var parameter 2 h% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[1] $end
+$var parameter 2 i% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[2] $end
+$var parameter 3 j% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[3] $end
+$var parameter 3 k% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[4] $end
+$var parameter 4 l% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[5] $end
+$var parameter 4 m% di $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[6] $end
+$var parameter 4 n% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[7] $end
+$var parameter 4 o% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[8] $end
+$var parameter 5 p% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[9] $end
+$var parameter 5 q% di $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[10] $end
+$var parameter 5 r% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin g_down[2] $end
+$var parameter 32 s% DIST $end
+$var parameter 3 t% d $end
+$scope begin g_node[0] $end
+$var parameter 2 u% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[1] $end
+$var parameter 2 v% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[2] $end
+$var parameter 3 w% di $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[3] $end
+$var parameter 3 x% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[4] $end
+$var parameter 4 y% di $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[5] $end
+$var parameter 4 z% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[6] $end
+$var parameter 4 {% di $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[7] $end
+$var parameter 4 |% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[8] $end
+$var parameter 5 }% di $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[9] $end
+$var parameter 5 ~% di $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[10] $end
+$var parameter 5 !& di $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin g_prefix_carry[0] $end
+$var parameter 2 "& i $end
+$upscope $end
+$scope begin g_prefix_carry[1] $end
+$var parameter 2 #& i $end
+$upscope $end
+$scope begin g_prefix_carry[2] $end
+$var parameter 3 $& i $end
+$upscope $end
+$scope begin g_prefix_carry[3] $end
+$var parameter 3 %& i $end
+$upscope $end
+$scope begin g_prefix_carry[4] $end
+$var parameter 4 && i $end
+$upscope $end
+$scope begin g_prefix_carry[5] $end
+$var parameter 4 '& i $end
+$upscope $end
+$scope begin g_prefix_carry[6] $end
+$var parameter 4 (& i $end
+$upscope $end
+$scope begin g_prefix_carry[7] $end
+$var parameter 4 )& i $end
+$upscope $end
+$scope begin g_prefix_carry[8] $end
+$var parameter 5 *& i $end
+$upscope $end
+$scope begin g_prefix_carry[9] $end
+$var parameter 5 +& i $end
+$upscope $end
+$scope begin g_prefix_carry[10] $end
+$var parameter 5 ,& i $end
+$upscope $end
+$scope begin g_up[0] $end
+$var parameter 32 -& DIST $end
+$var parameter 2 .& u $end
+$scope begin g_node[0] $end
+$var parameter 2 /& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[1] $end
+$var parameter 2 0& ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[2] $end
+$var parameter 3 1& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[3] $end
+$var parameter 3 2& ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[4] $end
+$var parameter 4 3& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[5] $end
+$var parameter 4 4& ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[6] $end
+$var parameter 4 5& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[7] $end
+$var parameter 4 6& ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[8] $end
+$var parameter 5 7& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[9] $end
+$var parameter 5 8& ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[10] $end
+$var parameter 5 9& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin g_up[1] $end
+$var parameter 33 :& DIST $end
+$var parameter 2 ;& u $end
+$scope begin g_node[0] $end
+$var parameter 2 <& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[1] $end
+$var parameter 2 =& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[2] $end
+$var parameter 3 >& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[3] $end
+$var parameter 3 ?& ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[4] $end
+$var parameter 4 @& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[5] $end
+$var parameter 4 A& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[6] $end
+$var parameter 4 B& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[7] $end
+$var parameter 4 C& ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[8] $end
+$var parameter 5 D& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[9] $end
+$var parameter 5 E& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[10] $end
+$var parameter 5 F& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin g_up[2] $end
+$var parameter 34 G& DIST $end
+$var parameter 3 H& u $end
+$scope begin g_node[0] $end
+$var parameter 2 I& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[1] $end
+$var parameter 2 J& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[2] $end
+$var parameter 3 K& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[3] $end
+$var parameter 3 L& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[4] $end
+$var parameter 4 M& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[5] $end
+$var parameter 4 N& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[6] $end
+$var parameter 4 O& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[7] $end
+$var parameter 4 P& ui $end
+$scope begin g_merge $end
+$upscope $end
+$upscope $end
+$scope begin g_node[8] $end
+$var parameter 5 Q& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[9] $end
+$var parameter 5 R& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[10] $end
+$var parameter 5 S& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin g_up[3] $end
+$var parameter 35 T& DIST $end
+$var parameter 3 U& u $end
+$scope begin g_node[0] $end
+$var parameter 2 V& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[1] $end
+$var parameter 2 W& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[2] $end
+$var parameter 3 X& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[3] $end
+$var parameter 3 Y& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[4] $end
+$var parameter 4 Z& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[5] $end
+$var parameter 4 [& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[6] $end
+$var parameter 4 \& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[7] $end
+$var parameter 4 ]& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[8] $end
+$var parameter 5 ^& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[9] $end
+$var parameter 5 _& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$scope begin g_node[10] $end
+$var parameter 5 `& ui $end
+$scope begin g_copy $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope task abort_request $end
+$var reg 16 a& t_a [15:0] $end
+$var reg 16 b& t_b [15:0] $end
+$var reg 2 c& t_op [1:0] $end
+$var integer 32 d& gid [31:0] $end
+$var integer 32 e& last_edge [31:0] $end
+$var integer 32 f& t [31:0] $end
+$upscope $end
+$scope task begin_group $end
+$var integer 32 g& gid [31:0] $end
+$upscope $end
+$scope task check $end
+$var reg 40 h& expected [39:0] $end
+$var reg 1 i& expected_valid $end
+$var reg 16 j& req_a [15:0] $end
+$var reg 16 k& req_b [15:0] $end
+$var reg 2 l& req_op [1:0] $end
+$var integer 32 m& edge_id [31:0] $end
+$var integer 32 n& gid [31:0] $end
+$upscope $end
+$scope task end_group $end
+$var reg 1 o& ok $end
+$var integer 32 p& aborts [31:0] $end
+$var integer 32 q& asyncs [31:0] $end
+$var integer 32 r& comp [31:0] $end
+$var integer 32 s& edges [31:0] $end
+$var integer 32 t& gid [31:0] $end
+$var integer 32 u& literals [31:0] $end
+$var integer 32 v& req [31:0] $end
+$upscope $end
+$scope task expect_literal $end
+$var reg 40 w& expected [39:0] $end
+$var reg 384 x& label [383:0] $end
+$var reg 1 y& ok $end
+$var integer 32 z& gid [31:0] $end
+$upscope $end
+$scope task extra_check $end
+$var reg 512 {& label [511:0] $end
+$var reg 1 |& ok $end
+$var integer 32 }& gid [31:0] $end
+$upscope $end
+$scope task final_summary $end
+$var reg 1 ~& ok $end
+$var integer 32 !' plan [31:0] $end
+$upscope $end
+$scope task idle_hold_cycles $end
+$var integer 32 "' cycles [31:0] $end
+$var integer 32 #' gid [31:0] $end
+$var integer 32 $' t [31:0] $end
+$upscope $end
+$scope task reset_and_idle $end
+$var reg 40 %' old_ref [39:0] $end
+$var reg 64 &' reset_time [63:0] $end
+$var reg 96 '' state_label [95:0] $end
+$upscope $end
+$scope task run_op $end
+$var reg 64 (' accept_sample [63:0] $end
+$var reg 64 )' complete_sample [63:0] $end
+$var reg 40 *' held [39:0] $end
+$var reg 40 +' next_ref [39:0] $end
+$var reg 1 ,' poison_busy $end
+$var reg 16 -' t_a [15:0] $end
+$var reg 16 .' t_b [15:0] $end
+$var reg 2 /' t_op [1:0] $end
+$var integer 32 0' edge_id [31:0] $end
+$var integer 32 1' fail_before [31:0] $end
+$var integer 32 2' gid [31:0] $end
+$upscope $end
+$scope task sample_edge $end
+$var reg 40 3' expected [39:0] $end
+$var reg 1 4' expected_valid $end
+$var reg 16 5' req_a [15:0] $end
+$var reg 16 6' req_b [15:0] $end
+$var reg 2 7' req_op [1:0] $end
+$var integer 32 8' edge_id [31:0] $end
+$var integer 32 9' gid [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1010 `&
+b1001 _&
+b1000 ^&
+b111 ]&
+b110 \&
+b101 [&
+b100 Z&
+b11 Y&
+b10 X&
+b1 W&
+b0 V&
+b11 U&
+b1000 T&
+b1010 S&
+b1001 R&
+b1000 Q&
+b111 P&
+b110 O&
+b101 N&
+b100 M&
+b11 L&
+b10 K&
+b1 J&
+b0 I&
+b10 H&
+b100 G&
+b1010 F&
+b1001 E&
+b1000 D&
+b111 C&
+b110 B&
+b101 A&
+b100 @&
+b11 ?&
+b10 >&
+b1 =&
+b0 <&
+b1 ;&
+b10 :&
+b1010 9&
+b1001 8&
+b1000 7&
+b111 6&
+b110 5&
+b101 4&
+b100 3&
+b11 2&
+b10 1&
+b1 0&
+b0 /&
+b0 .&
+b1 -&
+b1010 ,&
+b1001 +&
+b1000 *&
+b111 )&
+b110 (&
+b101 '&
+b100 &&
+b11 %&
+b10 $&
+b1 #&
+b0 "&
+b1010 !&
+b1001 ~%
+b1000 }%
+b111 |%
+b110 {%
+b101 z%
+b100 y%
+b11 x%
+b10 w%
+b1 v%
+b0 u%
+b10 t%
+b1 s%
+b1010 r%
+b1001 q%
+b1000 p%
+b111 o%
+b110 n%
+b101 m%
+b100 l%
+b11 k%
+b10 j%
+b1 i%
+b0 h%
+b1 g%
+b10 f%
+b1010 e%
+b1001 d%
+b1000 c%
+b111 b%
+b110 a%
+b101 `%
+b100 _%
+b11 ^%
+b10 ]%
+b1 \%
+b0 [%
+b0 Z%
+b100 Y%
+b1010 X%
+b101000 W%
+b1 V%
+b1001 P%
+b100100 O%
+b100 N%
+b1000 H%
+b100000 G%
+b100 F%
+b111 @%
+b11100 ?%
+b100 >%
+b110 8%
+b11000 7%
+b100 6%
+b101 0%
+b10100 /%
+b100 .%
+b100 (%
+b10000 '%
+b100 &%
+b11 ~$
+b1100 }$
+b100 |$
+b10 v$
+b1000 u$
+b100 t$
+b1 n$
+b100 m$
+b100 l$
+b0 f$
+b0 e$
+b100 d$
+b101001 \$
+b100 [$
+b11 Z$
+b1011 Y$
+b100 N$
+b11 M$
+b10 L$
+b1 K$
+b0 J$
+b10 I$
+b100 H$
+b100 G$
+b11 F$
+b10 E$
+b1 D$
+b0 C$
+b1 B$
+b10 A$
+b100 @$
+b11 ?$
+b10 >$
+b1 =$
+b0 <$
+b0 ;$
+b1 :$
+b100 9$
+b11 8$
+b10 7$
+b1 6$
+b0 5$
+b100 4$
+b11 3$
+b10 2$
+b1 1$
+b0 0$
+b1 /$
+b1 .$
+b100 -$
+b11 ,$
+b10 +$
+b1 *$
+b0 )$
+b0 ($
+b10 '$
+b100 &$
+b10000 %$
+b1 $$
+b11 |#
+b1100 {#
+b100 z#
+b10 t#
+b1000 s#
+b100 r#
+b1 l#
+b100 k#
+b100 j#
+b0 d#
+b0 c#
+b100 b#
+b10001 Z#
+b11 Y#
+b10 X#
+b101 W#
+b111 L#
+b110 K#
+b101 J#
+b100 I#
+b11 H#
+b10 G#
+b1 F#
+b0 E#
+b10 D#
+b100 C#
+b111 B#
+b110 A#
+b101 @#
+b100 ?#
+b11 >#
+b10 =#
+b1 <#
+b0 ;#
+b1 :#
+b10 9#
+b111 8#
+b110 7#
+b101 6#
+b100 5#
+b11 4#
+b10 3#
+b1 2#
+b0 1#
+b0 0#
+b1 /#
+b111 .#
+b110 -#
+b101 ,#
+b100 +#
+b11 *#
+b10 )#
+b1 (#
+b0 '#
+b111 &#
+b110 %#
+b101 $#
+b100 ##
+b11 "#
+b10 !#
+b1 ~"
+b0 }"
+b1 |"
+b1 {"
+b111 z"
+b110 y"
+b101 x"
+b100 w"
+b11 v"
+b10 u"
+b1 t"
+b0 s"
+b0 r"
+b10 q"
+b111 p"
+b11100 o"
+b100 n"
+b110 h"
+b11000 g"
+b100 f"
+b101 `"
+b10100 _"
+b100 ^"
+b100 X"
+b10000 W"
+b100 V"
+b11 P"
+b1100 O"
+b100 N"
+b10 H"
+b1000 G"
+b100 F"
+b1 @"
+b100 ?"
+b100 >"
+b0 8"
+b0 7"
+b100 6"
+b100000 ."
+b11 -"
+b10 ,"
+b1000 +"
+b0 t
+b10 s
+b1 r
+b11111 (
+b10011010101111001101111011111 '
+b11111010000 &
+b11000000000000000000000000000000000000000 %
+b111111111111111111111111111111111111111 $
+b1000010011111101 #
+$end
+#0
+$dumpvars
+bx 9'
+bx 8'
+bx 7'
+bx 6'
+bx 5'
+x4'
+bx 3'
+bx 2'
+bx 1'
+bx 0'
+bx /'
+bx .'
+bx -'
+x,'
+bx +'
+bx *'
+bx )'
+bx ('
+bx ''
+bx &'
+bx %'
+bx $'
+bx #'
+bx "'
+bx !'
+x~&
+bx }&
+x|&
+bx {&
+bx z&
+xy&
+bx x&
+bx w&
+bx v&
+bx u&
+bx t&
+bx s&
+bx r&
+bx q&
+bx p&
+xo&
+bx n&
+bx m&
+bx l&
+bx k&
+bx j&
+xi&
+bx h&
+bx g&
+bx f&
+bx e&
+bx d&
+bx c&
+bx b&
+bx a&
+xU%
+xT%
+xS%
+xR%
+xQ%
+bx M%
+xL%
+xK%
+bx J%
+bx I%
+bx E%
+xD%
+xC%
+bx B%
+bx A%
+bx =%
+x<%
+x;%
+bx :%
+bx 9%
+bx 5%
+x4%
+x3%
+bx 2%
+bx 1%
+bx -%
+x,%
+x+%
+bx *%
+bx )%
+bx %%
+x$%
+x#%
+bx "%
+bx !%
+bx {$
+xz$
+xy$
+bx x$
+bx w$
+bx s$
+xr$
+xq$
+bx p$
+bx o$
+bx k$
+xj$
+xi$
+bx h$
+bx g$
+bx c$
+xb$
+xa$
+bx `$
+bx _$
+bx ^$
+bx ]$
+bx X$
+xW$
+bx V$
+bx U$
+bx T$
+bx S$
+bx R$
+bx Q$
+bx P$
+bx O$
+0#$
+1"$
+1!$
+0~#
+1}#
+b1111 y#
+0x#
+1w#
+b1111 v#
+b0 u#
+b1111 q#
+0p#
+1o#
+b1111 n#
+b0 m#
+b1111 i#
+0h#
+1g#
+b1111 f#
+b0 e#
+b1111 a#
+0`#
+1_#
+b1111 ^#
+b0 ]#
+bx \#
+bx [#
+b111111 V#
+1U#
+b0 T#
+b111111111111111 S#
+b0 R#
+b0 Q#
+b11111111111111111111 P#
+1O#
+b0 N#
+b11111111111111111 M#
+bx m"
+xl"
+xk"
+bx j"
+bx i"
+bx e"
+xd"
+xc"
+bx b"
+bx a"
+bx ]"
+x\"
+x["
+bx Z"
+bx Y"
+bx U"
+xT"
+xS"
+bx R"
+bx Q"
+bx M"
+xL"
+xK"
+bx J"
+bx I"
+bx E"
+xD"
+xC"
+bx B"
+bx A"
+bx ="
+x<"
+x;"
+bx :"
+bx 9"
+bx 5"
+x4"
+x3"
+bx 2"
+bx 1"
+bx 0"
+bx /"
+bx *"
+x)"
+bx ("
+bx '"
+bx &"
+bx %"
+bx $"
+bx #"
+bx ""
+bx !"
+x~
+bx }
+bx |
+bx {
+bx z
+bx y
+bx x
+bx w
+bx v
+bx u
+bx q
+bx p
+b0 o
+b0 n
+b0 m
+b0 l
+bx k
+xj
+xi
+bx h
+bx g
+xf
+xe
+b0 d
+bx c
+bx b
+b0 a
+b0 `
+bx _
+bx ^
+bx ]
+bx \
+bx [
+bx Z
+bx Y
+bx X
+bx W
+bx V
+b1 U
+b10011010101111001101111011111 T
+b0 S
+b0 R
+b0 Q
+b0 P
+b0 O
+b0 N
+b0 M
+b0 L
+b0 K
+b0 J
+b0 I
+b0 H
+b0 G
+b0 F
+b0 E
+b0 D
+b0 C
+b0 B
+b100 A
+bx @
+bx ?
+bx >
+bx =
+bx <
+bx ;
+bx :
+bx 9
+bx 8
+bx 7
+bx 6
+bx 5
+14
+b0 3
+bx 2
+b0 1
+b0 0
+0/
+0.
+0-
+bx ,
+bx +
+b0 *
+b0 )
+bx "
+x!
+$end
+#1000
+0Q%
+0W$
+0)"
+b0 V$
+b0 U$
+b0 ("
+b0 '"
+b0 q
+b0 &"
+b0 ="
+b0 E"
+b0 M"
+b0 U"
+b0 ]"
+b0 e"
+b0 m"
+b0 E%
+b0 M%
+b0 %"
+b0 $"
+b0 S$
+0b$
+b0 k$
+0j$
+b0 s$
+0r$
+b0 {$
+0z$
+b0 %%
+0$%
+b0 -%
+0,%
+b0 5%
+04%
+b0 =%
+0<%
+0D%
+0L%
+b0 5"
+b0 k
+b0 T$
+b0 R$
+04"
+0<"
+0D"
+0L"
+0T"
+0\"
+0d"
+0l"
+03"
+b0 2"
+0;"
+b0 :"
+0C"
+b0 B"
+0K"
+b0 J"
+0S"
+b0 R"
+0["
+b0 Z"
+0c"
+b0 b"
+0k"
+b0 j"
+b0 *"
+0C%
+b0 B%
+0K%
+b0 J%
+0T%
+0S%
+0U%
+0R%
+0e
+b0 b
+b0 #"
+b0 c$
+0a$
+b0 `$
+b0 _$
+0i$
+b0 h$
+b0 g$
+0q$
+b0 p$
+b0 o$
+0y$
+b0 x$
+b0 w$
+0#%
+b0 "%
+b0 !%
+0+%
+b0 *%
+b0 )%
+03%
+b0 2%
+b0 1%
+0;%
+b0 :%
+b0 9%
+b0 A%
+b0 I%
+0i
+0j
+b0 c
+b0 Q$
+b0 1"
+b0 9"
+b0 A"
+b0 I"
+b0 Q"
+b0 Y"
+b0 a"
+b0 i"
+b0 p
+b0 X$
+b0 g
+b0 P$
+b0 O$
+b0 h
+b0 "
+b0 v
+0!
+b0 {
+0~
+b0 }
+b0 u
+b0 ""
+b0 w
+b0 y
+b0 x
+0f
+b0 |
+b0 z
+b0 !"
+04
+#2000
+b1 O
+0i&
+b0 h&
+b0 k&
+b0 j&
+b0 l&
+b11111111111111111111111111111111 m&
+b0 n&
+b1 C
+#3000
+04'
+b0 3'
+b0 6'
+b0 5'
+b0 7'
+b11111111111111111111111111111110 8'
+b0 9'
+14
+#5000
+1-
+#6000
+b10 O
+b11111111111111111111111111111110 m&
+b1 G
+#10000
+0-
+#15000
+1-
+#16000
+b1010001 +'
+b1010001 _
+b0 Y
+b1010001 Z
+b1010001 [
+b11011 W
+b11 V
+b0 ^
+b11 \
+b11011 ]
+b0 X
+b0 *'
+b0 1'
+0,'
+b11011 .'
+b11 -'
+b0 /'
+b110 2'
+b11 O
+b10 G
+#20000
+0U#
+b0 y#
+0}#
+b0 q#
+b0 i#
+b1 V#
+b1010010100 S#
+b11111111111111111111111111111101 l
+b11111111111111111111111111111101 n
+b1 a#
+b11111111111111101 o
+b11111111111111101 R#
+b10100101001110011110 P#
+0_#
+b1100 ^#
+b11111111111111100 M#
+b11 m
+b11011 6'
+b11 5'
+b0 8'
+b110 9'
+b1 Q
+1/
+b11011 *
+b11011 a
+b11 )
+b11 `
+0-
+#25000
+1)"
+b111111111111111111111111 ("
+b101010101001110111010011101110100 U$
+b0 '"
+b11111111111111111111111111111111 %"
+14"
+1<"
+b1111 ="
+1D"
+b1111 E"
+1L"
+b1111 M"
+1T"
+b1111 U"
+1\"
+b1111 ]"
+1d"
+b1111 e"
+1l"
+b1111 m"
+b1111 5"
+b11111111111111111111111111111111111111101 k
+b11111111111111111111111111111111111111101 T$
+b1110111010011101110100111111101001111111110011111111110 R$
+b1 1"
+b1111 9"
+b1111 A"
+b1111 I"
+b1111 Q"
+b1111 Y"
+b1111 a"
+b1111 i"
+b1100 p
+b111111111 *"
+1C%
+b1111 B%
+1K%
+b1111 J%
+1T%
+1S%
+b11111111111111111111111111110001 q
+b11111111111111111111111111110001 &"
+b0 $"
+b11111111111111111111111111110011 b
+b11111111111111111111111111110011 #"
+b1101 `$
+1i$
+b1111 h$
+1q$
+b1111 p$
+1y$
+b1111 x$
+1#%
+b1111 "%
+1+%
+b1111 *%
+13%
+b1111 2%
+1;%
+b1111 :%
+1i
+1j
+b11111111111111111111111111111111111111101 c
+b11111111111111111111111111111111111111101 Q$
+b1110 2"
+0;"
+b0 :"
+0C"
+b0 B"
+0K"
+b0 J"
+0S"
+b0 R"
+0["
+b0 Z"
+0c"
+b0 b"
+0k"
+b0 j"
+b101 O$
+b11111111111111111111111111111111111111101 h
+b1 !"
+1~
+b11111111111111111111111111111101 u
+b11111111111111111111111111111101 ""
+b110 }
+b1100 w
+b11011 y
+b11 x
+1-
+#26000
+b1 0'
+1.
+b11010 0
+b11010 ('
+b100 O
+b11011 k&
+b11 j&
+b0 m&
+b110 n&
+b11 G
+#30000
+b1 8'
+0/
+0-
+#35000
+1)"
+b101010001110100 '"
+b111111101010101010001010 ("
+1<"
+0D"
+0L"
+0T"
+0\"
+0d"
+0l"
+b1111 E"
+b1111 M"
+b1111 U"
+b1111 ]"
+b1111 e"
+b1110100111101001111110011111100 $"
+b1111 m"
+b10001010000010100000001000000010 %"
+0;"
+b1100 ="
+b0 5"
+1e
+b0 1"
+1C"
+b1111 B"
+b0 A"
+1K"
+b1111 J"
+b0 I"
+1S"
+b1111 R"
+b0 Q"
+1["
+b1111 Z"
+b0 Y"
+1c"
+b1111 b"
+b0 a"
+1k"
+b1111 j"
+b0 i"
+b11111111111111111111111111111111111110001 k
+b11111111111111111111111111111111111110001 T$
+04"
+b111111100 *"
+b1001 :"
+b110 9"
+b1010001 q
+b1010001 &"
+0i
+0j
+b1 `$
+b1100000 b
+b1100000 #"
+b11 O$
+b1100000 p
+b11111111111111111111111111111111111110001 c
+b11111111111111111111111111111111111110001 Q$
+b1 2"
+b11111111111111111111111111111111111110001 h
+b1 z
+b1 }
+b110000 w
+b11111111111111111111111111110001 u
+b11111111111111111111111111110001 ""
+1-
+#36000
+b10 0'
+b101 O
+b1 m&
+b100 G
+#40000
+b10 8'
+0-
+#45000
+0)"
+b0 *"
+b0 U$
+b0 ("
+b0 '"
+b0 %"
+b1010001 k
+b1010001 T$
+b0 R$
+0<"
+b0 ="
+b0 E"
+b0 M"
+b0 U"
+b0 ]"
+b0 e"
+b0 m"
+0C%
+b0 B%
+0K%
+b0 J%
+0T%
+0S%
+b1010001 q
+b1010001 &"
+b0 $"
+0e
+b0 b
+b0 #"
+0i$
+b101 h$
+0q$
+b0 p$
+0y$
+b0 x$
+0#%
+b0 "%
+0+%
+b0 *%
+03%
+b0 2%
+0;%
+b0 :%
+b0 p
+b1010001 c
+b1010001 Q$
+b101 :"
+b0 9"
+0C"
+b0 B"
+0K"
+b0 J"
+0S"
+b0 R"
+0["
+b0 Z"
+0c"
+b0 b"
+0k"
+b0 j"
+b0 O$
+b1010001 h
+b10 z
+0~
+b0 }
+b11000000 w
+b1010001 u
+b1010001 ""
+1-
+#46000
+b11 0'
+b110 O
+b10 m&
+b101 G
+#50000
+b11 8'
+0-
+#55000
+b11 z
+b1100000000 w
+1-
+#56000
+b100 0'
+b111 O
+b11 m&
+b110 G
+#60000
+b100 8'
+0-
+#65000
+b100 z
+b110000000000 w
+1-
+#66000
+b101 0'
+b1000 O
+b100 m&
+b111 G
+#70000
+b101 8'
+0-
+#75000
+b101 z
+b11000000000000 w
+1-
+#76000
+b110 0'
+b1001 O
+b101 m&
+b1000 G
+#80000
+b110 8'
+0-
+#85000
+b110 z
+b1100000000000000 w
+1-
+#86000
+b111 0'
+b1010 O
+b110 m&
+b1001 G
+#90000
+b111 8'
+0-
+#95000
+b111 z
+b110000000000000000 w
+1-
+#96000
+b1000 0'
+b1011 O
+b111 m&
+b1010 G
+#100000
+b1000 8'
+0-
+#105000
+b10 !"
+b1010001 {
+1-
+#106000
+b1001 0'
+b1100 O
+b1000 m&
+b1011 G
+#110000
+14'
+b1010001 3'
+b1001 8'
+0-
+#115000
+b10 c$
+b10100010 k
+b10100010 T$
+b1010 k$
+b0 `$
+b1 _$
+b0 h$
+b101 g$
+b1010001 g
+b1010001 P$
+b0 !"
+1!
+b1010001 "
+b1010001 v
+1-
+#116000
+b1011011 +'
+b1011011 _
+b1010001 Y
+b1010 Z
+b1010 [
+b101 W
+b10 V
+b1 ^
+b10 \
+b101 ]
+b1010001 X
+b1010001 *'
+b101 .'
+b10 -'
+b1 /'
+1y&
+b1 L
+b1010001 w&
+b1101100011001010110001101110100011101010111001001100101001000000100110101010101010011000010000000110011011110000011001000110111 x&
+b110 z&
+b1 N
+b1 K
+b1010001 3
+b1 M
+b1 F
+b1110100 )'
+b1010 0'
+b1111 O
+1i&
+b1010001 h&
+b1001 m&
+b1100 G
+#120000
+b11111111111111111111111111111110 n
+b11 a#
+b11111111111111110 o
+b11111111111111110 R#
+b1101 ^#
+b10 l
+b11111111111111101 M#
+b10 m
+04'
+b101 6'
+b10 5'
+b1 7'
+b0 8'
+b10 Q
+1/
+b101 *
+b101 a
+b10 )
+b10 `
+b1 1
+b1 d
+0-
+#125000
+b0 c$
+b1010011 k
+b1010011 T$
+b0 k$
+b1000 b
+b1000 #"
+b1000 p
+b1010 q
+b1010 &"
+b11 `$
+b0 _$
+b101 h$
+b0 g$
+1i
+b10 c
+b10 Q$
+b1010 2"
+b0 :"
+b10 O$
+b10 h
+b1 !"
+b0 z
+b10 u
+b10 ""
+b1 }
+b1000 w
+b101 y
+b10 x
+b1 |
+0!
+1-
+#126000
+b1 0'
+b1111110 0
+b1 D
+b1111110 ('
+b10000 O
+0i&
+b101 k&
+b10 j&
+b1 l&
+b0 m&
+b1101 G
+#130000
+b1 8'
+0/
+0-
+#135000
+b0 ="
+b0 *"
+b0 ("
+b0 %"
+b1011011 k
+b1011011 T$
+04"
+b0 :"
+b1010 q
+b1010 &"
+0i
+b1011 `$
+b0 b
+b0 #"
+b0 O$
+b0 p
+b1010 c
+b1010 Q$
+b1010 2"
+b0 1"
+b1010 h
+b1 z
+b0 }
+b100000 w
+b1010 u
+b1010 ""
+1-
+#136000
+b10 0'
+b10001 O
+b1 m&
+b1110 G
+#140000
+b10 8'
+0-
+#145000
+b10 z
+b10000000 w
+1-
+#146000
+b11 0'
+b10010 O
+b10 m&
+b1111 G
+#150000
+b11 8'
+0-
+#155000
+b11 z
+b1000000000 w
+1-
+#156000
+b100 0'
+b10011 O
+b11 m&
+b10000 G
+#160000
+b100 8'
+0-
+#165000
+b100 z
+b100000000000 w
+1-
+#166000
+b101 0'
+b10100 O
+b100 m&
+b10001 G
+#170000
+b101 8'
+0-
+#175000
+b101 z
+b10000000000000 w
+1-
+#176000
+b110 0'
+b10101 O
+b101 m&
+b10010 G
+#180000
+b110 8'
+0-
+#185000
+b110 z
+b1000000000000000 w
+1-
+#186000
+b111 0'
+b10110 O
+b110 m&
+b10011 G
+#190000
+b111 8'
+0-
+#195000
+b111 z
+b100000000000000000 w
+1-
+#196000
+b1000 0'
+b10111 O
+b111 m&
+b10100 G
+#200000
+b1000 8'
+0-
+#205000
+b10 !"
+b1011011 {
+1-
+#206000
+b1001 0'
+b11000 O
+b1000 m&
+b10101 G
+#210000
+14'
+b1011011 3'
+b1001 8'
+0-
+#215000
+b11 k$
+b10 X$
+b1000000000010000000000100000000001 V$
+b100000000001000000000010000000000100000000001 S$
+1b$
+b100 c$
+b1100101 k
+b1100101 T$
+b1 `$
+b1010 _$
+b1011011 g
+b1011011 P$
+b0 !"
+1!
+b1011011 "
+b1011011 v
+1-
+#216000
+b0 $'
+b10 "'
+b110 #'
+b10 L
+b1011011 w&
+b11011100110010101111000011101000010000001001101010000010100001100100000011000010111010000100000010001010011000100110000 x&
+b10 N
+b10 K
+b1011011 3
+b10 M
+b10 F
+b11011000 )'
+b1010 0'
+b11011 O
+1i&
+b1011011 h&
+b1001 m&
+b10110 G
+#220000
+b1000010000 S#
+b1 a#
+b11111111111111111111111010111111 n
+b11111111010111111 o
+b11111111010111111 R#
+b10000100001000011000 P#
+b1110 ^#
+0g#
+b1011 f#
+0o#
+b1110 n#
+b0 l
+b11111111010111110 M#
+b101000001 m
+04'
+b1111111000111000 6'
+b101000001 5'
+b0 7'
+b1010 8'
+b1111111000111000 *
+b1111111000111000 a
+b101000001 )
+b101000001 `
+b0 1
+b0 d
+0-
+#225000
+0!
+1-
+#226000
+b1 $'
+b11100 O
+0i&
+b1111111000111000 k&
+b101000001 j&
+b0 l&
+b1010 m&
+b10111 G
+#230000
+b11111111111111111111111010111110 n
+b11 a#
+b11111111010111110 o
+b11111111010111110 R#
+b1101 ^#
+b11111111111111111111111010111110 l
+b11111111010111101 M#
+b101000010 m
+b1111111000110111 6'
+b101000010 5'
+b1 7'
+b1011 8'
+b1111111000110111 *
+b1111111000110111 a
+b101000010 )
+b101000010 `
+b1 1
+b1 d
+0-
+#235000
+1-
+#236000
+1~&
+b11111 !'
+b1 H
+1|&
+b11001010111100001100001011000110111010000100000011011110110111001100101001000000110001001100001011000110110101100101101011101000110111100101101011000100110000101100011011010110010000001100001011000110110001101100101011100000111010001100001011011100110001101100101 {&
+b110 }&
+b10 $'
+b11111 O
+b1111111000110111 k&
+b101000010 j&
+b1 l&
+b1011 m&
+b11000 G

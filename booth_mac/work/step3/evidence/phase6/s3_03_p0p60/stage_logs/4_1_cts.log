@@ -1,0 +1,269 @@
+OpenROAD v2.0-24135-gb57dad1 
+Features included (+) or not (-): +GPU -GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/booth_mac/step3_work/orfs/seq/results/nangate45/booth_mac_seq/s3_03_p0p60/3_place.odb
+clock_tree_synthesis -sink_clustering_enable -balance_levels -repair_clock_nets
+[INFO CTS-0050] Root buffer is CLKBUF_X3.
+[INFO CTS-0051] Sink buffer is CLKBUF_X3.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    CLKBUF_X3
+[INFO CTS-0049] Characterization buffer is CLKBUF_X3.
+[INFO CTS-0007] Net "clk" found for clock "core_clock".
+[INFO CTS-0010]  Clock net "clk" has 166 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 166.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0023]  Original sink region: [(5435, 3780), (159105, 154980)].
+[INFO CTS-0024]  Normalized sink region: [(0.388214, 0.27), (11.3646, 11.07)].
+[INFO CTS-0025]     Width:  10.9764.
+[INFO CTS-0026]     Height: 10.8000.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 83
+    Sub-region size: 5.4882 X 10.8000
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 42
+    Sub-region size: 5.4882 X 5.4000
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 21
+    Sub-region size: 2.7441 X 5.4000
+[INFO CTS-0034]     Segment length (rounded): 1.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 11
+    Sub-region size: 2.7441 X 2.7000
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 166.
+[INFO CTS-0018]     Created 17 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 17 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 8:3, 9:2, 10:4, 11:3, 12:2, 13:1, 14:1..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 181
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 119.42 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Leaf load cells 15
+Placement Analysis
+---------------------------------
+total displacement         53.0 u
+average displacement        0.0 u
+max displacement            2.1 u
+original HPWL           11923.0 u
+legalized HPWL          12229.1 u
+delta HPWL                    3 %
+
+repair_timing -verbose -setup_margin 0 -repair_tns 100
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 43 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 43 out of 43 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   TNS      |  Viol  | Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpt
+--------------------------------------------------------------------------------------------------------------
+        0 |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.028 |       -0.6 |     43 | R[26]$_DFFE_PN0P_/D
+       10 |       0 |       3 |        0 |      3 |     3 |    +0.2% |   -0.025 |       -0.5 |     43 | R[26]$_DFFE_PN0P_/D
+       20 |       0 |       8 |        2 |      3 |     6 |    +0.3% |   -0.031 |       -0.7 |     43 | final_sum_r[33]$_DFFE_PN0P_/D
+       30 |       0 |      14 |        3 |      3 |     9 |    +0.6% |   -0.023 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+       40 |       0 |      19 |        4 |      3 |    13 |    +0.7% |   -0.034 |       -0.5 |     43 | R[26]$_DFFE_PN0P_/D
+       50 |       0 |      27 |        4 |      3 |    15 |    +1.0% |   -0.031 |       -0.5 |     43 | R[26]$_DFFE_PN0P_/D
+       60 |       0 |      34 |        4 |      3 |    18 |    +1.2% |   -0.022 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+       70 |       0 |      41 |        4 |      3 |    21 |    +1.4% |   -0.025 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+       80 |       0 |      48 |        4 |      3 |    24 |    +1.6% |   -0.020 |       -0.4 |     43 | R[27]$_DFFE_PN0P_/D
+       90 |       0 |      56 |        4 |      3 |    26 |    +2.0% |   -0.034 |       -0.6 |     43 | R[26]$_DFFE_PN0P_/D
+      100 |       0 |      61 |        5 |      3 |    30 |    +2.2% |   -0.038 |       -0.7 |     43 | R[26]$_DFFE_PN0P_/D
+      110 |       0 |      67 |        7 |      3 |    32 |    +2.5% |   -0.040 |       -0.6 |     43 | R[26]$_DFFE_PN0P_/D
+      120 |       0 |      74 |        8 |      5 |    32 |    +2.7% |   -0.034 |       -0.6 |     43 | R[26]$_DFFE_PN0P_/D
+      130 |       0 |      80 |       10 |      5 |    34 |    +3.0% |   -0.029 |       -0.5 |     43 | R[26]$_DFFE_PN0P_/D
+      135 |       0 |      52 |        4 |      3 |    25 |    +1.8% |   -0.019 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      140 |       0 |      56 |        4 |      3 |    25 |    +1.9% |   -0.024 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      150 |       0 |      65 |        5 |      3 |    25 |    +2.3% |   -0.024 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      160 |       0 |      75 |        5 |      3 |    25 |    +2.8% |   -0.024 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      170 |       0 |      84 |        5 |      3 |    26 |    +3.1% |   -0.026 |       -0.5 |     43 | R[26]$_DFFE_PN0P_/D
+      180 |       0 |      91 |        5 |      3 |    29 |    +3.2% |   -0.026 |       -0.5 |     43 | R[29]$_DFFE_PN0P_/D
+      186 |       0 |      52 |        4 |      3 |    25 |    +1.8% |   -0.019 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      190 |       0 |      52 |        5 |      3 |    27 |    +1.8% |   -0.019 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      200 |       0 |      58 |        6 |      3 |    30 |    +2.0% |   -0.024 |       -0.5 |     43 | final_sum_r[11]$_DFFE_PN0P_/D
+      210 |       0 |      66 |        6 |      3 |    32 |    +2.2% |   -0.025 |       -0.5 |     43 | final_sum_r[22]$_DFFE_PN0P_/D
+      220 |       0 |      69 |        8 |      3 |    37 |    +2.4% |   -0.030 |       -0.6 |     43 | final_sum_r[22]$_DFFE_PN0P_/D
+      228 |       0 |      52 |        5 |      3 |    26 |    +1.8% |   -0.019 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      230 |       0 |      53 |        5 |      3 |    26 |    +1.9% |   -0.019 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      240 |       0 |      59 |        5 |      3 |    30 |    +2.1% |   -0.019 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      246 |       0 |      58 |        5 |      3 |    29 |    +2.0% |   -0.019 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      250 |       0 |      60 |        5 |      3 |    30 |    +2.1% |   -0.023 |       -0.4 |     43 | final_sum_r[22]$_DFFE_PN0P_/D
+      260 |       0 |      69 |        6 |      3 |    30 |    +2.4% |   -0.022 |       -0.4 |     43 | final_sum_r[37]$_DFFE_PN0P_/D
+      267 |       0 |      58 |        5 |      3 |    29 |    +2.0% |   -0.019 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      270 |       0 |      60 |        5 |      3 |    29 |    +2.1% |   -0.019 |       -0.3 |     43 | R[26]$_DFFE_PN0P_/D
+      280 |       0 |      65 |        8 |      3 |    31 |    +2.3% |   -0.032 |       -0.6 |     43 | final_sum_r[22]$_DFFE_PN0P_/D
+      290 |       0 |      72 |        9 |      3 |    33 |    +2.6% |   -0.029 |       -0.6 |     43 | final_sum_r[22]$_DFFE_PN0P_/D
+      292 |       0 |      62 |        6 |      3 |    29 |    +2.1% |   -0.019 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      300 |       0 |      67 |        6 |      3 |    31 |    +2.3% |   -0.020 |       -0.3 |     43 | final_sum_r[33]$_DFFE_PN0P_/D
+      310 |       0 |      75 |        6 |      3 |    33 |    +2.5% |   -0.023 |       -0.3 |     43 | final_sum_r[33]$_DFFE_PN0P_/D
+      319 |       0 |      62 |        6 |      3 |    29 |    +2.1% |   -0.019 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      320 |       0 |      62 |        6 |      3 |    29 |    +2.1% |   -0.019 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      330 |       0 |      71 |        6 |      3 |    30 |    +2.4% |   -0.019 |       -0.3 |     43 | R[26]$_DFFE_PN0P_/D
+      334 |       0 |      72 |        6 |      3 |    30 |    +2.4% |   -0.019 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      340 |       0 |      75 |        6 |      3 |    32 |    +2.5% |   -0.024 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      350 |       0 |      85 |        6 |      3 |    32 |    +2.9% |   -0.024 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      360 |       0 |      93 |        6 |      3 |    34 |    +3.1% |   -0.025 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      370 |       0 |     101 |        6 |      3 |    36 |    +3.4% |   -0.029 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      380 |       0 |     111 |        6 |      3 |    36 |    +3.7% |   -0.027 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      385 |       0 |      72 |        6 |      3 |    30 |    +2.4% |   -0.019 |       -0.4 |     43 | R[26]$_DFFE_PN0P_/D
+      390 |       0 |      76 |        6 |      3 |    30 |    +2.5% |   -0.019 |       -0.3 |     43 | R[26]$_DFFE_PN0P_/D
+      391 |       0 |      77 |        6 |      3 |    30 |    +2.6% |   -0.019 |       -0.3 |     41 | R[26]$_DFFE_PN0P_/D
+      400 |       0 |      85 |        6 |      3 |    30 |    +2.8% |   -0.024 |       -0.3 |     41 | R[26]$_DFFE_PN0P_/D
+      410 |       0 |      94 |        6 |      3 |    31 |    +3.1% |   -0.025 |       -0.3 |     41 | R[26]$_DFFE_PN0P_/D
+      420 |       0 |     103 |        6 |      3 |    32 |    +3.4% |   -0.027 |       -0.4 |     41 | R[26]$_DFFE_PN0P_/D
+      430 |       0 |     111 |        6 |      5 |    32 |    +3.8% |   -0.027 |       -0.4 |     41 | R[26]$_DFFE_PN0P_/D
+      440 |       0 |     119 |        8 |      5 |    33 |    +4.1% |   -0.029 |       -0.3 |     41 | R[26]$_DFFE_PN0P_/D
+      442 |       0 |      77 |        6 |      3 |    30 |    +2.6% |   -0.019 |       -0.3 |     41 | R[26]$_DFFE_PN0P_/D
+      443 |       0 |      77 |        6 |      3 |    30 |    +2.6% |   -0.019 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      450 |       0 |      83 |        6 |      3 |    30 |    +2.8% |   -0.024 |       -0.4 |     40 | R[26]$_DFFE_PN0P_/D
+      460 |       0 |      92 |        7 |      3 |    30 |    +3.1% |   -0.025 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      470 |       0 |     102 |        7 |      3 |    30 |    +3.6% |   -0.024 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      480 |       0 |     111 |        7 |      3 |    31 |    +3.9% |   -0.026 |       -0.4 |     40 | R[26]$_DFFE_PN0P_/D
+      490 |       0 |     120 |        7 |      3 |    32 |    +4.2% |   -0.027 |       -0.4 |     40 | R[26]$_DFFE_PN0P_/D
+      494 |       0 |      77 |        6 |      3 |    30 |    +2.6% |   -0.019 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      500 |       0 |      82 |        6 |      3 |    30 |    +2.7% |   -0.031 |       -0.5 |     40 | R[26]$_DFFE_PN0P_/D
+      510 |       0 |      91 |        7 |      3 |    30 |    +3.1% |   -0.034 |       -0.5 |     40 | R[26]$_DFFE_PN0P_/D
+      520 |       0 |     101 |        7 |      3 |    30 |    +3.5% |   -0.033 |       -0.5 |     40 | R[26]$_DFFE_PN0P_/D
+      530 |       0 |     109 |        8 |      3 |    31 |    +3.9% |   -0.036 |       -0.6 |     40 | R[29]$_DFFE_PN0P_/D
+      540 |       0 |     119 |        8 |      3 |    31 |    +4.2% |   -0.034 |       -0.5 |     40 | R[26]$_DFFE_PN0P_/D
+      545 |       0 |      77 |        6 |      3 |    30 |    +2.6% |   -0.019 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      550 |       0 |      81 |        6 |      3 |    30 |    +2.7% |   -0.024 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      560 |       0 |      90 |        7 |      3 |    30 |    +3.1% |   -0.024 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      570 |       0 |     100 |        7 |      3 |    30 |    +3.5% |   -0.024 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      580 |       0 |     109 |        7 |      3 |    31 |    +3.8% |   -0.026 |       -0.4 |     40 | R[26]$_DFFE_PN0P_/D
+      590 |       0 |     118 |        7 |      3 |    32 |    +4.2% |   -0.026 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      596 |       0 |      77 |        6 |      3 |    30 |    +2.6% |   -0.019 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      600 |       0 |      80 |        6 |      3 |    30 |    +2.7% |   -0.026 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      610 |       0 |      90 |        6 |      3 |    30 |    +3.0% |   -0.023 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      620 |       0 |      99 |        6 |      3 |    31 |    +3.3% |   -0.026 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      630 |       0 |     107 |        6 |      5 |    31 |    +3.6% |   -0.025 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      640 |       0 |     116 |        6 |      5 |    32 |    +3.9% |   -0.026 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      647 |       0 |      77 |        6 |      3 |    30 |    +2.6% |   -0.019 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      650 |       0 |      79 |        6 |      3 |    30 |    +2.6% |   -0.021 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      660 |       0 |      89 |        6 |      3 |    30 |    +2.9% |   -0.027 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      670 |       0 |      99 |        6 |      3 |    30 |    +3.2% |   -0.025 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      680 |       0 |     109 |        6 |      3 |    30 |    +3.7% |   -0.027 |       -0.4 |     40 | R[26]$_DFFE_PN0P_/D
+      690 |       0 |     115 |        7 |      5 |    31 |    +4.0% |   -0.027 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      698 |       0 |      77 |        6 |      3 |    30 |    +2.6% |   -0.019 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      700 |       0 |      78 |        6 |      3 |    30 |    +2.6% |   -0.019 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      703 |       0 |      78 |        6 |      3 |    30 |    +2.6% |   -0.019 |       -0.3 |     40 | R[26]$_DFFE_PN0P_/D
+      705 |       0 |      79 |        6 |      3 |    30 |    +2.6% |   -0.019 |       -0.3 |     38 | R[26]$_DFFE_PN0P_/D
+      707 |       0 |      80 |        6 |      3 |    30 |    +2.7% |   -0.019 |       -0.3 |     36 | R[26]$_DFFE_PN0P_/D
+      710 |       0 |      82 |        6 |      3 |    30 |    +2.7% |   -0.019 |       -0.3 |     36 | R[26]$_DFFE_PN0P_/D
+      720 |       0 |      91 |        6 |      3 |    31 |    +3.0% |   -0.021 |       -0.4 |     36 | final_sum_r[22]$_DFFE_PN0P_/D
+      730 |       0 |      99 |        6 |      3 |    33 |    +3.3% |   -0.023 |       -0.5 |     36 | final_sum_r[40]$_DFFE_PN0P_/D
+      730 |       0 |      81 |        6 |      3 |    30 |    +2.7% |   -0.019 |       -0.3 |     35 | R[26]$_DFFE_PN0P_/D
+      740 |       0 |      87 |        6 |      3 |    33 |    +2.9% |   -0.024 |       -0.3 |     35 | final_sum_r[40]$_DFFE_PN0P_/D
+      742 |       0 |      82 |        6 |      3 |    30 |    +2.7% |   -0.019 |       -0.3 |     35 | R[26]$_DFFE_PN0P_/D
+      747 |       0 |      82 |        6 |      3 |    30 |    +2.7% |   -0.019 |       -0.3 |     34 | R[26]$_DFFE_PN0P_/D
+      750 |       0 |      84 |        6 |      3 |    30 |    +2.8% |   -0.026 |       -0.3 |     34 | R[26]$_DFFE_PN0P_/D
+      760 |       0 |      93 |        6 |      3 |    31 |    +3.1% |   -0.022 |       -0.3 |     34 | R[26]$_DFFE_PN0P_/D
+      770 |       0 |     103 |        6 |      3 |    31 |    +3.5% |   -0.027 |       -0.4 |     34 | R[26]$_DFFE_PN0P_/D
+      780 |       0 |     113 |        6 |      3 |    31 |    +3.8% |   -0.024 |       -0.3 |     34 | R[26]$_DFFE_PN0P_/D
+      790 |       0 |     123 |        6 |      3 |    31 |    +4.1% |   -0.027 |       -0.3 |     34 | R[26]$_DFFE_PN0P_/D
+      798 |       0 |      82 |        6 |      3 |    30 |    +2.7% |   -0.019 |       -0.3 |     34 | R[26]$_DFFE_PN0P_/D
+      799 |       0 |      82 |        6 |      3 |    30 |    +2.7% |   -0.019 |       -0.3 |     33 | R[26]$_DFFE_PN0P_/D
+      800 |       0 |      82 |        6 |      3 |    30 |    +2.7% |   -0.019 |       -0.3 |     33 | R[26]$_DFFE_PN0P_/D
+      810 |       0 |      91 |        6 |      3 |    31 |    +3.0% |   -0.027 |       -0.3 |     33 | R[26]$_DFFE_PN0P_/D
+      820 |       0 |     101 |        6 |      3 |    31 |    +3.3% |   -0.025 |       -0.3 |     33 | R[26]$_DFFE_PN0P_/D
+      830 |       0 |     111 |        6 |      3 |    31 |    +3.6% |   -0.028 |       -0.3 |     33 | R[26]$_DFFE_PN0P_/D
+      830 |       0 |      82 |        6 |      3 |    30 |    +2.7% |   -0.019 |       -0.3 |     32 | R[26]$_DFFE_PN0P_/D
+      840 |       0 |      91 |        6 |      3 |    30 |    +3.0% |   -0.023 |       -0.3 |     32 | R[26]$_DFFE_PN0P_/D
+      850 |       0 |     101 |        6 |      3 |    30 |    +3.4% |   -0.025 |       -0.3 |     32 | R[26]$_DFFE_PN0P_/D
+      860 |       0 |     111 |        6 |      3 |    30 |    +3.6% |   -0.024 |       -0.3 |     32 | R[26]$_DFFE_PN0P_/D
+      870 |       0 |     121 |        6 |      3 |    30 |    +4.0% |   -0.023 |       -0.3 |     32 | R[26]$_DFFE_PN0P_/D
+      880 |       0 |     129 |        6 |      3 |    32 |    +4.2% |   -0.026 |       -0.3 |     32 | R[26]$_DFFE_PN0P_/D
+      881 |       0 |      82 |        6 |      3 |    30 |    +2.7% |   -0.019 |       -0.3 |     32 | R[26]$_DFFE_PN0P_/D
+      883 |       0 |      83 |        6 |      3 |    30 |    +2.7% |   -0.019 |       -0.3 |     30 | R[26]$_DFFE_PN0P_/D
+      884 |       0 |      83 |        6 |      3 |    30 |    +2.7% |   -0.019 |       -0.3 |     29 | R[26]$_DFFE_PN0P_/D
+      885 |       0 |      83 |        6 |      3 |    30 |    +2.7% |   -0.019 |       -0.3 |     28 | R[26]$_DFFE_PN0P_/D
+      886 |       0 |      83 |        6 |      3 |    30 |    +2.7% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+      889 |       0 |      84 |        7 |      3 |    30 |    +2.8% |   -0.019 |       -0.3 |     25 | R[26]$_DFFE_PN0P_/D
+      890 |       0 |      84 |        7 |      3 |    30 |    +2.8% |   -0.019 |       -0.3 |     25 | R[26]$_DFFE_PN0P_/D
+      891 |       0 |      85 |        7 |      3 |    30 |    +2.8% |   -0.019 |       -0.3 |     23 | R[26]$_DFFE_PN0P_/D
+      892 |       0 |      85 |        7 |      3 |    30 |    +2.8% |   -0.019 |       -0.3 |     22 | R[26]$_DFFE_PN0P_/D
+      894 |       0 |      85 |        7 |      3 |    30 |    +2.8% |   -0.019 |       -0.3 |     21 | R[26]$_DFFE_PN0P_/D
+      898 |       0 |      85 |        7 |      3 |    30 |    +2.8% |   -0.019 |       -0.3 |     21 | R[26]$_DFFE_PN0P_/D
+      900 |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     20 | R[26]$_DFFE_PN0P_/D
+      900 |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     19 | R[26]$_DFFE_PN0P_/D
+      901 |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     18 | R[26]$_DFFE_PN0P_/D
+      902 |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     17 | R[26]$_DFFE_PN0P_/D
+      903 |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     16 | R[26]$_DFFE_PN0P_/D
+      904 |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     15 | R[26]$_DFFE_PN0P_/D
+      905 |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     14 | R[26]$_DFFE_PN0P_/D
+      910 |       0 |      90 |        7 |      3 |    30 |    +3.0% |   -0.026 |       -0.3 |     14 | R[26]$_DFFE_PN0P_/D
+      910 |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     13 | R[26]$_DFFE_PN0P_/D
+     910* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     911* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     912* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     913* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     914* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     915* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     916* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     917* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     918* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     919* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     920* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     920* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     921* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     922* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     923* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     924* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     925* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     926* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     927* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     928* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     929* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     930* |       0 |      86 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     931* |       0 |      87 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     932* |       0 |      87 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     933* |       0 |      87 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     934* |       0 |      87 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     935* |       0 |      87 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     936* |       0 |      87 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     937* |       0 |      87 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+     938* |       0 |      87 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+    final |       0 |      87 |        7 |      3 |    30 |    +2.9% |   -0.019 |       -0.3 |     27 | R[26]$_DFFE_PN0P_/D
+--------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0040] Inserted 7 buffers.
+[INFO RSZ-0051] Resized 87 instances: 87 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 30 instances.
+[INFO RSZ-0049] Cloned 3 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0033] No hold violations found.
+Took 14 seconds: repair_timing -verbose -setup_margin 0 -repair_tns 100
+Placement Analysis
+---------------------------------
+total displacement        158.6 u
+average displacement        0.1 u
+max displacement            3.2 u
+original HPWL           12427.1 u
+legalized HPWL          12583.1 u
+delta HPWL                    1 %
+
+Report metrics stage 4, cts final...
+
+==========================================================================
+cts final report_design_area
+--------------------------------------------------------------------------
+Design area 3009 u^2 48% utilization.
+Elapsed time: 0:17.35[h:]min:sec. CPU time: user 24.59 sys 12.62 (214%). Peak memory: 109692KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+4_1_cts                           17            107 8fc660091278dc02bb3b

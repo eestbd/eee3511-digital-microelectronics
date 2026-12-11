@@ -1,0 +1,1 @@
+6:set clk_period    0.85         ;# ns  <- change only this value

@@ -1,0 +1,62 @@
+STEP3 G4 FUNCTIONAL AUDIT - downloaded actual logs only; no simulation rerun
+RAW_EVIDENCE_SHA256 PASS 66/66; exact coverage; actual manifest 2dcac379e1220ca89af7089a7aa012c3caf64d0acbce56349fd0c248a86491f1
+PARENT_FUNCTIONAL_EVIDENCE_SHA256 PASS 55/55; exact coverage; actual manifest f26e69c791f792b2e3f3d29e317eac4bb4a6121cd3a17f04ed451fbd74c09bbf
+PARENT_SELECTED_EVIDENCE_SHA256 PASS 97/97; exact coverage; actual manifest eb1af3c0aee28218d8c0547fd4258fe6d7b0164dc66132ecbdeb80774502b4ce
+ACTIVE_FUNCTIONAL_INPUTS PASS 5/5 (Step3 active and downloaded snapshot)
+PARENT_SELECTED_INPUTS PASS 6/6 intact; exactly rtl/booth_mac_seq.v differs in Step3 archive
+PARENT_ADDER_SHA256 7bfecff3a9aecd4b2d85f11f670a4aa00cf216cfd72b8fccbec19a6ab14ef465
+STEP3_ADDER_SHA256 7bfecff3a9aecd4b2d85f11f670a4aa00cf216cfd72b8fccbec19a6ab14ef465
+PARENT_TOP_SHA256 ed3fe28a2e7e782b15a200d1b5f62520ef7b3b54eed590b3c6b424da3d04d83e
+STEP3_TOP_SHA256 722b5001f52968ea2cc5e355f41858c87a03d6eb87988d83c7eda6ee4d21c91f
+COMMON_TB_SHA256 231c28316cc29d0b651ba488aea3497c5c12c5654e6206dfd202801255d6b77a
+FUNCTIONAL_AUX_INPUTS PASS staged exact inventory; both frozen Step2 unit TBs byte-identical, original Step0 component/unit TB unchanged
+COMMAND PASS adder17_elaboration: iverilog -g2005 -Wall -s adder -P adder.W=17 -tnull inputs/rtl/adder.v | exit=0 tee_exit=0
+COMMAND PASS adder32_elaboration: iverilog -g2005 -Wall -s adder -P adder.W=32 -tnull inputs/rtl/adder.v | exit=0 tee_exit=0
+COMMAND PASS adder41_elaboration: iverilog -g2005 -Wall -s adder -P adder.W=41 -tnull inputs/rtl/adder.v | exit=0 tee_exit=0
+COMMAND PASS top_elaboration: iverilog -g2005 -Wall -s booth_mac_seq -tnull inputs/rtl/adder.v inputs/rtl/booth_enc.v inputs/rtl/booth_mac_seq.v | exit=0 tee_exit=0
+COMMAND PASS unit_compile: iverilog -g2005 -Wall -s tb_step0_units -o unit.vvp inputs/tb_step0_units.v inputs/rtl/adder.v inputs/rtl/booth_enc.v | exit=0 tee_exit=0
+COMMAND PASS unit_sim: vvp -n unit.vvp | exit=0 tee_exit=0
+COMMAND PASS cla_compile: iverilog -g2005 -Wall -s tb_block_cla -o cla.vvp inputs/tb_block_cla.v inputs/rtl/adder.v | exit=0 tee_exit=0
+COMMAND PASS cla_sim: vvp -n cla.vvp | exit=0 tee_exit=0
+COMMAND PASS full_compile: iverilog -g2005 -Wall -s tb_booth_mac -o full.vvp inputs/tb/tb_booth_mac.v inputs/rtl/adder.v inputs/rtl/booth_enc.v inputs/rtl/booth_mac_seq.v | exit=0 tee_exit=0
+COMMAND PASS full_sim: vvp -n full.vvp | exit=0 tee_exit=0
+COMMAND PASS wave_compile: iverilog -g2005 -Wall -DDUMP -s tb_booth_mac -o wave.vvp inputs/tb/tb_booth_mac.v inputs/rtl/adder.v inputs/rtl/booth_enc.v inputs/rtl/booth_mac_seq.v | exit=0 tee_exit=0
+COMMAND PASS wave_sim: vvp -n wave.vvp +WAVE_ONLY | exit=0 tee_exit=0
+COMMAND PASS schedule_compile: iverilog -g2005 -Wall -s tb_step3_schedule -o schedule.vvp inputs/tb_step3_schedule.v inputs/rtl/adder.v inputs/rtl/booth_enc.v inputs/rtl/booth_mac_seq.v | exit=0 tee_exit=0
+COMMAND PASS schedule_sim: vvp -n schedule.vvp | exit=0 tee_exit=0
+RUNNER_AND_SSH PASS
+SIMULATOR Icarus Verilog version 13.0 (devel) (s20221226-533-g676b36e45)
+ORIGINAL_UNIT PASS 28/28 including independent numeric recheck of all 8 encoder and 20 sum/carry vectors (old log's RCA32/RCA41 labels retained by frozen TB; Step3 DUT retains Brent-Kung group prefix)
+CLA_WIDTH PASS W= 1 REM=1 planned/executed/pass=8 fail=0 E/D/B/R=8/0/0/0, seed c1a047a4->c1a047a4
+CLA_WIDTH PASS W= 2 REM=2 planned/executed/pass=32 fail=0 E/D/B/R=32/0/0/0, seed c1a047a7->c1a047a7
+CLA_WIDTH PASS W= 3 REM=3 planned/executed/pass=128 fail=0 E/D/B/R=128/0/0/0, seed c1a047a6->c1a047a6
+CLA_WIDTH PASS W= 4 REM=0 planned/executed/pass=512 fail=0 E/D/B/R=512/0/0/0, seed c1a047a1->c1a047a1
+CLA_WIDTH PASS W= 5 REM=1 planned/executed/pass=2048 fail=0 E/D/B/R=2048/0/0/0, seed c1a047a0->c1a047a0
+CLA_WIDTH PASS W= 6 REM=2 planned/executed/pass=8192 fail=0 E/D/B/R=8192/0/0/0, seed c1a047a3->c1a047a3
+CLA_WIDTH PASS W= 7 REM=3 planned/executed/pass=32768 fail=0 E/D/B/R=32768/0/0/0, seed c1a047a2->c1a047a2
+CLA_WIDTH PASS W= 8 REM=0 planned/executed/pass=546 fail=0 E/D/B/R=0/18/16/512, seed c1a047ad->a4ec4b8b
+CLA_WIDTH PASS W= 9 REM=1 planned/executed/pass=548 fail=0 E/D/B/R=0/18/18/512, seed c1a047ac->0ee9be72
+CLA_WIDTH PASS W=10 REM=2 planned/executed/pass=550 fail=0 E/D/B/R=0/18/20/512, seed c1a047af->e3581fec
+CLA_WIDTH PASS W=11 REM=3 planned/executed/pass=552 fail=0 E/D/B/R=0/18/22/512, seed c1a047ae->495dea15
+CLA_WIDTH PASS W=32 REM=0 planned/executed/pass=594 fail=0 E/D/B/R=0/18/64/512, seed c1a04785->4b322a11
+CLA_WIDTH PASS W=33 REM=1 planned/executed/pass=596 fail=0 E/D/B/R=0/18/66/512, seed c1a04784->e137dfe8
+CLA_WIDTH PASS W=34 REM=2 planned/executed/pass=598 fail=0 E/D/B/R=0/18/68/512, seed c1a04787->0c867e76
+CLA_WIDTH PASS W=35 REM=3 planned/executed/pass=600 fail=0 E/D/B/R=0/18/70/512, seed c1a04786->a6838b8f
+CLA_WIDTH PASS W=40 REM=0 planned/executed/pass=610 fail=0 E/D/B/R=0/18/80/512, seed c1a0478d->aa31177e
+CLA_WIDTH PASS W=41 REM=1 planned/executed/pass=612 fail=0 E/D/B/R=0/18/82/512, seed c1a0478c->0034e287
+CLA_WIDTH PASS W=42 REM=2 planned/executed/pass=614 fail=0 E/D/B/R=0/18/84/512, seed c1a0478f->ed854319
+CLA_WIDTH PASS W=43 REM=3 planned/executed/pass=616 fail=0 E/D/B/R=0/18/86/512, seed c1a0478e->4780b6e0
+CLA_TOTAL PASS 50724/50724; WIDTHS 19/19; FAIL=0 TIMEOUT=0; exhaustive=43688 directed=216 boundary=676 random=6144; 19 initial/final seeds independently reproduced
+PARENT_REGRESSION_BYTE_EQUIVALENCE PASS full_sim.log SHA256=a113f4db4523de27d734e856d8f95de3371ff5a2cfb8cb98273b9fbaec5744b8
+PARENT_REGRESSION_BYTE_EQUIVALENCE PASS wave_sim.log SHA256=ed3896af40c18556583c1b47c85cf0f5d76c61d5daaba0778c6aa4a6616445df
+PARENT_REGRESSION_BYTE_EQUIVALENCE PASS unit_sim.log SHA256=9033b977a482527eccca5c28974f0b7fab9c395405259e10f836d81fb5c0a05c
+PARENT_REGRESSION_BYTE_EQUIVALENCE PASS cla_sim.log SHA256=252fcd1a53c4bea4d1cb7896898f2332e9fd26d36f69242fc2f343a441e94b63
+BASELINE_COMMON_BYTE_EQUIVALENCE PASS all 3 common simulation logs vs Step0
+FULL_REGRESSION PASS 34045/34045 FAIL=0 TIMEOUT=0 GROUPS=8/8; 3085 requests/3083 success/2 intentional reset aborts
+COMMON_WAVE_SUITE PASS 31/31 FAIL=0 TIMEOUT=0; explicit 9T/10T checks compared from raw log (separate actual VCD decode by root)
+RANDOM_COVERAGE PASS seed 13579bdf -> c1ca7cef; 2000 requests, MUL=475 MAC=520 MSUB=540 CLR=465
+PROTOCOL PASS 9T / 10T, reset IDLE/CALC/DONE, sustained valid, busy poison/no phantom, result hold and abort checks
+STEP3_SCHEDULE independent plan recheck 262144=65536*4 initial partial products; 141192=12*(1175*10 + 4+9 abort edges +3 async resets); 128*2 PRNG draws exact final seed
+STEP3_SCHEDULE additional actual results: STEP3_SCHEDULE_SEED INITIAL=3A17C0DE FINAL=c2093fcd RANDOM=128 | STEP3_SCHEDULE_SUMMARY E0_VECTORS=262144 FULL=1175 ABORT=2 RESETS=3 SCHEDULE_CHECKS=141192 FAIL=0 TIMEOUT=0 | STEP3_SCHEDULE_PASS | inputs/tb_step3_schedule.v:251: $finish called at 297444000 (1ps)
+AUDIT PASS: all logged observations and source/manifest integrity checked; this is not an additional simulation or timing/physical PASS
+REPORT_PNG PASS (Brent-Kung prefix unit with frozen Block CLA TB; frozen common regression; verified PNG decode)

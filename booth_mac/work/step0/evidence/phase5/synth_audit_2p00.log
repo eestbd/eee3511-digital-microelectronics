@@ -1,0 +1,17 @@
+ACTUAL ARCHIVED TRIAL booth_mac\work\step0\evidence\phase5\s0_01_p2p00
+FROZEN_INPUT_MATCH rtl/adder.v 27347f6eba9870ef660cc7d443f9c2b49bf9de2bf3a46ab08dc9ab8b24e12cdc
+FROZEN_INPUT_MATCH rtl/booth_enc.v eaf9cd550dd97b586b98c272727eebf552751dd5da07098ed2a9c2eeb77b72a1
+FROZEN_INPUT_MATCH rtl/booth_mac_seq.v ed3fe28a2e7e782b15a200d1b5f62520ef7b3b54eed590b3c6b424da3d04d83e
+FROZEN_INPUT_MATCH tb/tb_booth_mac.v 231c28316cc29d0b651ba488aea3497c5c12c5654e6206dfd202801255d6b77a
+FROZEN_INPUT_MATCH orfs/seq/config.mk 54d7925d821d648253a04caf90ac0fa56850bd1813eba8340c3b6844b7d2ba98
+FROZEN_SOURCE direct bit-carry equations, u_calc W32, u_final W41, no multiplier operator
+YOSYS_DESIGN_RTL /home/DM26_060/booth_mac/phase5_work/orfs/seq/../../rtl/adder.v /home/DM26_060/booth_mac/phase5_work/orfs/seq/../../rtl/booth_enc.v /home/DM26_060/booth_mac/phase5_work/orfs/seq/../../rtl/booth_mac_seq.v
+ABC_AREA_SCRIPT confirmed in canonicalization/synthesis log
+1_2_yosys.v: instances=1195 unique_cell_types=38 register_stems={'R': 32, 'Result': 40, 'S': 32, 'op_r': 2, 'q': 16, 'q_prev': 1}; no multiplier-like token/type, exactly one flat top module
+  CELL_TYPES AND2_X1=2 AND3_X1=1 AOI21_X1=34 AOI21_X2=1 AOI21_X4=10 AOI22_X1=27 BUF_X1=31 BUF_X16=1 BUF_X2=10 BUF_X4=6 BUF_X8=6 CLKBUF_X1=5 CLKBUF_X3=1 DFFR_X1=129 INV_X1=190 INV_X2=5 MUX2_X2=1 NAND2_X1=94 NAND2_X2=56 NAND2_X4=73 NAND3_X1=60 NAND3_X4=10 NAND4_X1=1 NAND4_X2=1 NAND4_X4=1 NOR2_X1=51 OAI21_X1=100 OAI21_X2=7 OAI21_X4=2 OAI221_X1=17 OAI22_X1=33 OAI22_X2=1 OR2_X1=59 OR2_X2=1 OR2_X4=1 XNOR2_X1=163 XNOR2_X2=3 XOR2_X1=1
+1_synth.v: instances=1195 unique_cell_types=38 register_stems={'R': 32, 'Result': 40, 'S': 32, 'op_r': 2, 'q': 16, 'q_prev': 1}; no multiplier-like token/type, exactly one flat top module
+  CELL_TYPES AND2_X1=2 AND3_X1=1 AOI21_X1=34 AOI21_X2=1 AOI21_X4=10 AOI22_X1=27 BUF_X1=31 BUF_X16=1 BUF_X2=10 BUF_X4=6 BUF_X8=6 CLKBUF_X1=5 CLKBUF_X3=1 DFFR_X1=129 INV_X1=190 INV_X2=5 MUX2_X2=1 NAND2_X1=94 NAND2_X2=56 NAND2_X4=73 NAND3_X1=60 NAND3_X4=10 NAND4_X1=1 NAND4_X2=1 NAND4_X4=1 NOR2_X1=51 OAI21_X1=100 OAI21_X2=7 OAI21_X4=2 OAI221_X1=17 OAI22_X1=33 OAI22_X2=1 OR2_X1=59 OR2_X2=1 OR2_X4=1 XNOR2_X1=163 XNOR2_X2=3 XOR2_X1=1
+6_final.v: instances=2935 unique_cell_types=44 register_stems={'R': 32, 'Result': 40, 'S': 32, 'op_r': 2, 'q': 16, 'q_prev': 1}; no multiplier-like token/type, exactly one flat top module
+  CELL_TYPES AND2_X1=2 AND3_X1=1 AOI21_X1=34 AOI21_X2=1 AOI21_X4=10 AOI22_X1=27 BUF_X1=83 BUF_X2=7 BUF_X4=2 CLKBUF_X3=18 DFFR_X1=129 FILLCELL_X1=427 FILLCELL_X16=125 FILLCELL_X2=371 FILLCELL_X32=147 FILLCELL_X4=285 FILLCELL_X8=220 INV_X1=196 INV_X2=11 INV_X4=3 MUX2_X2=1 NAND2_X1=94 NAND2_X2=56 NAND2_X4=73 NAND3_X1=60 NAND3_X4=10 NAND4_X1=1 NAND4_X2=1 NAND4_X4=1 NOR2_X1=50 NOR2_X4=1 OAI21_X1=100 OAI21_X2=7 OAI21_X4=2 OAI221_X1=17 OAI22_X1=33 OAI22_X2=1 OR2_X1=58 OR2_X2=2 OR2_X4=1 TAPCELL_X1=100 XNOR2_X1=163 XNOR2_X2=3 XOR2_X1=1
+SYNTHESIS AUDIT PASS
+python exit=0

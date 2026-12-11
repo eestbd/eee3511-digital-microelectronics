@@ -1,0 +1,83 @@
+DM26_060
+/home/DM26_060
+2026-12-07T21:14:15+0900
+OWN_PROCESSES
+   PID   PPID STAT COMMAND
+ 50659  50641 S    sshd
+ 50662  50659 Ss   bash
+ 50682  50662 R    ps
+PROJECT
+/home/DM26_060/booth_mac
+drwx------. 7 DM26_060 DM26_060 115 Dec  7 01:55 .
+drwx------. 4 DM26_060 DM26_060  46 Dec  7 02:11 evidence
+drwx------. 2 DM26_060 DM26_060  57 Dec  7 01:55 orfs/seq
+drwx------. 2 DM26_060 DM26_060  79 Dec  7 01:55 rtl
+drwx------. 2 DM26_060 DM26_060  36 Dec  7 01:55 tb
+README.md: OK
+rtl/adder.v: OK
+rtl/booth_enc.v: OK
+rtl/booth_mac_seq.v: OK
+tb/tb_booth_mac.v: OK
+orfs/seq/config.mk: OK
+orfs/seq/constraint.sdc: OK
+evidence/phase4/tb_step0_units.v: OK
+evidence/phase4/server_run_suite.sh: OK
+FULL SUITE PASS
+EXISTING_PHYSICAL
+orfs/seq
+USER_ZIP_CANDIDATES
+STORAGE
+Filesystem                   Size  Used Avail Use% Mounted on
+/dev/mapper/vg_home-lv_home   30T 1009G   29T   4% /home
+PLATFORM
+-rwxr-xr-x. 1 root root   829 Sep  5  2025 /home/OpenROAD-flow-scripts/env.sh
+-rw-r--r--. 1 root root 33074 Sep  5  2025 /home/OpenROAD-flow-scripts/flow/Makefile
+drwxr-xr-x. 7 root root  4096 Sep  5  2025 /home/OpenROAD-flow-scripts/flow/platforms/nangate45
+OPENROAD: /home/OpenROAD-flow-scripts/tools/OpenROAD
+TOOLS
+/home/OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+/home/OpenROAD-flow-scripts/tools/install/yosys/bin/yosys
+/usr/bin/klayout
+/usr/bin/make
+v2.0-24135-gb57dad1 
+Yosys 0.57 (git sha1 3aca86049, g++ 11.2.1 -fPIC -O3)
+KLayout 0.30.4
+GNU Make 3.82
+CONFIG
+# Project #3 ORFS config (made from the ORFS gcd example)
+export DESIGN_NAME = booth_mac_seq
+export PLATFORM    = nangate45
+
+# all RTL files in ../../rtl
+export VERILOG_FILES = $(sort $(wildcard $(dir $(DESIGN_CONFIG))../../rtl/*.v))
+export SDC_FILE      = $(dir $(DESIGN_CONFIG))constraint.sdc
+
+# keep YOUR adders
+export ADDER_MAP_FILE :=
+# required: do not remove
+export ABC_AREA = 1
+
+export CORE_UTILIZATION = 40
+export PLACE_DENSITY_LB_ADDON = 0.20
+export TNS_END_PERCENT = 100
+# Keep this file the same in every step. Change only clk_period in constraint.sdc.
+SDC
+# Project #3 timing constraint (made from the ORFS gcd example)
+current_design booth_mac_seq
+
+set clk_name      core_clock
+set clk_port_name clk
+set clk_period    2.0         ;# ns  <- change only this value
+set clk_io_pct    0.2
+
+set clk_port [get_ports $clk_port_name]
+create_clock -name $clk_name -period $clk_period $clk_port
+
+set non_clock_inputs [all_inputs -no_clocks]
+set_input_delay  [expr $clk_period * $clk_io_pct] -clock $clk_name $non_clock_inputs
+set_output_delay [expr $clk_period * $clk_io_pct] -clock $clk_name [all_outputs]
+RTL_FILES
+/home/DM26_060/booth_mac/rtl/adder.v
+/home/DM26_060/booth_mac/rtl/booth_enc.v
+/home/DM26_060/booth_mac/rtl/booth_mac_seq.v
+SSH_EXIT=0

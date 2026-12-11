@@ -1,0 +1,9 @@
+-rw-------. 1 DM26_060 DM26_060 1.5M Dec  7 22:32 /home/DM26_060/booth_mac/step2_work/orfs/seq/results/nangate45/booth_mac_seq/s2_03_p0p65/6_final.gds
+-rw-------. 1 DM26_060 DM26_060 27K Dec  7 22:32 /home/DM26_060/booth_mac/step2_work/orfs/seq/reports/nangate45/booth_mac_seq/s2_03_p0p65/6_finish.rpt
+-rw-------. 1 DM26_060 DM26_060 3.3K Dec  7 22:32 /home/DM26_060/booth_mac/step2_work/orfs/seq/logs/nangate45/booth_mac_seq/s2_03_p0p65/6_report.log
+-rw-------. 1 DM26_060 DM26_060 3.4K Dec  7 22:32 /home/DM26_060/booth_mac/step2_work/orfs/seq/logs/nangate45/booth_mac_seq/s2_03_p0p65/6_report.json
+-rw-------. 1 DM26_060 DM26_060 3.0M Dec  7 22:32 /home/DM26_060/booth_mac/step2_work/orfs/seq/results/nangate45/booth_mac_seq/s2_03_p0p65/6_final.odb
+-rw-------. 1 DM26_060 DM26_060 7.7K Dec  7 22:32 /home/DM26_060/booth_mac/step2_work/orfs/seq/results/nangate45/booth_mac_seq/s2_03_p0p65/6_final.sdc
+-rw-------. 1 DM26_060 DM26_060 1.6M Dec  7 22:32 /home/DM26_060/booth_mac/step2_work/orfs/seq/results/nangate45/booth_mac_seq/s2_03_p0p65/6_final.spef
+-rw-------. 1 DM26_060 DM26_060 219K Dec  7 22:32 /home/DM26_060/booth_mac/step2_work/orfs/seq/results/nangate45/booth_mac_seq/s2_03_p0p65/6_final.v
+-rw-------. 1 DM26_060 DM26_060 1.4M Dec  7 22:32 /home/DM26_060/booth_mac/step2_work/orfs/seq/results/nangate45/booth_mac_seq/s2_03_p0p65/6_final.def

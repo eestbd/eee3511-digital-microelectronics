@@ -1,0 +1,21 @@
+211014a581fa9bbeaa9b569763fb4e148d601649543266ed61d7100b680732fa  server_flow.sh
+README.md: OK
+rtl/adder.v: OK
+rtl/booth_enc.v: OK
+rtl/booth_mac_seq.v: OK
+tb/tb_booth_mac.v: OK
+orfs/seq/config.mk: OK
+orfs/seq/constraint.sdc: OK
+evidence/phase4/tb_step0_units.v: OK
+evidence/phase4/server_run_suite.sh: OK
+FULL SUITE PASS
+rtl/adder.v: OK
+rtl/booth_enc.v: OK
+rtl/booth_mac_seq.v: OK
+tb/tb_booth_mac.v: OK
+orfs/seq/config.mk: OK
+/home/DM26_060/booth_mac/phase5_work/rtl/adder.v
+/home/DM26_060/booth_mac/phase5_work/rtl/booth_enc.v
+/home/DM26_060/booth_mac/phase5_work/rtl/booth_mac_seq.v
+PHASE5_SETUP_OK
+SSH_EXIT=0

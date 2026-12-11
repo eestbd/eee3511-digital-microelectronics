@@ -1,0 +1,20 @@
+ACTUAL ARCHIVED TRIAL booth_mac\work\step2\evidence\phase6\s2_02_p0p70
+FROZEN_INPUT_MATCH rtl/adder.v 7bfecff3a9aecd4b2d85f11f670a4aa00cf216cfd72b8fccbec19a6ab14ef465
+FROZEN_INPUT_MATCH rtl/booth_enc.v eaf9cd550dd97b586b98c272727eebf552751dd5da07098ed2a9c2eeb77b72a1
+FROZEN_INPUT_MATCH rtl/booth_mac_seq.v ed3fe28a2e7e782b15a200d1b5f62520ef7b3b54eed590b3c6b424da3d04d83e
+FROZEN_INPUT_MATCH tb/tb_booth_mac.v 231c28316cc29d0b651ba488aea3497c5c12c5654e6206dfd202801255d6b77a
+FROZEN_INPUT_MATCH orfs/seq/config.mk 54d7925d821d648253a04caf90ac0fa56850bd1813eba8340c3b6844b7d2ba98
+SOURCE: entire local 1/2/3/4-bit CLA body preserved; only interblock P/G prefix network changed
+  Prefix: truncated Brent-Kung up+down, every final carry from inclusive group prefix & cin
+  W32: 8 full groups; W41: 10 full groups + 1-bit group; every * is compile-time index/width only
+  Top frozen u_calc W32, u_final W41; Booth encoder/top RTL/TB/config unchanged.
+YOSYS_DESIGN_RTL /home/DM26_060/booth_mac/step2_work/orfs/seq/../../rtl/adder.v /home/DM26_060/booth_mac/step2_work/orfs/seq/../../rtl/booth_enc.v /home/DM26_060/booth_mac/step2_work/orfs/seq/../../rtl/booth_mac_seq.v
+YOSYS_HIERARCHY two actual adder AST derivations, widths from frozen top W32/W41
+ABC_AREA_SCRIPT confirmed in canonicalization/synthesis log
+1_2_yosys.v: instances=1742 unique_cell_types=39 register_stems={'R': 32, 'Result': 40, 'S': 32, 'cnt': 3, 'op_r': 2, 'out_valid': 1, 'q': 16, 'q_prev': 1, 'state': 2}; no multiplier-like token/type, exactly one flat top module
+  CELL_TYPES AND2_X1=4 AND3_X1=1 AOI21_X1=68 AOI21_X2=19 AOI22_X1=14 BUF_X1=28 BUF_X16=6 BUF_X2=7 BUF_X4=14 BUF_X8=6 CLKBUF_X1=6 CLKBUF_X2=1 CLKBUF_X3=1 DFFR_X1=129 INV_X1=297 INV_X2=9 INV_X4=5 INV_X8=1 NAND2_X1=464 NAND2_X2=63 NAND2_X4=20 NAND3_X1=171 NAND3_X2=18 NAND3_X4=2 NAND4_X1=4 NAND4_X4=1 NOR2_X1=100 NOR2_X2=16 NOR2_X4=7 NOR3_X1=2 OAI21_X1=96 OAI21_X2=2 OAI221_X1=25 OAI22_X1=41 OR2_X1=11 OR3_X1=1 XNOR2_X1=66 XNOR2_X2=12 XOR2_X1=4
+1_synth.v: instances=1742 unique_cell_types=39 register_stems={'R': 32, 'Result': 40, 'S': 32, 'cnt': 3, 'op_r': 2, 'out_valid': 1, 'q': 16, 'q_prev': 1, 'state': 2}; no multiplier-like token/type, exactly one flat top module
+  CELL_TYPES AND2_X1=4 AND3_X1=1 AOI21_X1=68 AOI21_X2=19 AOI22_X1=14 BUF_X1=28 BUF_X16=6 BUF_X2=7 BUF_X4=14 BUF_X8=6 CLKBUF_X1=6 CLKBUF_X2=1 CLKBUF_X3=1 DFFR_X1=129 INV_X1=297 INV_X2=9 INV_X4=5 INV_X8=1 NAND2_X1=464 NAND2_X2=63 NAND2_X4=20 NAND3_X1=171 NAND3_X2=18 NAND3_X4=2 NAND4_X1=4 NAND4_X4=1 NOR2_X1=100 NOR2_X2=16 NOR2_X4=7 NOR3_X1=2 OAI21_X1=96 OAI21_X2=2 OAI221_X1=25 OAI22_X1=41 OR2_X1=11 OR3_X1=1 XNOR2_X1=66 XNOR2_X2=12 XOR2_X1=4
+6_final.v: instances=3847 unique_cell_types=44 register_stems={'R': 32, 'Result': 40, 'S': 32, 'cnt': 3, 'op_r': 2, 'out_valid': 1, 'q': 16, 'q_prev': 1, 'state': 2}; no multiplier-like token/type, exactly one flat top module
+  CELL_TYPES AND2_X1=4 AND3_X1=1 AOI21_X1=68 AOI21_X2=19 AOI22_X1=14 BUF_X1=102 BUF_X2=8 BUF_X4=9 BUF_X8=8 CLKBUF_X1=1 CLKBUF_X3=18 DFFR_X1=129 FILLCELL_X1=556 FILLCELL_X16=141 FILLCELL_X2=466 FILLCELL_X32=174 FILLCELL_X4=332 FILLCELL_X8=237 INV_X1=296 INV_X2=12 INV_X4=17 INV_X8=1 NAND2_X1=464 NAND2_X2=63 NAND2_X4=20 NAND3_X1=171 NAND3_X2=18 NAND3_X4=2 NAND4_X1=4 NAND4_X4=1 NOR2_X1=99 NOR2_X2=16 NOR2_X4=8 NOR3_X1=2 OAI21_X1=96 OAI21_X2=2 OAI221_X1=25 OAI22_X1=41 OR2_X1=11 OR3_X1=1 TAPCELL_X1=108 XNOR2_X1=66 XNOR2_X2=12 XOR2_X1=4
+SYNTHESIS AUDIT PASS

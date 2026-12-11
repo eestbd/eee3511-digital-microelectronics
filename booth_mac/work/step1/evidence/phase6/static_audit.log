@@ -1,0 +1,4 @@
+Step0 selected parent 6/6 hash confirmed; unchanged non-adder active files 5/5 (including same config and 1.45 ns SDC).
+Only rtl/adder.v modified; new SHA256 95a1ef49aa92716cf5172b91785fe7cdc93459a1a1ee11094e26be438d11ec85.
+Static review: W=40 default, exact adder ports. BLOCKS=(W+3)/4; LOW=4*k; BW=min(4,W-LOW) all elaboration-time. P=a xor b, G=a and b; group G with direct expansion for BW1/2/3/4, P=and-reduction, block carry[k+1]=G|P&C; local c[1..3] from expanded P/G and block input. Cout final group, no padding or out-of-range elaborated slice. W32 eight full blocks, W41 ten full+one 1-bit. No datapath arithmetic operators, prefix or carry-select. W>=1.
+Top/encoder exact parent hash preserves all Booth/PP, FSM, protocol, saturation, reset structure. Unit/full/wave actual simulation pending.

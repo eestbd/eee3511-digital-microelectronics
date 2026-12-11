@@ -1,0 +1,2396 @@
+{
+  "trial": "s0_04_p1p40",
+  "directory": "C:\\Users\\super\\DigitalMicroelectronics_Project3\\booth_mac\\work\\step0\\evidence\\phase5\\s0_04_p1p40",
+  "period_ns": 1.4,
+  "flow_status": "COMPLETE",
+  "make_exit": 0,
+  "tee_exit": 0,
+  "timing_status": "FAIL",
+  "timing_fail_indicators": [
+    "setup"
+  ],
+  "setup": {
+    "worst_slack_ns": -0.0231956,
+    "wns_ns_derived_from_signed_ws": -0.0231956,
+    "tns_ns": -0.717423,
+    "violation_count_json": 39,
+    "violation_count_report": 39,
+    "global_path": {
+      "report_header_line": 89,
+      "report_last_line": 384,
+      "paths": [
+        {
+          "startpoint": "op_r[0]$_DFFE_PN0P_ (rising edge-triggered flip-flop clocked by core_clock)",
+          "endpoint": "Result[13]$_DFFE_PN0P_ (rising edge-triggered flip-flop clocked by core_clock)",
+          "path_group": "core_clock",
+          "path_type": "max",
+          "data_arrival_ns_rounded": 1.49,
+          "data_required_ns_rounded": 1.47,
+          "slack_ns_rounded": -0.02,
+          "slack_printed": "-0.02",
+          "slack_label": "VIOLATED",
+          "data_path_pin_rows_rounded": [
+            {
+              "description": "clk",
+              "cell_or_port": "in",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.0,
+              "raw_line": "     1    6.45    0.00    0.00    0.00 ^ clk (in)"
+            },
+            {
+              "description": "clkbuf_0_clk/A",
+              "cell_or_port": "CLKBUF_X3",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.0,
+              "raw_line": "                  0.00    0.00    0.00 ^ clkbuf_0_clk/A (CLKBUF_X3)"
+            },
+            {
+              "description": "clkbuf_0_clk/Z",
+              "cell_or_port": "CLKBUF_X3",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.05,
+              "arrival_ns_rounded": 0.06,
+              "raw_line": "    16   38.64    0.03    0.05    0.06 ^ clkbuf_0_clk/Z (CLKBUF_X3)"
+            },
+            {
+              "description": "clkbuf_4_11_0_clk/A",
+              "cell_or_port": "CLKBUF_X3",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.06,
+              "raw_line": "                  0.03    0.00    0.06 ^ clkbuf_4_11_0_clk/A (CLKBUF_X3)"
+            },
+            {
+              "description": "clkbuf_4_11_0_clk/Z",
+              "cell_or_port": "CLKBUF_X3",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.05,
+              "arrival_ns_rounded": 0.1,
+              "raw_line": "     6   13.46    0.01    0.05    0.10 ^ clkbuf_4_11_0_clk/Z (CLKBUF_X3)"
+            },
+            {
+              "description": "op_r[0]$_DFFE_PN0P_/CK",
+              "cell_or_port": "DFFR_X1",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.1,
+              "raw_line": "                  0.01    0.00    0.10 ^ op_r[0]$_DFFE_PN0P_/CK (DFFR_X1)"
+            },
+            {
+              "description": "op_r[0]$_DFFE_PN0P_/Q",
+              "cell_or_port": "DFFR_X1",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.11,
+              "arrival_ns_rounded": 0.22,
+              "raw_line": "     2    4.36    0.01    0.11    0.22 ^ op_r[0]$_DFFE_PN0P_/Q (DFFR_X1)"
+            },
+            {
+              "description": "_1608_/A",
+              "cell_or_port": "INV_X2",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.22,
+              "raw_line": "                  0.01    0.00    0.22 ^ _1608_/A (INV_X2)"
+            },
+            {
+              "description": "_1608_/ZN",
+              "cell_or_port": "INV_X2",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.23,
+              "raw_line": "     3    8.99    0.01    0.01    0.23 v _1608_/ZN (INV_X2)"
+            },
+            {
+              "description": "_1609_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.23,
+              "raw_line": "                  0.01    0.00    0.23 v _1609_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1609_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.25,
+              "raw_line": "     6   14.47    0.01    0.02    0.25 ^ _1609_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1625_/A",
+              "cell_or_port": "XNOR2_X2",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.25,
+              "raw_line": "                  0.01    0.00    0.25 ^ _1625_/A (XNOR2_X2)"
+            },
+            {
+              "description": "_1625_/ZN",
+              "cell_or_port": "XNOR2_X2",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.04,
+              "arrival_ns_rounded": 0.29,
+              "raw_line": "     2    5.26    0.02    0.04    0.29 ^ _1625_/ZN (XNOR2_X2)"
+            },
+            {
+              "description": "_1626_/A",
+              "cell_or_port": "XNOR2_X2",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.29,
+              "raw_line": "                  0.02    0.00    0.29 ^ _1626_/A (XNOR2_X2)"
+            },
+            {
+              "description": "_1626_/ZN",
+              "cell_or_port": "XNOR2_X2",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.04,
+              "arrival_ns_rounded": 0.33,
+              "raw_line": "     2    4.23    0.02    0.04    0.33 ^ _1626_/ZN (XNOR2_X2)"
+            },
+            {
+              "description": "_1627_/A1",
+              "cell_or_port": "NAND2_X2",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.33,
+              "raw_line": "                  0.02    0.00    0.33 ^ _1627_/A1 (NAND2_X2)"
+            },
+            {
+              "description": "_1627_/ZN",
+              "cell_or_port": "NAND2_X2",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.35,
+              "raw_line": "     1    5.81    0.01    0.02    0.35 v _1627_/ZN (NAND2_X2)"
+            },
+            {
+              "description": "_1630_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.35,
+              "raw_line": "                  0.01    0.00    0.35 v _1630_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1630_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.36,
+              "raw_line": "     2    7.14    0.01    0.02    0.36 ^ _1630_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1633_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.36,
+              "raw_line": "                  0.01    0.00    0.36 ^ _1633_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1633_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.38,
+              "raw_line": "     1    5.81    0.01    0.01    0.38 v _1633_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1636_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.38,
+              "raw_line": "                  0.01    0.00    0.38 v _1636_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1636_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.39,
+              "raw_line": "     2    7.16    0.01    0.02    0.39 ^ _1636_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1640_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.39,
+              "raw_line": "                  0.01    0.00    0.39 ^ _1640_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1640_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.4,
+              "raw_line": "     1    5.89    0.01    0.01    0.40 v _1640_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1643_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.4,
+              "raw_line": "                  0.01    0.00    0.40 v _1643_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1643_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.42,
+              "raw_line": "     2    7.21    0.01    0.01    0.42 ^ _1643_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1646_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.42,
+              "raw_line": "                  0.01    0.00    0.42 ^ _1646_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1646_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.43,
+              "raw_line": "     1    5.82    0.01    0.01    0.43 v _1646_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1649_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.43,
+              "raw_line": "                  0.01    0.00    0.43 v _1649_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1649_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.45,
+              "raw_line": "     2    8.64    0.01    0.02    0.45 ^ _1649_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1652_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.45,
+              "raw_line": "                  0.01    0.00    0.45 ^ _1652_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1652_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.46,
+              "raw_line": "     1    5.81    0.01    0.01    0.46 v _1652_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1655_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.46,
+              "raw_line": "                  0.01    0.00    0.46 v _1655_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1655_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.47,
+              "raw_line": "     2    8.43    0.01    0.02    0.47 ^ _1655_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1658_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.47,
+              "raw_line": "                  0.01    0.00    0.47 ^ _1658_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1658_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.49,
+              "raw_line": "     1    5.81    0.01    0.01    0.49 v _1658_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1661_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.49,
+              "raw_line": "                  0.01    0.00    0.49 v _1661_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1661_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.5,
+              "raw_line": "     2    7.46    0.01    0.02    0.50 ^ _1661_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1664_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.5,
+              "raw_line": "                  0.01    0.00    0.50 ^ _1664_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1664_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.51,
+              "raw_line": "     1    5.87    0.01    0.01    0.51 v _1664_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1667_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.51,
+              "raw_line": "                  0.01    0.00    0.51 v _1667_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1667_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.53,
+              "raw_line": "     2    8.71    0.01    0.02    0.53 ^ _1667_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1670_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.53,
+              "raw_line": "                  0.01    0.00    0.53 ^ _1670_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1670_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.54,
+              "raw_line": "     1    5.79    0.01    0.01    0.54 v _1670_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1673_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.54,
+              "raw_line": "                  0.01    0.00    0.54 v _1673_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1673_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.56,
+              "raw_line": "     2    7.06    0.01    0.02    0.56 ^ _1673_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1676_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.56,
+              "raw_line": "                  0.01    0.00    0.56 ^ _1676_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1676_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.57,
+              "raw_line": "     1    5.81    0.01    0.01    0.57 v _1676_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1679_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.57,
+              "raw_line": "                  0.01    0.00    0.57 v _1679_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1679_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.59,
+              "raw_line": "     2    7.79    0.01    0.02    0.59 ^ _1679_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1682_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.59,
+              "raw_line": "                  0.01    0.00    0.59 ^ _1682_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1682_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.6,
+              "raw_line": "     1    5.79    0.01    0.01    0.60 v _1682_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1685_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.6,
+              "raw_line": "                  0.01    0.00    0.60 v _1685_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1685_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.62,
+              "raw_line": "     2    7.19    0.01    0.02    0.62 ^ _1685_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1688_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.62,
+              "raw_line": "                  0.01    0.00    0.62 ^ _1688_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1688_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.63,
+              "raw_line": "     1    5.90    0.01    0.01    0.63 v _1688_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1691_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.63,
+              "raw_line": "                  0.01    0.00    0.63 v _1691_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1691_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.64,
+              "raw_line": "     2    7.26    0.01    0.02    0.64 ^ _1691_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1695_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.64,
+              "raw_line": "                  0.01    0.00    0.64 ^ _1695_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1695_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.66,
+              "raw_line": "     1    5.79    0.01    0.01    0.66 v _1695_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1698_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.66,
+              "raw_line": "                  0.01    0.00    0.66 v _1698_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1698_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.67,
+              "raw_line": "     2    7.09    0.01    0.02    0.67 ^ _1698_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1701_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.67,
+              "raw_line": "                  0.01    0.00    0.67 ^ _1701_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1701_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.68,
+              "raw_line": "     1    5.80    0.01    0.01    0.68 v _1701_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1704_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.68,
+              "raw_line": "                  0.01    0.00    0.68 v _1704_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1704_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.7,
+              "raw_line": "     2    7.11    0.01    0.02    0.70 ^ _1704_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1707_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.7,
+              "raw_line": "                  0.01    0.00    0.70 ^ _1707_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1707_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.71,
+              "raw_line": "     1    5.80    0.01    0.01    0.71 v _1707_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1710_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.71,
+              "raw_line": "                  0.01    0.00    0.71 v _1710_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1710_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.73,
+              "raw_line": "     2    7.16    0.01    0.02    0.73 ^ _1710_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1713_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.73,
+              "raw_line": "                  0.01    0.00    0.73 ^ _1713_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1713_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.74,
+              "raw_line": "     1    6.03    0.01    0.01    0.74 v _1713_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1716_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.74,
+              "raw_line": "                  0.01    0.00    0.74 v _1716_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1716_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.76,
+              "raw_line": "     2    7.39    0.01    0.02    0.76 ^ _1716_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1719_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.76,
+              "raw_line": "                  0.01    0.00    0.76 ^ _1719_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1719_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.77,
+              "raw_line": "     1    5.83    0.01    0.01    0.77 v _1719_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1722_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.77,
+              "raw_line": "                  0.01    0.00    0.77 v _1722_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1722_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.78,
+              "raw_line": "     2    7.70    0.01    0.02    0.78 ^ _1722_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1725_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.78,
+              "raw_line": "                  0.01    0.00    0.78 ^ _1725_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1725_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.8,
+              "raw_line": "     1    5.81    0.01    0.01    0.80 v _1725_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1728_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.8,
+              "raw_line": "                  0.01    0.00    0.80 v _1728_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1728_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.81,
+              "raw_line": "     2    7.31    0.01    0.02    0.81 ^ _1728_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1731_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.81,
+              "raw_line": "                  0.01    0.00    0.81 ^ _1731_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1731_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.82,
+              "raw_line": "     1    5.92    0.01    0.01    0.82 v _1731_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1734_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.82,
+              "raw_line": "                  0.01    0.00    0.82 v _1734_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1734_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.84,
+              "raw_line": "     2    7.36    0.01    0.02    0.84 ^ _1734_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1737_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.84,
+              "raw_line": "                  0.01    0.00    0.84 ^ _1737_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1737_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.85,
+              "raw_line": "     1    5.96    0.01    0.01    0.85 v _1737_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1740_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.85,
+              "raw_line": "                  0.01    0.00    0.85 v _1740_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1740_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.87,
+              "raw_line": "     2    7.13    0.01    0.02    0.87 ^ _1740_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1743_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.87,
+              "raw_line": "                  0.01    0.00    0.87 ^ _1743_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1743_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.88,
+              "raw_line": "     1    5.78    0.01    0.01    0.88 v _1743_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1746_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.88,
+              "raw_line": "                  0.01    0.00    0.88 v _1746_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1746_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.9,
+              "raw_line": "     2    7.14    0.01    0.02    0.90 ^ _1746_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1750_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.9,
+              "raw_line": "                  0.01    0.00    0.90 ^ _1750_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1750_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.91,
+              "raw_line": "     1    5.80    0.01    0.01    0.91 v _1750_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1753_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.91,
+              "raw_line": "                  0.01    0.00    0.91 v _1753_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1753_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.92,
+              "raw_line": "     2    7.16    0.01    0.02    0.92 ^ _1753_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1756_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.92,
+              "raw_line": "                  0.01    0.00    0.92 ^ _1756_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1756_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.94,
+              "raw_line": "     1    5.81    0.01    0.01    0.94 v _1756_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1759_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.94,
+              "raw_line": "                  0.01    0.00    0.94 v _1759_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1759_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.95,
+              "raw_line": "     2    7.13    0.01    0.02    0.95 ^ _1759_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1762_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.95,
+              "raw_line": "                  0.01    0.00    0.95 ^ _1762_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1762_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.96,
+              "raw_line": "     1    5.78    0.01    0.01    0.96 v _1762_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1765_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.96,
+              "raw_line": "                  0.01    0.00    0.96 v _1765_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1765_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.98,
+              "raw_line": "     2    7.21    0.01    0.02    0.98 ^ _1765_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1768_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.98,
+              "raw_line": "                  0.01    0.00    0.98 ^ _1768_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1768_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.99,
+              "raw_line": "     1    5.80    0.01    0.01    0.99 v _1768_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1771_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.99,
+              "raw_line": "                  0.01    0.00    0.99 v _1771_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1771_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.01,
+              "raw_line": "     2    7.14    0.01    0.02    1.01 ^ _1771_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1774_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.01,
+              "raw_line": "                  0.01    0.00    1.01 ^ _1774_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1774_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.02,
+              "raw_line": "     1    5.82    0.01    0.01    1.02 v _1774_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1777_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.02,
+              "raw_line": "                  0.01    0.00    1.02 v _1777_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1777_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.04,
+              "raw_line": "     2    7.18    0.01    0.02    1.04 ^ _1777_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1780_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.04,
+              "raw_line": "                  0.01    0.00    1.04 ^ _1780_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1780_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.05,
+              "raw_line": "     1    5.80    0.01    0.01    1.05 v _1780_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1783_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.05,
+              "raw_line": "                  0.01    0.00    1.05 v _1783_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1783_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.06,
+              "raw_line": "     2    7.18    0.01    0.02    1.06 ^ _1783_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1786_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.06,
+              "raw_line": "                  0.01    0.00    1.06 ^ _1786_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1786_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.08,
+              "raw_line": "     1    5.92    0.01    0.01    1.08 v _1786_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1789_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.08,
+              "raw_line": "                  0.01    0.00    1.08 v _1789_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1789_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.09,
+              "raw_line": "     2    7.15    0.01    0.02    1.09 ^ _1789_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1792_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.09,
+              "raw_line": "                  0.01    0.00    1.09 ^ _1792_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1792_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.1,
+              "raw_line": "     1    5.84    0.01    0.01    1.10 v _1792_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1795_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.1,
+              "raw_line": "                  0.01    0.00    1.10 v _1795_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1795_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.12,
+              "raw_line": "     2    7.30    0.01    0.02    1.12 ^ _1795_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1798_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.12,
+              "raw_line": "                  0.01    0.00    1.12 ^ _1798_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1798_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.13,
+              "raw_line": "     1    5.82    0.01    0.01    1.13 v _1798_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1801_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.13,
+              "raw_line": "                  0.01    0.00    1.13 v _1801_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1801_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.15,
+              "raw_line": "     2    7.40    0.01    0.02    1.15 ^ _1801_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1803_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.15,
+              "raw_line": "                  0.01    0.00    1.15 ^ _1803_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1803_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.16,
+              "raw_line": "     1    5.78    0.01    0.01    1.16 v _1803_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1805_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.16,
+              "raw_line": "                  0.01    0.00    1.16 v _1805_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1805_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.18,
+              "raw_line": "     2    7.09    0.01    0.02    1.18 ^ _1805_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1808_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.18,
+              "raw_line": "                  0.01    0.00    1.18 ^ _1808_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1808_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.19,
+              "raw_line": "     1    5.78    0.01    0.01    1.19 v _1808_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1810_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.19,
+              "raw_line": "                  0.01    0.00    1.19 v _1810_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1810_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.2,
+              "raw_line": "     2    7.15    0.01    0.02    1.20 ^ _1810_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1812_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.2,
+              "raw_line": "                  0.01    0.00    1.20 ^ _1812_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1812_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.22,
+              "raw_line": "     1    5.89    0.01    0.01    1.22 v _1812_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1814_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.22,
+              "raw_line": "                  0.01    0.00    1.22 v _1814_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1814_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.23,
+              "raw_line": "     2    7.19    0.01    0.02    1.23 ^ _1814_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1816_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.23,
+              "raw_line": "                  0.01    0.00    1.23 ^ _1816_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1816_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.24,
+              "raw_line": "     1    5.80    0.01    0.01    1.24 v _1816_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1818_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.24,
+              "raw_line": "                  0.01    0.00    1.24 v _1818_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1818_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.26,
+              "raw_line": "     2    7.29    0.01    0.02    1.26 ^ _1818_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1820_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.26,
+              "raw_line": "                  0.01    0.00    1.26 ^ _1820_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1820_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.27,
+              "raw_line": "     1    5.83    0.01    0.01    1.27 v _1820_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1822_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.27,
+              "raw_line": "                  0.01    0.00    1.27 v _1822_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1822_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.29,
+              "raw_line": "     2    7.17    0.01    0.02    1.29 ^ _1822_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1824_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.29,
+              "raw_line": "                  0.01    0.00    1.29 ^ _1824_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1824_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.3,
+              "raw_line": "     1    5.81    0.01    0.01    1.30 v _1824_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1826_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.3,
+              "raw_line": "                  0.01    0.00    1.30 v _1826_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1826_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.32,
+              "raw_line": "     3   10.81    0.01    0.02    1.32 ^ _1826_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1834_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.32,
+              "raw_line": "                  0.01    0.00    1.32 ^ _1834_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1834_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.33,
+              "raw_line": "     1    5.86    0.01    0.01    1.33 v _1834_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1836_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.33,
+              "raw_line": "                  0.01    0.00    1.33 v _1836_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1836_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.35,
+              "raw_line": "     2    6.99    0.01    0.02    1.35 ^ _1836_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1838_/A1",
+              "cell_or_port": "NAND4_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.35,
+              "raw_line": "                  0.01    0.00    1.35 ^ _1838_/A1 (NAND4_X4)"
+            },
+            {
+              "description": "_1838_/ZN",
+              "cell_or_port": "NAND4_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.03,
+              "arrival_ns_rounded": 1.37,
+              "raw_line": "     1   11.13    0.02    0.03    1.37 v _1838_/ZN (NAND4_X4)"
+            },
+            {
+              "description": "rebuffer306/A",
+              "cell_or_port": "BUF_X16",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.37,
+              "raw_line": "                  0.02    0.00    1.37 v rebuffer306/A (BUF_X16)"
+            },
+            {
+              "description": "rebuffer306/Z",
+              "cell_or_port": "BUF_X16",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.03,
+              "arrival_ns_rounded": 1.41,
+              "raw_line": "     5   59.04    0.01    0.03    1.41 v rebuffer306/Z (BUF_X16)"
+            },
+            {
+              "description": "place194/A",
+              "cell_or_port": "BUF_X16",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.41,
+              "raw_line": "                  0.01    0.00    1.41 v place194/A (BUF_X16)"
+            },
+            {
+              "description": "place194/Z",
+              "cell_or_port": "BUF_X16",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.43,
+              "raw_line": "     6   39.73    0.01    0.02    1.43 v place194/Z (BUF_X16)"
+            },
+            {
+              "description": "_1882_/A2",
+              "cell_or_port": "NAND3_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.44,
+              "raw_line": "                  0.01    0.01    1.44 v _1882_/A2 (NAND3_X4)"
+            },
+            {
+              "description": "_1882_/ZN",
+              "cell_or_port": "NAND3_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.46,
+              "raw_line": "     1    6.04    0.01    0.02    1.46 ^ _1882_/ZN (NAND3_X4)"
+            },
+            {
+              "description": "_1883_/A1",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.46,
+              "raw_line": "                  0.01    0.00    1.46 ^ _1883_/A1 (NAND2_X4)"
+            },
+            {
+              "description": "_1883_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.48,
+              "raw_line": "     1    5.80    0.01    0.01    1.48 v _1883_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1886_/B1",
+              "cell_or_port": "AOI21_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.48,
+              "raw_line": "                  0.01    0.00    1.48 v _1886_/B1 (AOI21_X4)"
+            },
+            {
+              "description": "_1886_/ZN",
+              "cell_or_port": "AOI21_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.49,
+              "raw_line": "     1    1.28    0.02    0.02    1.49 ^ _1886_/ZN (AOI21_X4)"
+            },
+            {
+              "description": "Result[13]$_DFFE_PN0P_/D",
+              "cell_or_port": "DFFR_X1",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.49,
+              "raw_line": "                  0.02    0.00    1.49 ^ Result[13]$_DFFE_PN0P_/D (DFFR_X1)"
+            }
+          ],
+          "raw_text": "Startpoint: op_r[0]$_DFFE_PN0P_\n            (rising edge-triggered flip-flop clocked by core_clock)\nEndpoint: Result[13]$_DFFE_PN0P_\n          (rising edge-triggered flip-flop clocked by core_clock)\nPath Group: core_clock\nPath Type: max\n\nFanout     Cap    Slew   Delay    Time   Description\n-----------------------------------------------------------------------------\n                          0.00    0.00   clock core_clock (rise edge)\n                          0.00    0.00   clock source latency\n     1    6.45    0.00    0.00    0.00 ^ clk (in)\n                                         clk (net)\n                  0.00    0.00    0.00 ^ clkbuf_0_clk/A (CLKBUF_X3)\n    16   38.64    0.03    0.05    0.06 ^ clkbuf_0_clk/Z (CLKBUF_X3)\n                                         clknet_0_clk (net)\n                  0.03    0.00    0.06 ^ clkbuf_4_11_0_clk/A (CLKBUF_X3)\n     6   13.46    0.01    0.05    0.10 ^ clkbuf_4_11_0_clk/Z (CLKBUF_X3)\n                                         clknet_4_11_0_clk (net)\n                  0.01    0.00    0.10 ^ op_r[0]$_DFFE_PN0P_/CK (DFFR_X1)\n     2    4.36    0.01    0.11    0.22 ^ op_r[0]$_DFFE_PN0P_/Q (DFFR_X1)\n                                         op_r[0] (net)\n                  0.01    0.00    0.22 ^ _1608_/A (INV_X2)\n     3    8.99    0.01    0.01    0.23 v _1608_/ZN (INV_X2)\n                                         _0918_ (net)\n                  0.01    0.00    0.23 v _1609_/A1 (NAND2_X4)\n     6   14.47    0.01    0.02    0.25 ^ _1609_/ZN (NAND2_X4)\n                                         _0919_ (net)\n                  0.01    0.00    0.25 ^ _1625_/A (XNOR2_X2)\n     2    5.26    0.02    0.04    0.29 ^ _1625_/ZN (XNOR2_X2)\n                                         _0935_ (net)\n                  0.02    0.00    0.29 ^ _1626_/A (XNOR2_X2)\n     2    4.23    0.02    0.04    0.33 ^ _1626_/ZN (XNOR2_X2)\n                                         _0936_ (net)\n                  0.02    0.00    0.33 ^ _1627_/A1 (NAND2_X2)\n     1    5.81    0.01    0.02    0.35 v _1627_/ZN (NAND2_X2)\n                                         _0937_ (net)\n                  0.01    0.00    0.35 v _1630_/A1 (NAND2_X4)\n     2    7.14    0.01    0.02    0.36 ^ _1630_/ZN (NAND2_X4)\n                                         _0940_ (net)\n                  0.01    0.00    0.36 ^ _1633_/A1 (NAND2_X4)\n     1    5.81    0.01    0.01    0.38 v _1633_/ZN (NAND2_X4)\n                                         _0943_ (net)\n                  0.01    0.00    0.38 v _1636_/A1 (NAND2_X4)\n     2    7.16    0.01    0.02    0.39 ^ _1636_/ZN (NAND2_X4)\n                                         _0946_ (net)\n                  0.01    0.00    0.39 ^ _1640_/A1 (NAND2_X4)\n     1    5.89    0.01    0.01    0.40 v _1640_/ZN (NAND2_X4)\n                                         _0950_ (net)\n                  0.01    0.00    0.40 v _1643_/A1 (NAND2_X4)\n     2    7.21    0.01    0.01    0.42 ^ _1643_/ZN (NAND2_X4)\n                                         _0953_ (net)\n                  0.01    0.00    0.42 ^ _1646_/A1 (NAND2_X4)\n     1    5.82    0.01    0.01    0.43 v _1646_/ZN (NAND2_X4)\n                                         _0956_ (net)\n                  0.01    0.00    0.43 v _1649_/A1 (NAND2_X4)\n     2    8.64    0.01    0.02    0.45 ^ _1649_/ZN (NAND2_X4)\n                                         _0959_ (net)\n                  0.01    0.00    0.45 ^ _1652_/A1 (NAND2_X4)\n     1    5.81    0.01    0.01    0.46 v _1652_/ZN (NAND2_X4)\n                                         _0962_ (net)\n                  0.01    0.00    0.46 v _1655_/A1 (NAND2_X4)\n     2    8.43    0.01    0.02    0.47 ^ _1655_/ZN (NAND2_X4)\n                                         _0965_ (net)\n                  0.01    0.00    0.47 ^ _1658_/A1 (NAND2_X4)\n     1    5.81    0.01    0.01    0.49 v _1658_/ZN (NAND2_X4)\n                                         _0968_ (net)\n                  0.01    0.00    0.49 v _1661_/A1 (NAND2_X4)\n     2    7.46    0.01    0.02    0.50 ^ _1661_/ZN (NAND2_X4)\n                                         _0971_ (net)\n                  0.01    0.00    0.50 ^ _1664_/A1 (NAND2_X4)\n     1    5.87    0.01    0.01    0.51 v _1664_/ZN (NAND2_X4)\n                                         _0974_ (net)\n                  0.01    0.00    0.51 v _1667_/A1 (NAND2_X4)\n     2    8.71    0.01    0.02    0.53 ^ _1667_/ZN (NAND2_X4)\n                                         _0977_ (net)\n                  0.01    0.00    0.53 ^ _1670_/A1 (NAND2_X4)\n     1    5.79    0.01    0.01    0.54 v _1670_/ZN (NAND2_X4)\n                                         _0980_ (net)\n                  0.01    0.00    0.54 v _1673_/A1 (NAND2_X4)\n     2    7.06    0.01    0.02    0.56 ^ _1673_/ZN (NAND2_X4)\n                                         _0983_ (net)\n                  0.01    0.00    0.56 ^ _1676_/A1 (NAND2_X4)\n     1    5.81    0.01    0.01    0.57 v _1676_/ZN (NAND2_X4)\n                                         _0986_ (net)\n                  0.01    0.00    0.57 v _1679_/A1 (NAND2_X4)\n     2    7.79    0.01    0.02    0.59 ^ _1679_/ZN (NAND2_X4)\n                                         _0989_ (net)\n                  0.01    0.00    0.59 ^ _1682_/A1 (NAND2_X4)\n     1    5.79    0.01    0.01    0.60 v _1682_/ZN (NAND2_X4)\n                                         _0992_ (net)\n                  0.01    0.00    0.60 v _1685_/A1 (NAND2_X4)\n     2    7.19    0.01    0.02    0.62 ^ _1685_/ZN (NAND2_X4)\n                                         _0995_ (net)\n                  0.01    0.00    0.62 ^ _1688_/A1 (NAND2_X4)\n     1    5.90    0.01    0.01    0.63 v _1688_/ZN (NAND2_X4)\n                                         _0998_ (net)\n                  0.01    0.00    0.63 v _1691_/A1 (NAND2_X4)\n     2    7.26    0.01    0.02    0.64 ^ _1691_/ZN (NAND2_X4)\n                                         _1001_ (net)\n                  0.01    0.00    0.64 ^ _1695_/A1 (NAND2_X4)\n     1    5.79    0.01    0.01    0.66 v _1695_/ZN (NAND2_X4)\n                                         _1005_ (net)\n                  0.01    0.00    0.66 v _1698_/A1 (NAND2_X4)\n     2    7.09    0.01    0.02    0.67 ^ _1698_/ZN (NAND2_X4)\n                                         _1008_ (net)\n                  0.01    0.00    0.67 ^ _1701_/A1 (NAND2_X4)\n     1    5.80    0.01    0.01    0.68 v _1701_/ZN (NAND2_X4)\n                                         _1011_ (net)\n                  0.01    0.00    0.68 v _1704_/A1 (NAND2_X4)\n     2    7.11    0.01    0.02    0.70 ^ _1704_/ZN (NAND2_X4)\n                                         _1014_ (net)\n                  0.01    0.00    0.70 ^ _1707_/A1 (NAND2_X4)\n     1    5.80    0.01    0.01    0.71 v _1707_/ZN (NAND2_X4)\n                                         _1017_ (net)\n                  0.01    0.00    0.71 v _1710_/A1 (NAND2_X4)\n     2    7.16    0.01    0.02    0.73 ^ _1710_/ZN (NAND2_X4)\n                                         _1020_ (net)\n                  0.01    0.00    0.73 ^ _1713_/A1 (NAND2_X4)\n     1    6.03    0.01    0.01    0.74 v _1713_/ZN (NAND2_X4)\n                                         _1023_ (net)\n                  0.01    0.00    0.74 v _1716_/A1 (NAND2_X4)\n     2    7.39    0.01    0.02    0.76 ^ _1716_/ZN (NAND2_X4)\n                                         _1026_ (net)\n                  0.01    0.00    0.76 ^ _1719_/A1 (NAND2_X4)\n     1    5.83    0.01    0.01    0.77 v _1719_/ZN (NAND2_X4)\n                                         _1029_ (net)\n                  0.01    0.00    0.77 v _1722_/A1 (NAND2_X4)\n     2    7.70    0.01    0.02    0.78 ^ _1722_/ZN (NAND2_X4)\n                                         _1032_ (net)\n                  0.01    0.00    0.78 ^ _1725_/A1 (NAND2_X4)\n     1    5.81    0.01    0.01    0.80 v _1725_/ZN (NAND2_X4)\n                                         _1035_ (net)\n                  0.01    0.00    0.80 v _1728_/A1 (NAND2_X4)\n     2    7.31    0.01    0.02    0.81 ^ _1728_/ZN (NAND2_X4)\n                                         _1038_ (net)\n                  0.01    0.00    0.81 ^ _1731_/A1 (NAND2_X4)\n     1    5.92    0.01    0.01    0.82 v _1731_/ZN (NAND2_X4)\n                                         _1041_ (net)\n                  0.01    0.00    0.82 v _1734_/A1 (NAND2_X4)\n     2    7.36    0.01    0.02    0.84 ^ _1734_/ZN (NAND2_X4)\n                                         _1044_ (net)\n                  0.01    0.00    0.84 ^ _1737_/A1 (NAND2_X4)\n     1    5.96    0.01    0.01    0.85 v _1737_/ZN (NAND2_X4)\n                                         _1047_ (net)\n                  0.01    0.00    0.85 v _1740_/A1 (NAND2_X4)\n     2    7.13    0.01    0.02    0.87 ^ _1740_/ZN (NAND2_X4)\n                                         _1050_ (net)\n                  0.01    0.00    0.87 ^ _1743_/A1 (NAND2_X4)\n     1    5.78    0.01    0.01    0.88 v _1743_/ZN (NAND2_X4)\n                                         _1053_ (net)\n                  0.01    0.00    0.88 v _1746_/A1 (NAND2_X4)\n     2    7.14    0.01    0.02    0.90 ^ _1746_/ZN (NAND2_X4)\n                                         _1056_ (net)\n                  0.01    0.00    0.90 ^ _1750_/A1 (NAND2_X4)\n     1    5.80    0.01    0.01    0.91 v _1750_/ZN (NAND2_X4)\n                                         _1060_ (net)\n                  0.01    0.00    0.91 v _1753_/A1 (NAND2_X4)\n     2    7.16    0.01    0.02    0.92 ^ _1753_/ZN (NAND2_X4)\n                                         _1063_ (net)\n                  0.01    0.00    0.92 ^ _1756_/A1 (NAND2_X4)\n     1    5.81    0.01    0.01    0.94 v _1756_/ZN (NAND2_X4)\n                                         _1066_ (net)\n                  0.01    0.00    0.94 v _1759_/A1 (NAND2_X4)\n     2    7.13    0.01    0.02    0.95 ^ _1759_/ZN (NAND2_X4)\n                                         _1069_ (net)\n                  0.01    0.00    0.95 ^ _1762_/A1 (NAND2_X4)\n     1    5.78    0.01    0.01    0.96 v _1762_/ZN (NAND2_X4)\n                                         _1072_ (net)\n                  0.01    0.00    0.96 v _1765_/A1 (NAND2_X4)\n     2    7.21    0.01    0.02    0.98 ^ _1765_/ZN (NAND2_X4)\n                                         _1075_ (net)\n                  0.01    0.00    0.98 ^ _1768_/A1 (NAND2_X4)\n     1    5.80    0.01    0.01    0.99 v _1768_/ZN (NAND2_X4)\n                                         _1078_ (net)\n                  0.01    0.00    0.99 v _1771_/A1 (NAND2_X4)\n     2    7.14    0.01    0.02    1.01 ^ _1771_/ZN (NAND2_X4)\n                                         _1081_ (net)\n                  0.01    0.00    1.01 ^ _1774_/A1 (NAND2_X4)\n     1    5.82    0.01    0.01    1.02 v _1774_/ZN (NAND2_X4)\n                                         _1084_ (net)\n                  0.01    0.00    1.02 v _1777_/A1 (NAND2_X4)\n     2    7.18    0.01    0.02    1.04 ^ _1777_/ZN (NAND2_X4)\n                                         _1087_ (net)\n                  0.01    0.00    1.04 ^ _1780_/A1 (NAND2_X4)\n     1    5.80    0.01    0.01    1.05 v _1780_/ZN (NAND2_X4)\n                                         _1090_ (net)\n                  0.01    0.00    1.05 v _1783_/A1 (NAND2_X4)\n     2    7.18    0.01    0.02    1.06 ^ _1783_/ZN (NAND2_X4)\n                                         _1093_ (net)\n                  0.01    0.00    1.06 ^ _1786_/A1 (NAND2_X4)\n     1    5.92    0.01    0.01    1.08 v _1786_/ZN (NAND2_X4)\n                                         _1096_ (net)\n                  0.01    0.00    1.08 v _1789_/A1 (NAND2_X4)\n     2    7.15    0.01    0.02    1.09 ^ _1789_/ZN (NAND2_X4)\n                                         _1099_ (net)\n                  0.01    0.00    1.09 ^ _1792_/A1 (NAND2_X4)\n     1    5.84    0.01    0.01    1.10 v _1792_/ZN (NAND2_X4)\n                                         _1102_ (net)\n                  0.01    0.00    1.10 v _1795_/A1 (NAND2_X4)\n     2    7.30    0.01    0.02    1.12 ^ _1795_/ZN (NAND2_X4)\n                                         _1105_ (net)\n                  0.01    0.00    1.12 ^ _1798_/A1 (NAND2_X4)\n     1    5.82    0.01    0.01    1.13 v _1798_/ZN (NAND2_X4)\n                                         _1108_ (net)\n                  0.01    0.00    1.13 v _1801_/A1 (NAND2_X4)\n     2    7.40    0.01    0.02    1.15 ^ _1801_/ZN (NAND2_X4)\n                                         _1111_ (net)\n                  0.01    0.00    1.15 ^ _1803_/A1 (NAND2_X4)\n     1    5.78    0.01    0.01    1.16 v _1803_/ZN (NAND2_X4)\n                                         _1113_ (net)\n                  0.01    0.00    1.16 v _1805_/A1 (NAND2_X4)\n     2    7.09    0.01    0.02    1.18 ^ _1805_/ZN (NAND2_X4)\n                                         _1115_ (net)\n                  0.01    0.00    1.18 ^ _1808_/A1 (NAND2_X4)\n     1    5.78    0.01    0.01    1.19 v _1808_/ZN (NAND2_X4)\n                                         _1118_ (net)\n                  0.01    0.00    1.19 v _1810_/A1 (NAND2_X4)\n     2    7.15    0.01    0.02    1.20 ^ _1810_/ZN (NAND2_X4)\n                                         _1120_ (net)\n                  0.01    0.00    1.20 ^ _1812_/A1 (NAND2_X4)\n     1    5.89    0.01    0.01    1.22 v _1812_/ZN (NAND2_X4)\n                                         _1122_ (net)\n                  0.01    0.00    1.22 v _1814_/A1 (NAND2_X4)\n     2    7.19    0.01    0.02    1.23 ^ _1814_/ZN (NAND2_X4)\n                                         _1124_ (net)\n                  0.01    0.00    1.23 ^ _1816_/A1 (NAND2_X4)\n     1    5.80    0.01    0.01    1.24 v _1816_/ZN (NAND2_X4)\n                                         _1126_ (net)\n                  0.01    0.00    1.24 v _1818_/A1 (NAND2_X4)\n     2    7.29    0.01    0.02    1.26 ^ _1818_/ZN (NAND2_X4)\n                                         _1128_ (net)\n                  0.01    0.00    1.26 ^ _1820_/A1 (NAND2_X4)\n     1    5.83    0.01    0.01    1.27 v _1820_/ZN (NAND2_X4)\n                                         _1130_ (net)\n                  0.01    0.00    1.27 v _1822_/A1 (NAND2_X4)\n     2    7.17    0.01    0.02    1.29 ^ _1822_/ZN (NAND2_X4)\n                                         _1132_ (net)\n                  0.01    0.00    1.29 ^ _1824_/A1 (NAND2_X4)\n     1    5.81    0.01    0.01    1.30 v _1824_/ZN (NAND2_X4)\n                                         _1134_ (net)\n                  0.01    0.00    1.30 v _1826_/A1 (NAND2_X4)\n     3   10.81    0.01    0.02    1.32 ^ _1826_/ZN (NAND2_X4)\n                                         _1136_ (net)\n                  0.01    0.00    1.32 ^ _1834_/A1 (NAND2_X4)\n     1    5.86    0.01    0.01    1.33 v _1834_/ZN (NAND2_X4)\n                                         _0207_ (net)\n                  0.01    0.00    1.33 v _1836_/A1 (NAND2_X4)\n     2    6.99    0.01    0.02    1.35 ^ _1836_/ZN (NAND2_X4)\n                                         _0209_ (net)\n                  0.01    0.00    1.35 ^ _1838_/A1 (NAND4_X4)\n     1   11.13    0.02    0.03    1.37 v _1838_/ZN (NAND4_X4)\n                                         _0211_ (net)\n                  0.02    0.00    1.37 v rebuffer306/A (BUF_X16)\n     5   59.04    0.01    0.03    1.41 v rebuffer306/Z (BUF_X16)\n                                         net306 (net)\n                  0.01    0.00    1.41 v place194/A (BUF_X16)\n     6   39.73    0.01    0.02    1.43 v place194/Z (BUF_X16)\n                                         net194 (net)\n                  0.01    0.01    1.44 v _1882_/A2 (NAND3_X4)\n     1    6.04    0.01    0.02    1.46 ^ _1882_/ZN (NAND3_X4)\n                                         _0251_ (net)\n                  0.01    0.00    1.46 ^ _1883_/A1 (NAND2_X4)\n     1    5.80    0.01    0.01    1.48 v _1883_/ZN (NAND2_X4)\n                                         _0252_ (net)\n                  0.01    0.00    1.48 v _1886_/B1 (AOI21_X4)\n     1    1.28    0.02    0.02    1.49 ^ _1886_/ZN (AOI21_X4)\n                                         _0110_ (net)\n                  0.02    0.00    1.49 ^ Result[13]$_DFFE_PN0P_/D (DFFR_X1)\n                                  1.49   data arrival time\n\n                          1.40    1.40   clock core_clock (rise edge)\n                          0.00    1.40   clock source latency\n     1    6.45    0.00    0.00    1.40 ^ clk (in)\n                                         clk (net)\n                  0.00    0.00    1.40 ^ clkbuf_0_clk/A (CLKBUF_X3)\n    16   38.64    0.03    0.05    1.46 ^ clkbuf_0_clk/Z (CLKBUF_X3)\n                                         clknet_0_clk (net)\n                  0.03    0.00    1.46 ^ clkbuf_4_4_0_clk/A (CLKBUF_X3)\n     7   14.57    0.01    0.05    1.50 ^ clkbuf_4_4_0_clk/Z (CLKBUF_X3)\n                                         clknet_4_4_0_clk (net)\n                  0.01    0.00    1.50 ^ Result[13]$_DFFE_PN0P_/CK (DFFR_X1)\n                          0.00    1.50   clock reconvergence pessimism\n                         -0.03    1.47   library setup time\n                                  1.47   data required time\n-----------------------------------------------------------------------------\n                                  1.47   data required time\n                                 -1.49   data arrival time\n-----------------------------------------------------------------------------\n                                 -0.02   slack (VIOLATED)"
+        }
+      ]
+    },
+    "reg_to_reg_path": {
+      "report_header_line": 750,
+      "report_last_line": 870,
+      "paths": [
+        {
+          "startpoint": "op_r[0]$_DFFE_PN0P_ (rising edge-triggered flip-flop clocked by core_clock)",
+          "endpoint": "Result[13]$_DFFE_PN0P_ (rising edge-triggered flip-flop clocked by core_clock)",
+          "path_group": "core_clock",
+          "path_type": "max",
+          "data_arrival_ns_rounded": 1.49,
+          "data_required_ns_rounded": 1.47,
+          "slack_ns_rounded": -0.02,
+          "slack_printed": "-0.02",
+          "slack_label": "VIOLATED",
+          "data_path_pin_rows_rounded": [
+            {
+              "description": "clk",
+              "cell_or_port": "in",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.0,
+              "raw_line": "   0.00    0.00 ^ clk (in)"
+            },
+            {
+              "description": "clkbuf_0_clk/Z",
+              "cell_or_port": "CLKBUF_X3",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.06,
+              "arrival_ns_rounded": 0.06,
+              "raw_line": "   0.06    0.06 ^ clkbuf_0_clk/Z (CLKBUF_X3)"
+            },
+            {
+              "description": "clkbuf_4_11_0_clk/Z",
+              "cell_or_port": "CLKBUF_X3",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.05,
+              "arrival_ns_rounded": 0.1,
+              "raw_line": "   0.05    0.10 ^ clkbuf_4_11_0_clk/Z (CLKBUF_X3)"
+            },
+            {
+              "description": "op_r[0]$_DFFE_PN0P_/CK",
+              "cell_or_port": "DFFR_X1",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.1,
+              "raw_line": "   0.00    0.10 ^ op_r[0]$_DFFE_PN0P_/CK (DFFR_X1)"
+            },
+            {
+              "description": "op_r[0]$_DFFE_PN0P_/Q",
+              "cell_or_port": "DFFR_X1",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.11,
+              "arrival_ns_rounded": 0.22,
+              "raw_line": "   0.11    0.22 ^ op_r[0]$_DFFE_PN0P_/Q (DFFR_X1)"
+            },
+            {
+              "description": "_1608_/ZN",
+              "cell_or_port": "INV_X2",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.23,
+              "raw_line": "   0.01    0.23 v _1608_/ZN (INV_X2)"
+            },
+            {
+              "description": "_1609_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.25,
+              "raw_line": "   0.02    0.25 ^ _1609_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1625_/ZN",
+              "cell_or_port": "XNOR2_X2",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.04,
+              "arrival_ns_rounded": 0.29,
+              "raw_line": "   0.04    0.29 ^ _1625_/ZN (XNOR2_X2)"
+            },
+            {
+              "description": "_1626_/ZN",
+              "cell_or_port": "XNOR2_X2",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.04,
+              "arrival_ns_rounded": 0.33,
+              "raw_line": "   0.04    0.33 ^ _1626_/ZN (XNOR2_X2)"
+            },
+            {
+              "description": "_1627_/ZN",
+              "cell_or_port": "NAND2_X2",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.35,
+              "raw_line": "   0.02    0.35 v _1627_/ZN (NAND2_X2)"
+            },
+            {
+              "description": "_1630_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.36,
+              "raw_line": "   0.02    0.36 ^ _1630_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1633_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.38,
+              "raw_line": "   0.01    0.38 v _1633_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1636_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.39,
+              "raw_line": "   0.02    0.39 ^ _1636_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1640_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.4,
+              "raw_line": "   0.01    0.40 v _1640_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1643_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.42,
+              "raw_line": "   0.01    0.42 ^ _1643_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1646_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.43,
+              "raw_line": "   0.01    0.43 v _1646_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1649_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.45,
+              "raw_line": "   0.02    0.45 ^ _1649_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1652_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.46,
+              "raw_line": "   0.01    0.46 v _1652_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1655_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.47,
+              "raw_line": "   0.02    0.47 ^ _1655_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1658_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.49,
+              "raw_line": "   0.01    0.49 v _1658_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1661_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.5,
+              "raw_line": "   0.02    0.50 ^ _1661_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1664_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.51,
+              "raw_line": "   0.01    0.51 v _1664_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1667_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.53,
+              "raw_line": "   0.02    0.53 ^ _1667_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1670_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.54,
+              "raw_line": "   0.01    0.54 v _1670_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1673_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.56,
+              "raw_line": "   0.02    0.56 ^ _1673_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1676_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.57,
+              "raw_line": "   0.01    0.57 v _1676_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1679_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.59,
+              "raw_line": "   0.02    0.59 ^ _1679_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1682_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.6,
+              "raw_line": "   0.01    0.60 v _1682_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1685_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.62,
+              "raw_line": "   0.02    0.62 ^ _1685_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1688_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.63,
+              "raw_line": "   0.01    0.63 v _1688_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1691_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.64,
+              "raw_line": "   0.02    0.64 ^ _1691_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1695_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.66,
+              "raw_line": "   0.01    0.66 v _1695_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1698_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.67,
+              "raw_line": "   0.02    0.67 ^ _1698_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1701_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.68,
+              "raw_line": "   0.01    0.68 v _1701_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1704_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.7,
+              "raw_line": "   0.02    0.70 ^ _1704_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1707_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.71,
+              "raw_line": "   0.01    0.71 v _1707_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1710_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.73,
+              "raw_line": "   0.02    0.73 ^ _1710_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1713_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.74,
+              "raw_line": "   0.01    0.74 v _1713_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1716_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.76,
+              "raw_line": "   0.02    0.76 ^ _1716_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1719_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.77,
+              "raw_line": "   0.01    0.77 v _1719_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1722_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.78,
+              "raw_line": "   0.02    0.78 ^ _1722_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1725_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.8,
+              "raw_line": "   0.01    0.80 v _1725_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1728_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.81,
+              "raw_line": "   0.02    0.81 ^ _1728_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1731_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.82,
+              "raw_line": "   0.01    0.82 v _1731_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1734_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.84,
+              "raw_line": "   0.02    0.84 ^ _1734_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1737_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.85,
+              "raw_line": "   0.01    0.85 v _1737_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1740_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.87,
+              "raw_line": "   0.02    0.87 ^ _1740_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1743_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.88,
+              "raw_line": "   0.01    0.88 v _1743_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1746_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.9,
+              "raw_line": "   0.02    0.90 ^ _1746_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1750_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.91,
+              "raw_line": "   0.01    0.91 v _1750_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1753_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.92,
+              "raw_line": "   0.02    0.92 ^ _1753_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1756_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.94,
+              "raw_line": "   0.01    0.94 v _1756_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1759_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.95,
+              "raw_line": "   0.02    0.95 ^ _1759_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1762_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.96,
+              "raw_line": "   0.01    0.96 v _1762_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1765_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 0.98,
+              "raw_line": "   0.02    0.98 ^ _1765_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1768_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.99,
+              "raw_line": "   0.01    0.99 v _1768_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1771_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.01,
+              "raw_line": "   0.02    1.01 ^ _1771_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1774_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.02,
+              "raw_line": "   0.01    1.02 v _1774_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1777_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.04,
+              "raw_line": "   0.02    1.04 ^ _1777_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1780_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.05,
+              "raw_line": "   0.01    1.05 v _1780_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1783_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.06,
+              "raw_line": "   0.02    1.06 ^ _1783_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1786_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.08,
+              "raw_line": "   0.01    1.08 v _1786_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1789_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.09,
+              "raw_line": "   0.02    1.09 ^ _1789_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1792_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.1,
+              "raw_line": "   0.01    1.10 v _1792_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1795_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.12,
+              "raw_line": "   0.02    1.12 ^ _1795_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1798_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.13,
+              "raw_line": "   0.01    1.13 v _1798_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1801_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.15,
+              "raw_line": "   0.02    1.15 ^ _1801_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1803_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.16,
+              "raw_line": "   0.01    1.16 v _1803_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1805_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.18,
+              "raw_line": "   0.02    1.18 ^ _1805_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1808_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.19,
+              "raw_line": "   0.01    1.19 v _1808_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1810_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.2,
+              "raw_line": "   0.02    1.20 ^ _1810_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1812_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.22,
+              "raw_line": "   0.01    1.22 v _1812_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1814_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.23,
+              "raw_line": "   0.02    1.23 ^ _1814_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1816_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.24,
+              "raw_line": "   0.01    1.24 v _1816_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1818_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.26,
+              "raw_line": "   0.02    1.26 ^ _1818_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1820_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.27,
+              "raw_line": "   0.01    1.27 v _1820_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1822_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.29,
+              "raw_line": "   0.02    1.29 ^ _1822_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1824_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.3,
+              "raw_line": "   0.01    1.30 v _1824_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1826_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.32,
+              "raw_line": "   0.02    1.32 ^ _1826_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1834_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.33,
+              "raw_line": "   0.01    1.33 v _1834_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1836_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.35,
+              "raw_line": "   0.02    1.35 ^ _1836_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1838_/ZN",
+              "cell_or_port": "NAND4_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.03,
+              "arrival_ns_rounded": 1.37,
+              "raw_line": "   0.03    1.37 v _1838_/ZN (NAND4_X4)"
+            },
+            {
+              "description": "rebuffer306/Z",
+              "cell_or_port": "BUF_X16",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.03,
+              "arrival_ns_rounded": 1.41,
+              "raw_line": "   0.03    1.41 v rebuffer306/Z (BUF_X16)"
+            },
+            {
+              "description": "place194/Z",
+              "cell_or_port": "BUF_X16",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.43,
+              "raw_line": "   0.02    1.43 v place194/Z (BUF_X16)"
+            },
+            {
+              "description": "_1882_/ZN",
+              "cell_or_port": "NAND3_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.03,
+              "arrival_ns_rounded": 1.46,
+              "raw_line": "   0.03    1.46 ^ _1882_/ZN (NAND3_X4)"
+            },
+            {
+              "description": "_1883_/ZN",
+              "cell_or_port": "NAND2_X4",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 1.48,
+              "raw_line": "   0.01    1.48 v _1883_/ZN (NAND2_X4)"
+            },
+            {
+              "description": "_1886_/ZN",
+              "cell_or_port": "AOI21_X4",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.02,
+              "arrival_ns_rounded": 1.49,
+              "raw_line": "   0.02    1.49 ^ _1886_/ZN (AOI21_X4)"
+            },
+            {
+              "description": "Result[13]$_DFFE_PN0P_/D",
+              "cell_or_port": "DFFR_X1",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 1.49,
+              "raw_line": "   0.00    1.49 ^ Result[13]$_DFFE_PN0P_/D (DFFR_X1)"
+            }
+          ],
+          "raw_text": "Startpoint: op_r[0]$_DFFE_PN0P_\n            (rising edge-triggered flip-flop clocked by core_clock)\nEndpoint: Result[13]$_DFFE_PN0P_\n          (rising edge-triggered flip-flop clocked by core_clock)\nPath Group: core_clock\nPath Type: max\n\n  Delay    Time   Description\n---------------------------------------------------------\n   0.00    0.00   clock core_clock (rise edge)\n   0.00    0.00   clock source latency\n   0.00    0.00 ^ clk (in)\n   0.06    0.06 ^ clkbuf_0_clk/Z (CLKBUF_X3)\n   0.05    0.10 ^ clkbuf_4_11_0_clk/Z (CLKBUF_X3)\n   0.00    0.10 ^ op_r[0]$_DFFE_PN0P_/CK (DFFR_X1)\n   0.11    0.22 ^ op_r[0]$_DFFE_PN0P_/Q (DFFR_X1)\n   0.01    0.23 v _1608_/ZN (INV_X2)\n   0.02    0.25 ^ _1609_/ZN (NAND2_X4)\n   0.04    0.29 ^ _1625_/ZN (XNOR2_X2)\n   0.04    0.33 ^ _1626_/ZN (XNOR2_X2)\n   0.02    0.35 v _1627_/ZN (NAND2_X2)\n   0.02    0.36 ^ _1630_/ZN (NAND2_X4)\n   0.01    0.38 v _1633_/ZN (NAND2_X4)\n   0.02    0.39 ^ _1636_/ZN (NAND2_X4)\n   0.01    0.40 v _1640_/ZN (NAND2_X4)\n   0.01    0.42 ^ _1643_/ZN (NAND2_X4)\n   0.01    0.43 v _1646_/ZN (NAND2_X4)\n   0.02    0.45 ^ _1649_/ZN (NAND2_X4)\n   0.01    0.46 v _1652_/ZN (NAND2_X4)\n   0.02    0.47 ^ _1655_/ZN (NAND2_X4)\n   0.01    0.49 v _1658_/ZN (NAND2_X4)\n   0.02    0.50 ^ _1661_/ZN (NAND2_X4)\n   0.01    0.51 v _1664_/ZN (NAND2_X4)\n   0.02    0.53 ^ _1667_/ZN (NAND2_X4)\n   0.01    0.54 v _1670_/ZN (NAND2_X4)\n   0.02    0.56 ^ _1673_/ZN (NAND2_X4)\n   0.01    0.57 v _1676_/ZN (NAND2_X4)\n   0.02    0.59 ^ _1679_/ZN (NAND2_X4)\n   0.01    0.60 v _1682_/ZN (NAND2_X4)\n   0.02    0.62 ^ _1685_/ZN (NAND2_X4)\n   0.01    0.63 v _1688_/ZN (NAND2_X4)\n   0.02    0.64 ^ _1691_/ZN (NAND2_X4)\n   0.01    0.66 v _1695_/ZN (NAND2_X4)\n   0.02    0.67 ^ _1698_/ZN (NAND2_X4)\n   0.01    0.68 v _1701_/ZN (NAND2_X4)\n   0.02    0.70 ^ _1704_/ZN (NAND2_X4)\n   0.01    0.71 v _1707_/ZN (NAND2_X4)\n   0.02    0.73 ^ _1710_/ZN (NAND2_X4)\n   0.01    0.74 v _1713_/ZN (NAND2_X4)\n   0.02    0.76 ^ _1716_/ZN (NAND2_X4)\n   0.01    0.77 v _1719_/ZN (NAND2_X4)\n   0.02    0.78 ^ _1722_/ZN (NAND2_X4)\n   0.01    0.80 v _1725_/ZN (NAND2_X4)\n   0.02    0.81 ^ _1728_/ZN (NAND2_X4)\n   0.01    0.82 v _1731_/ZN (NAND2_X4)\n   0.02    0.84 ^ _1734_/ZN (NAND2_X4)\n   0.01    0.85 v _1737_/ZN (NAND2_X4)\n   0.02    0.87 ^ _1740_/ZN (NAND2_X4)\n   0.01    0.88 v _1743_/ZN (NAND2_X4)\n   0.02    0.90 ^ _1746_/ZN (NAND2_X4)\n   0.01    0.91 v _1750_/ZN (NAND2_X4)\n   0.02    0.92 ^ _1753_/ZN (NAND2_X4)\n   0.01    0.94 v _1756_/ZN (NAND2_X4)\n   0.02    0.95 ^ _1759_/ZN (NAND2_X4)\n   0.01    0.96 v _1762_/ZN (NAND2_X4)\n   0.02    0.98 ^ _1765_/ZN (NAND2_X4)\n   0.01    0.99 v _1768_/ZN (NAND2_X4)\n   0.02    1.01 ^ _1771_/ZN (NAND2_X4)\n   0.01    1.02 v _1774_/ZN (NAND2_X4)\n   0.02    1.04 ^ _1777_/ZN (NAND2_X4)\n   0.01    1.05 v _1780_/ZN (NAND2_X4)\n   0.02    1.06 ^ _1783_/ZN (NAND2_X4)\n   0.01    1.08 v _1786_/ZN (NAND2_X4)\n   0.02    1.09 ^ _1789_/ZN (NAND2_X4)\n   0.01    1.10 v _1792_/ZN (NAND2_X4)\n   0.02    1.12 ^ _1795_/ZN (NAND2_X4)\n   0.01    1.13 v _1798_/ZN (NAND2_X4)\n   0.02    1.15 ^ _1801_/ZN (NAND2_X4)\n   0.01    1.16 v _1803_/ZN (NAND2_X4)\n   0.02    1.18 ^ _1805_/ZN (NAND2_X4)\n   0.01    1.19 v _1808_/ZN (NAND2_X4)\n   0.02    1.20 ^ _1810_/ZN (NAND2_X4)\n   0.01    1.22 v _1812_/ZN (NAND2_X4)\n   0.02    1.23 ^ _1814_/ZN (NAND2_X4)\n   0.01    1.24 v _1816_/ZN (NAND2_X4)\n   0.02    1.26 ^ _1818_/ZN (NAND2_X4)\n   0.01    1.27 v _1820_/ZN (NAND2_X4)\n   0.02    1.29 ^ _1822_/ZN (NAND2_X4)\n   0.01    1.30 v _1824_/ZN (NAND2_X4)\n   0.02    1.32 ^ _1826_/ZN (NAND2_X4)\n   0.01    1.33 v _1834_/ZN (NAND2_X4)\n   0.02    1.35 ^ _1836_/ZN (NAND2_X4)\n   0.03    1.37 v _1838_/ZN (NAND4_X4)\n   0.03    1.41 v rebuffer306/Z (BUF_X16)\n   0.02    1.43 v place194/Z (BUF_X16)\n   0.03    1.46 ^ _1882_/ZN (NAND3_X4)\n   0.01    1.48 v _1883_/ZN (NAND2_X4)\n   0.02    1.49 ^ _1886_/ZN (AOI21_X4)\n   0.00    1.49 ^ Result[13]$_DFFE_PN0P_/D (DFFR_X1)\n           1.49   data arrival time\n\n   1.40    1.40   clock core_clock (rise edge)\n   0.00    1.40   clock source latency\n   0.00    1.40 ^ clk (in)\n   0.06    1.46 ^ clkbuf_0_clk/Z (CLKBUF_X3)\n   0.05    1.50 ^ clkbuf_4_4_0_clk/Z (CLKBUF_X3)\n   0.00    1.50 ^ Result[13]$_DFFE_PN0P_/CK (DFFR_X1)\n   0.00    1.50   clock reconvergence pessimism\n  -0.03    1.47   library setup time\n           1.47   data required time\n---------------------------------------------------------\n           1.47   data required time\n          -1.49   data arrival time\n---------------------------------------------------------\n          -0.02   slack (VIOLATED)"
+        }
+      ]
+    },
+    "report_worst_slack_ns_rounded": -0.02,
+    "report_wns_ns_rounded": -0.02,
+    "report_tns_ns_rounded": -0.72
+  },
+  "hold": {
+    "worst_slack_ns": 0.11004,
+    "wns_ns_derived_from_signed_ws": 0,
+    "tns_ns": 0,
+    "violation_count_json": 0,
+    "violation_count_report": 0,
+    "global_path": {
+      "report_header_line": 33,
+      "report_last_line": 88,
+      "paths": [
+        {
+          "startpoint": "cnt[2]$_DFFE_PN0P_ (rising edge-triggered flip-flop clocked by core_clock)",
+          "endpoint": "cnt[2]$_DFFE_PN0P_ (rising edge-triggered flip-flop clocked by core_clock)",
+          "path_group": "core_clock",
+          "path_type": "min",
+          "data_arrival_ns_rounded": 0.22,
+          "data_required_ns_rounded": 0.11,
+          "slack_ns_rounded": 0.11,
+          "slack_printed": "0.11",
+          "slack_label": "MET",
+          "data_path_pin_rows_rounded": [
+            {
+              "description": "clk",
+              "cell_or_port": "in",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.0,
+              "raw_line": "     1    6.45    0.00    0.00    0.00 ^ clk (in)"
+            },
+            {
+              "description": "clkbuf_0_clk/A",
+              "cell_or_port": "CLKBUF_X3",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.0,
+              "raw_line": "                  0.00    0.00    0.00 ^ clkbuf_0_clk/A (CLKBUF_X3)"
+            },
+            {
+              "description": "clkbuf_0_clk/Z",
+              "cell_or_port": "CLKBUF_X3",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.05,
+              "arrival_ns_rounded": 0.06,
+              "raw_line": "    16   38.64    0.03    0.05    0.06 ^ clkbuf_0_clk/Z (CLKBUF_X3)"
+            },
+            {
+              "description": "clkbuf_4_0_0_clk/A",
+              "cell_or_port": "CLKBUF_X3",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.06,
+              "raw_line": "                  0.03    0.00    0.06 ^ clkbuf_4_0_0_clk/A (CLKBUF_X3)"
+            },
+            {
+              "description": "clkbuf_4_0_0_clk/Z",
+              "cell_or_port": "CLKBUF_X3",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.05,
+              "arrival_ns_rounded": 0.1,
+              "raw_line": "     9   13.79    0.01    0.05    0.10 ^ clkbuf_4_0_0_clk/Z (CLKBUF_X3)"
+            },
+            {
+              "description": "cnt[2]$_DFFE_PN0P_/CK",
+              "cell_or_port": "DFFR_X1",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.1,
+              "raw_line": "                  0.01    0.00    0.10 ^ cnt[2]$_DFFE_PN0P_/CK (DFFR_X1)"
+            },
+            {
+              "description": "cnt[2]$_DFFE_PN0P_/Q",
+              "cell_or_port": "DFFR_X1",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.09,
+              "arrival_ns_rounded": 0.19,
+              "raw_line": "     1    1.65    0.01    0.09    0.19 v cnt[2]$_DFFE_PN0P_/Q (DFFR_X1)"
+            },
+            {
+              "description": "_2205_/A",
+              "cell_or_port": "INV_X1",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.19,
+              "raw_line": "                  0.01    0.00    0.19 v _2205_/A (INV_X1)"
+            },
+            {
+              "description": "_2205_/ZN",
+              "cell_or_port": "INV_X1",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.21,
+              "raw_line": "     1    1.70    0.01    0.01    0.21 ^ _2205_/ZN (INV_X1)"
+            },
+            {
+              "description": "_2206_/B2",
+              "cell_or_port": "OAI21_X1",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.21,
+              "raw_line": "                  0.01    0.00    0.21 ^ _2206_/B2 (OAI21_X1)"
+            },
+            {
+              "description": "_2206_/ZN",
+              "cell_or_port": "OAI21_X1",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.22,
+              "raw_line": "     1    1.34    0.01    0.01    0.22 v _2206_/ZN (OAI21_X1)"
+            },
+            {
+              "description": "cnt[2]$_DFFE_PN0P_/D",
+              "cell_or_port": "DFFR_X1",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.22,
+              "raw_line": "                  0.01    0.00    0.22 v cnt[2]$_DFFE_PN0P_/D (DFFR_X1)"
+            }
+          ],
+          "raw_text": "Startpoint: cnt[2]$_DFFE_PN0P_\n            (rising edge-triggered flip-flop clocked by core_clock)\nEndpoint: cnt[2]$_DFFE_PN0P_\n          (rising edge-triggered flip-flop clocked by core_clock)\nPath Group: core_clock\nPath Type: min\n\nFanout     Cap    Slew   Delay    Time   Description\n-----------------------------------------------------------------------------\n                          0.00    0.00   clock core_clock (rise edge)\n                          0.00    0.00   clock source latency\n     1    6.45    0.00    0.00    0.00 ^ clk (in)\n                                         clk (net)\n                  0.00    0.00    0.00 ^ clkbuf_0_clk/A (CLKBUF_X3)\n    16   38.64    0.03    0.05    0.06 ^ clkbuf_0_clk/Z (CLKBUF_X3)\n                                         clknet_0_clk (net)\n                  0.03    0.00    0.06 ^ clkbuf_4_0_0_clk/A (CLKBUF_X3)\n     9   13.79    0.01    0.05    0.10 ^ clkbuf_4_0_0_clk/Z (CLKBUF_X3)\n                                         clknet_4_0_0_clk (net)\n                  0.01    0.00    0.10 ^ cnt[2]$_DFFE_PN0P_/CK (DFFR_X1)\n     1    1.65    0.01    0.09    0.19 v cnt[2]$_DFFE_PN0P_/Q (DFFR_X1)\n                                         cnt[2] (net)\n                  0.01    0.00    0.19 v _2205_/A (INV_X1)\n     1    1.70    0.01    0.01    0.21 ^ _2205_/ZN (INV_X1)\n                                         _0503_ (net)\n                  0.01    0.00    0.21 ^ _2206_/B2 (OAI21_X1)\n     1    1.34    0.01    0.01    0.22 v _2206_/ZN (OAI21_X1)\n                                         _0180_ (net)\n                  0.01    0.00    0.22 v cnt[2]$_DFFE_PN0P_/D (DFFR_X1)\n                                  0.22   data arrival time\n\n                          0.00    0.00   clock core_clock (rise edge)\n                          0.00    0.00   clock source latency\n     1    6.45    0.00    0.00    0.00 ^ clk (in)\n                                         clk (net)\n                  0.00    0.00    0.00 ^ clkbuf_0_clk/A (CLKBUF_X3)\n    16   38.64    0.03    0.05    0.06 ^ clkbuf_0_clk/Z (CLKBUF_X3)\n                                         clknet_0_clk (net)\n                  0.03    0.00    0.06 ^ clkbuf_4_0_0_clk/A (CLKBUF_X3)\n     9   13.79    0.01    0.05    0.10 ^ clkbuf_4_0_0_clk/Z (CLKBUF_X3)\n                                         clknet_4_0_0_clk (net)\n                  0.01    0.00    0.10 ^ cnt[2]$_DFFE_PN0P_/CK (DFFR_X1)\n                          0.00    0.10   clock reconvergence pessimism\n                          0.01    0.11   library hold time\n                                  0.11   data required time\n-----------------------------------------------------------------------------\n                                  0.11   data required time\n                                 -0.22   data arrival time\n-----------------------------------------------------------------------------\n                                  0.11   slack (MET)"
+        }
+      ]
+    },
+    "reg_to_reg_path": {
+      "report_header_line": 871,
+      "report_last_line": 911,
+      "paths": [
+        {
+          "startpoint": "cnt[2]$_DFFE_PN0P_ (rising edge-triggered flip-flop clocked by core_clock)",
+          "endpoint": "cnt[2]$_DFFE_PN0P_ (rising edge-triggered flip-flop clocked by core_clock)",
+          "path_group": "core_clock",
+          "path_type": "min",
+          "data_arrival_ns_rounded": 0.22,
+          "data_required_ns_rounded": 0.11,
+          "slack_ns_rounded": 0.11,
+          "slack_printed": "0.11",
+          "slack_label": "MET",
+          "data_path_pin_rows_rounded": [
+            {
+              "description": "clk",
+              "cell_or_port": "in",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.0,
+              "raw_line": "   0.00    0.00 ^ clk (in)"
+            },
+            {
+              "description": "clkbuf_0_clk/Z",
+              "cell_or_port": "CLKBUF_X3",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.06,
+              "arrival_ns_rounded": 0.06,
+              "raw_line": "   0.06    0.06 ^ clkbuf_0_clk/Z (CLKBUF_X3)"
+            },
+            {
+              "description": "clkbuf_4_0_0_clk/Z",
+              "cell_or_port": "CLKBUF_X3",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.05,
+              "arrival_ns_rounded": 0.1,
+              "raw_line": "   0.05    0.10 ^ clkbuf_4_0_0_clk/Z (CLKBUF_X3)"
+            },
+            {
+              "description": "cnt[2]$_DFFE_PN0P_/CK",
+              "cell_or_port": "DFFR_X1",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.1,
+              "raw_line": "   0.00    0.10 ^ cnt[2]$_DFFE_PN0P_/CK (DFFR_X1)"
+            },
+            {
+              "description": "cnt[2]$_DFFE_PN0P_/Q",
+              "cell_or_port": "DFFR_X1",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.09,
+              "arrival_ns_rounded": 0.19,
+              "raw_line": "   0.09    0.19 v cnt[2]$_DFFE_PN0P_/Q (DFFR_X1)"
+            },
+            {
+              "description": "_2205_/ZN",
+              "cell_or_port": "INV_X1",
+              "transition": "^",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.21,
+              "raw_line": "   0.01    0.21 ^ _2205_/ZN (INV_X1)"
+            },
+            {
+              "description": "_2206_/ZN",
+              "cell_or_port": "OAI21_X1",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.01,
+              "arrival_ns_rounded": 0.22,
+              "raw_line": "   0.01    0.22 v _2206_/ZN (OAI21_X1)"
+            },
+            {
+              "description": "cnt[2]$_DFFE_PN0P_/D",
+              "cell_or_port": "DFFR_X1",
+              "transition": "v",
+              "incremental_delay_ns_rounded": 0.0,
+              "arrival_ns_rounded": 0.22,
+              "raw_line": "   0.00    0.22 v cnt[2]$_DFFE_PN0P_/D (DFFR_X1)"
+            }
+          ],
+          "raw_text": "Startpoint: cnt[2]$_DFFE_PN0P_\n            (rising edge-triggered flip-flop clocked by core_clock)\nEndpoint: cnt[2]$_DFFE_PN0P_\n          (rising edge-triggered flip-flop clocked by core_clock)\nPath Group: core_clock\nPath Type: min\n\n  Delay    Time   Description\n---------------------------------------------------------\n   0.00    0.00   clock core_clock (rise edge)\n   0.00    0.00   clock source latency\n   0.00    0.00 ^ clk (in)\n   0.06    0.06 ^ clkbuf_0_clk/Z (CLKBUF_X3)\n   0.05    0.10 ^ clkbuf_4_0_0_clk/Z (CLKBUF_X3)\n   0.00    0.10 ^ cnt[2]$_DFFE_PN0P_/CK (DFFR_X1)\n   0.09    0.19 v cnt[2]$_DFFE_PN0P_/Q (DFFR_X1)\n   0.01    0.21 ^ _2205_/ZN (INV_X1)\n   0.01    0.22 v _2206_/ZN (OAI21_X1)\n   0.00    0.22 v cnt[2]$_DFFE_PN0P_/D (DFFR_X1)\n           0.22   data arrival time\n\n   0.00    0.00   clock core_clock (rise edge)\n   0.00    0.00   clock source latency\n   0.00    0.00 ^ clk (in)\n   0.06    0.06 ^ clkbuf_0_clk/Z (CLKBUF_X3)\n   0.05    0.10 ^ clkbuf_4_0_0_clk/Z (CLKBUF_X3)\n   0.00    0.10 ^ cnt[2]$_DFFE_PN0P_/CK (DFFR_X1)\n   0.00    0.10   clock reconvergence pessimism\n   0.01    0.11   library hold time\n           0.11   data required time\n---------------------------------------------------------\n           0.11   data required time\n          -0.22   data arrival time\n---------------------------------------------------------\n           0.11   slack (MET)"
+        }
+      ]
+    }
+  },
+  "area": {
+    "design_area_um2_native_report": 2254.0,
+    "design_area_native_line": "Design area 2254 u^2 46% utilization.",
+    "stdcell_area_um2_json": 2280.68,
+    "tap_cell_area_um2_json": 26.6,
+    "fill_cell_area_um2_json": 2640.32,
+    "instance_area_um2_json_all_occurrences": [
+      4921,
+      2280.68
+    ],
+    "core_area_um2_json": 4921,
+    "die_area_um2_json": 5268.58
+  },
+  "critical_path_report_scalars": {
+    "critical_path_delay_ns_report": 1.4948,
+    "critical_path_slack_ns_report": -0.0232,
+    "critical_path_target_clock_latency_max_path_ns_report": 0.1039,
+    "critical_path_target_clock_latency_min_path_ns_report": 0.1052,
+    "critical_path_source_clock_latency_min_path_ns_report": 0.0
+  },
+  "sta_estimate_fmax_hz_not_sweep_result": 702644000.0,
+  "evidence": {
+    "6_final.gds": "6_final.gds",
+    "6_finish.rpt": "6_finish.rpt",
+    "6_report.json": "6_report.json",
+    "6_report.log": "6_report.log",
+    "make_exit.txt": "make_exit.txt",
+    "tee_exit.txt": "tee_exit.txt",
+    "flow.log": "flow.log",
+    "command.log": "command.log"
+  },
+  "sdc": "inputs/orfs/seq/constraint.sdc",
+  "integrity": {
+    "manifest_path": "evidence.sha256",
+    "manifest_sha256": "cfe49a4c9866a14247d9f450c54e92da86eeffd767a6f054c04b1ae2b3f46a6d",
+    "count": 85,
+    "matched": 85,
+    "failures": [],
+    "required_files_unlisted": []
+  },
+  "issues": [],
+  "notes": [
+    "Raw JSON repeats instance area; all occurrences retained separately. Baseline uses native Design area, not instance/die/core area.",
+    "PASS/FAIL uses signed precise whole-design final timing; not reg-to-reg-only values or STA period_min.",
+    "CHECK is not evidence of timing-boundary FAIL.",
+    "Native path pin delays are rounded report increments; exact logic/wire delay or near-critical paths require actual additional path reports."
+  ]
+}

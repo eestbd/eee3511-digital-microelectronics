@@ -1,0 +1,15 @@
+Original distribution and PDF 13/13 PASS
+Phase1 raw 24/24 PASS
+Phase2 raw 126/126 PASS
+Phase2 derived 16/16 PASS
+Phase3 historical 42/42 including preserved old TB
+Phase4 active and historical manifest 65/65 PASS (physical work isolated)
+s0_01_p2p00 raw manifest 85/85 PASS
+s0_02_p1p70 raw manifest 85/85 PASS
+s0_03_p1p45 raw manifest 85/85 PASS
+s0_04_p1p40 raw manifest 85/85 PASS
+Four complete flow archives 340/340
+Supplemental STA raw manifest 9/9 PASS
+openroad exit = 0
+tee exit = 0
+Remote original Step0 Phase4 inputs 9/9 and isolated frozen inputs 5/5, remote trial/STA and native hashes, Part1 native 4/4 PASS; selected physical SDC restored to 1.45ns; own ORFS process absent.

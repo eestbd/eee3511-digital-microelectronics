@@ -1,0 +1,2 @@
+variant=s3_02_p0p65
+period_ns=0.65

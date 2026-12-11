@@ -1,0 +1,14 @@
+Parent selected archive 85/85; exact six parent input hashes; Step1 frozen 5/5; only adder changed
+Functional raw archive 55/55; actual CLA/legacy/full/wave PASS bound to physical sources
+Parent SDC exact SHA and Q03 reset false-path retained
+s1_01_p1p45: recorded/reparsed COMPLETE/PASS; archive 97/97; source 5/5; native hashes 4/4+5/5; SDC/environment/command/functional gate verified when present
+s1_02_p1p25: recorded/reparsed COMPLETE/PASS; archive 97/97; source 5/5; native hashes 4/4+5/5; SDC/environment/command/functional gate verified when present
+s1_03_p1p05: recorded/reparsed COMPLETE/PASS; archive 97/97; source 5/5; native hashes 4/4+5/5; SDC/environment/command/functional gate verified when present
+s1_04_p0p90: recorded/reparsed COMPLETE/PASS; archive 97/97; source 5/5; native hashes 4/4+5/5; SDC/environment/command/functional gate verified when present
+s1_05_p0p85: recorded/reparsed COMPLETE/PASS; archive 97/97; source 5/5; native hashes 4/4+5/5; SDC/environment/command/functional gate verified when present
+s1_06_p0p80: recorded/reparsed COMPLETE/PASS; archive 97/97; source 5/5; native hashes 4/4+5/5; SDC/environment/command/functional gate verified when present
+s1_07_p0p75: recorded/reparsed COMPLETE/PASS; archive 97/97; source 5/5; native hashes 4/4+5/5; SDC/environment/command/functional gate verified when present
+s1_08_p0p70: recorded/reparsed COMPLETE/FAIL; archive 97/97; source 5/5; native hashes 4/4+5/5; SDC/environment/command/functional gate verified when present
+Smallest observed complete PASS 0.75 ns (s1_07_p0p75); adjacent lower complete FAIL(s): ['s1_08_p0p70']
+SWEEP AUDIT PASS (8 sealed raw archives and exact summary reparse; CHECK/error never timing evidence). Not standalone Step1/gain/boundary judgment.
+python exit=0

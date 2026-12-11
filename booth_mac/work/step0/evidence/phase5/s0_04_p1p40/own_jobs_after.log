@@ -1,0 +1,4 @@
+   PID   PPID STAT COMMAND
+ 67334  67330 S    sshd
+ 67338  67334 Ss   bash
+ 71730  67338 R    ps

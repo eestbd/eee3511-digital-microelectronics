@@ -1,0 +1,117 @@
+diff --git "a/C:\\Users\\super\\DigitalMicroelectronics_Project3\\booth_mac\\work\\step1\\evidence\\phase6\\s1_07_p0p75\\inputs/rtl/adder.v" "b/C:\\Users\\super\\DigitalMicroelectronics_Project3\\booth_mac\\work\\step2/rtl/adder.v"
+index b795959..98ca320 100644
+--- "a/C:\\Users\\super\\DigitalMicroelectronics_Project3\\booth_mac\\work\\step1\\evidence\\phase6\\s1_07_p0p75\\inputs/rtl/adder.v"
++++ "b/C:\\Users\\super\\DigitalMicroelectronics_Project3\\booth_mac\\work\\step2/rtl/adder.v"
+@@ -1,11 +1,11 @@
+ `timescale 1ns/1ps
+ // ============================================================================
+-// Step 1: grouped carry-lookahead adder (4-bit groups).
++// Step 2: 4-bit block CLA with a group-level Brent-Kung prefix tree.
+ // Preserve the Step 0 interface: s is the low W bits, cout is the final carry.
+ // For subtraction, the caller supplies a complemented b and cin=1.
+-// Each block computes its bit carries and group generate by lookahead.  Only
+-// group-level carries ripple from one block to the next (no prefix tree).
+-// All arithmetic in localparams/generate indices is elaboration-time only.
++// Each block computes its bit carries and group generate by lookahead.
++// A truncated sparse Brent-Kung tree computes carries between real blocks.
++// Arithmetic in ceil_log2, localparams and generate indices is elaboration-time only.
+ // W must be positive; the last block contains exactly the remaining bits.
+ // ============================================================================
+ module adder #(
+@@ -17,8 +17,29 @@ module adder #(
+     output [W-1:0] s,
+     output         cout
+ );
++    // Ceiling log2 of the number of real blocks, evaluated at elaboration.
++    function integer ceil_log2;
++        input integer n;
++        integer remainder;
++        begin
++            remainder = n - 1;
++            ceil_log2 = 0;
++            while (remainder > 0) begin
++                remainder = remainder >> 1;
++                ceil_log2 = ceil_log2 + 1;
++            end
++        end
++    endfunction
++
+     localparam BLOCKS = (W + 3) / 4;
++    localparam UP_LEVELS = ceil_log2(BLOCKS);
++    localparam DOWN_LEVELS = (UP_LEVELS > 0) ? UP_LEVELS - 1 : 0;
+     wire [BLOCKS:0] block_carry;
++
++    // Flatten stage-major arrays for Verilog-2005. Stage zero contains
++    // the real group P/G of each block, including a short final block.
++    wire [(UP_LEVELS+1)*BLOCKS-1:0] up_p, up_g;
++    wire [(DOWN_LEVELS+1)*BLOCKS-1:0] down_p, down_g;
+     assign block_carry[0] = cin;
+ 
+     genvar k;
+@@ -72,7 +93,65 @@ module adder #(
+             end
+ 
+             assign s[LOW +: BW] = p ^ c;
+-            assign block_carry[k+1] = group_g | (group_p & block_carry[k]);
++            assign up_p[k] = group_p;
++            assign up_g[k] = group_g;
++        end
++    endgenerate
++
++    // Brent-Kung reduction (up sweep): combine right endpoints of
++    // aligned pairs of 2^u groups. Skip nodes outside the actual width.
++    genvar u, ui;
++    generate
++        for (u = 0; u < UP_LEVELS; u = u + 1) begin : g_up
++            localparam DIST = 1 << u;
++            for (ui = 0; ui < BLOCKS; ui = ui + 1) begin : g_node
++                if ((ui >= DIST) && ((ui+1) % (2*DIST) == 0)) begin : g_merge
++                    assign up_g[(u+1)*BLOCKS+ui] =
++                        up_g[u*BLOCKS+ui] |
++                        (up_p[u*BLOCKS+ui] & up_g[u*BLOCKS+ui-DIST]);
++                    assign up_p[(u+1)*BLOCKS+ui] =
++                        up_p[u*BLOCKS+ui] & up_p[u*BLOCKS+ui-DIST];
++                end else begin : g_copy
++                    assign up_g[(u+1)*BLOCKS+ui] = up_g[u*BLOCKS+ui];
++                    assign up_p[(u+1)*BLOCKS+ui] = up_p[u*BLOCKS+ui];
++                end
++            end
++        end
++    endgenerate
++
++    assign down_p[0 +: BLOCKS] = up_p[UP_LEVELS*BLOCKS +: BLOCKS];
++    assign down_g[0 +: BLOCKS] = up_g[UP_LEVELS*BLOCKS +: BLOCKS];
++
++    // Brent-Kung distribution (down sweep): fill prefixes of the
++    // intermediate right endpoints. Each participating left index
++    // is strictly within the generated vector and already a prefix.
++    genvar d, di;
++    generate
++        for (d = 0; d < DOWN_LEVELS; d = d + 1) begin : g_down
++            localparam DIST = 1 << (DOWN_LEVELS-d-1);
++            for (di = 0; di < BLOCKS; di = di + 1) begin : g_node
++                if ((di >= 3*DIST-1) && ((di+1) % (2*DIST) == DIST)) begin : g_merge
++                    assign down_g[(d+1)*BLOCKS+di] =
++                        down_g[d*BLOCKS+di] |
++                        (down_p[d*BLOCKS+di] & down_g[d*BLOCKS+di-DIST]);
++                    assign down_p[(d+1)*BLOCKS+di] =
++                        down_p[d*BLOCKS+di] & down_p[d*BLOCKS+di-DIST];
++                end else begin : g_copy
++                    assign down_g[(d+1)*BLOCKS+di] = down_g[d*BLOCKS+di];
++                    assign down_p[(d+1)*BLOCKS+di] = down_p[d*BLOCKS+di];
++                end
++            end
++        end
++    endgenerate
++
++    // Every final tree node is the inclusive prefix of blocks [i:0].
++    // Apply cin once to that prefix to obtain the next block's carry.
++    genvar i;
++    generate
++        for (i = 0; i < BLOCKS; i = i + 1) begin : g_prefix_carry
++            assign block_carry[i+1] =
++                down_g[DOWN_LEVELS*BLOCKS+i] |
++                (down_p[DOWN_LEVELS*BLOCKS+i] & cin);
+         end
+     endgenerate
+ 

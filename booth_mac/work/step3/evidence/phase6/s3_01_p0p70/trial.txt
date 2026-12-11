@@ -1,0 +1,2 @@
+variant=s3_01_p0p70
+period_ns=0.70

@@ -1,0 +1,62 @@
+OpenROAD v2.0-24135-gb57dad1 
+Features included (+) or not (-): +GPU -GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/booth_mac/step2_work/orfs/seq/results/nangate45/booth_mac_seq/s2_02_p0p70/6_1_fill.odb
+Deleted 0 routing obstructions
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file /home/OpenROAD-flow-scripts/flow/platforms/nangate45/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation booth_mac_seq (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 6091 rc segments
+[INFO RCX-0439] Coupling Cap extraction booth_mac_seq ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 48% of 10156 wires extracted
+[INFO RCX-0442] 100% of 10156 wires extracted
+[INFO RCX-0045] Extract 1984 nets, 7969 rsegs, 7969 caps, 14182 ccs
+[INFO RCX-0443] 1984 nets finished
+[INFO PSM-0040] All shapes on net VDD are connected.
+[INFO PSM-0073] Using bump pattern with x-pitch 140.0000um, y-pitch 140.0000um, and size 70.0000um with an reduction factor of 3x.
+########## IR report #################
+Net              : VDD
+Corner           : default
+Supply voltage   : 1.10e+00 V
+Worstcase voltage: 8.11e-01 V
+Average voltage  : 9.08e-01 V
+Average IR drop  : 1.92e-01 V
+Worstcase IR drop: 2.89e-01 V
+Percentage drop  : 26.25 %
+######################################
+[INFO PSM-0040] All shapes on net VSS are connected.
+[INFO PSM-0073] Using bump pattern with x-pitch 140.0000um, y-pitch 140.0000um, and size 70.0000um with an reduction factor of 3x.
+########## IR report #################
+Net              : VSS
+Corner           : default
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 1.45e-01 V
+Average voltage  : 9.09e-02 V
+Average IR drop  : 9.09e-02 V
+Worstcase IR drop: 1.45e-01 V
+Percentage drop  : 13.14 %
+######################################
+Cell type report:                       Count       Area
+  Fill cell                              1906    3334.58
+  Tap cell                                108      28.73
+  Clock buffer                             18      23.41
+  Timing Repair Buffer                    128     135.66
+  Inverter                                312     174.50
+  Clock inverter                           14      17.56
+  Sequential cell                         129     686.28
+  Multi-Input combinational cell         1232    1344.90
+  Total                                  3847    5745.60
+Report metrics stage 6, finish...
+
+==========================================================================
+finish report_design_area
+--------------------------------------------------------------------------
+Design area 2382 u^2 41% utilization.
+Elapsed time: 0:03.14[h:]min:sec. CPU time: user 3.40 sys 0.52 (125%). Peak memory: 106424KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+6_report                           3            103                  N/A

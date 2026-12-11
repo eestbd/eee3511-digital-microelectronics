@@ -1,0 +1,1 @@
+nice -n 19 openroad -threads 2 -exit /home/DM26_060/booth_mac/evidence/phase5/s0_03_p1p45_sta_01/critical_paths.tcl

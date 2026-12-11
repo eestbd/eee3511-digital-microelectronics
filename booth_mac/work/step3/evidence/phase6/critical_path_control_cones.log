@@ -1,0 +1,43 @@
+MANIFEST_PASS s3_02_p0p65 97/97
+PATH_FAMILY GLOBAL_MAX_SETUP 22 cell arcs
+ACTUAL_FANOUT _1801_/ZN NAND2_X4 _1130_ 6 mapped sinks 6 {('NAND2_X4', 'A2'): 2, ('NAND2_X4', 'A1'): 1, ('NAND3_X1', 'A3'): 1, ('BUF_X1', 'A'): 2} delay 0.026964
+ACTUAL_FANOUT _1803_/ZN NAND2_X4 _1132_ 6 mapped sinks 6 {('NAND3_X1', 'A3'): 2, ('NAND2_X4', 'A2'): 1, ('BUF_X2', 'A'): 1, ('BUF_X1', 'A'): 1, ('BUF_X4', 'A'): 1} delay 0.028261
+ACTUAL_FANOUT split408/Z BUF_X2 net408 4 mapped sinks 4 {('NAND3_X1', 'A3'): 4} delay 0.032670
+EXACT_MAPPED_CONTROL GLOBAL_MAX_SETUP _1801_/ZN _1130_ Booth leaves ('q[1]', 'q[0]', 'q_prev') truth 1 1 1 0 1 1 1 0 identity ['!q0_AND_q_prev']
+EXACT_MAPPED_CONTROL GLOBAL_MAX_SETUP _1803_/ZN _1132_ Booth leaves ('q[1]', 'q[0]', 'q_prev') truth 0 0 0 1 1 1 1 1 identity ['q1_OR_q0_AND_q_prev']
+EXACT_MAPPED_CONTROL GLOBAL_MAX_SETUP split408/Z net408 Booth leaves ('q[1]', 'q[0]', 'q_prev') truth 0 0 0 1 1 1 1 1 identity ['q1_OR_q0_AND_q_prev']
+PATH_FAMILY E0_INPUT_TO_R 21 cell arcs
+ACTUAL_FANOUT _2169_/ZN AOI21_X2 _1490_ 15 mapped sinks 15 {('AOI21_X1', 'A'): 15} delay 0.045083
+ACTUAL_FANOUT _2106_/ZN NAND2_X2 _1429_ 3 mapped sinks 3 {('INV_X1', 'A'): 1, ('NAND2_X1', 'A1'): 1, ('NAND3_X2', 'A1'): 1} delay 0.016254
+ACTUAL_FANOUT input8/Z BUF_X1 net8 2 mapped sinks 2 {('NOR2_X4', 'A2'): 1, ('BUF_X1', 'A'): 1} delay 0.031792
+PATH_FAMILY CALC_ALL_TO_R 22 cell arcs
+ACTUAL_FANOUT _1801_/ZN NAND2_X4 _1130_ 6 mapped sinks 6 {('NAND2_X4', 'A2'): 2, ('NAND2_X4', 'A1'): 1, ('NAND3_X1', 'A3'): 1, ('BUF_X1', 'A'): 2} delay 0.026964
+ACTUAL_FANOUT _1803_/ZN NAND2_X4 _1132_ 6 mapped sinks 6 {('NAND3_X1', 'A3'): 2, ('NAND2_X4', 'A2'): 1, ('BUF_X2', 'A'): 1, ('BUF_X1', 'A'): 1, ('BUF_X4', 'A'): 1} delay 0.028261
+ACTUAL_FANOUT split408/Z BUF_X2 net408 4 mapped sinks 4 {('NAND3_X1', 'A3'): 4} delay 0.032670
+EXACT_MAPPED_CONTROL CALC_ALL_TO_R _1801_/ZN _1130_ Booth leaves ('q[1]', 'q[0]', 'q_prev') truth 1 1 1 0 1 1 1 0 identity ['!q0_AND_q_prev']
+EXACT_MAPPED_CONTROL CALC_ALL_TO_R _1803_/ZN _1132_ Booth leaves ('q[1]', 'q[0]', 'q_prev') truth 0 0 0 1 1 1 1 1 identity ['q1_OR_q0_AND_q_prev']
+EXACT_MAPPED_CONTROL CALC_ALL_TO_R split408/Z net408 Booth leaves ('q[1]', 'q[0]', 'q_prev') truth 0 0 0 1 1 1 1 1 identity ['q1_OR_q0_AND_q_prev']
+PATH_FAMILY E8_ALL_TO_FINAL_SUM 16 cell arcs
+ACTUAL_FANOUT clone405/ZN NAND2_X4 net405 8 mapped sinks 8 {('NAND2_X1', 'A2'): 1, ('XNOR2_X1', 'A'): 4, ('XNOR2_X2', 'A'): 1, ('BUF_X1', 'A'): 2} delay 0.021641
+ACTUAL_FANOUT place370/Z BUF_X1 net370 3 mapped sinks 3 {('XNOR2_X1', 'A'): 1, ('XNOR2_X2', 'A'): 1, ('OAI21_X1', 'B1'): 1} delay 0.039416
+ACTUAL_FANOUT _2857_/ZN XNOR2_X2 _0626_ 3 mapped sinks 3 {('NOR2_X1', 'A1'): 1, ('NAND3_X1', 'A2'): 1, ('INV_X1', 'A'): 1} delay 0.039375
+EXACT_MAPPED_CONTROL E8_ALL_TO_FINAL_SUM clone405/ZN net405 E8 leaves ('op_r[1]', 'op_r[0]') truth 1 1 0 1 identity ['!sub_final']
+EXACT_MAPPED_CONTROL E8_ALL_TO_FINAL_SUM place370/Z net370 E8 leaves ('op_r[1]', 'op_r[0]') truth 1 1 0 1 identity ['!sub_final']
+PATH_FAMILY E8_OP_TO_FINAL_SUM 16 cell arcs
+ACTUAL_FANOUT clone405/ZN NAND2_X4 net405 8 mapped sinks 8 {('NAND2_X1', 'A2'): 1, ('XNOR2_X1', 'A'): 4, ('XNOR2_X2', 'A'): 1, ('BUF_X1', 'A'): 2} delay 0.021641
+ACTUAL_FANOUT place370/Z BUF_X1 net370 3 mapped sinks 3 {('XNOR2_X1', 'A'): 1, ('XNOR2_X2', 'A'): 1, ('OAI21_X1', 'B1'): 1} delay 0.039416
+ACTUAL_FANOUT _2857_/ZN XNOR2_X2 _0626_ 3 mapped sinks 3 {('NOR2_X1', 'A1'): 1, ('NAND3_X1', 'A2'): 1, ('INV_X1', 'A'): 1} delay 0.039375
+EXACT_MAPPED_CONTROL E8_OP_TO_FINAL_SUM clone405/ZN net405 E8 leaves ('op_r[1]', 'op_r[0]') truth 1 1 0 1 identity ['!sub_final']
+EXACT_MAPPED_CONTROL E8_OP_TO_FINAL_SUM place370/Z net370 E8 leaves ('op_r[1]', 'op_r[0]') truth 1 1 0 1 identity ['!sub_final']
+PATH_FAMILY E9_ALL_TO_RESULT 8 cell arcs
+ACTUAL_FANOUT _2523_/ZN INV_X1 _0366_ 18 mapped sinks 18 {('OAI21_X1', 'A'): 16, ('BUF_X2', 'A'): 2} delay 0.111066
+ACTUAL_FANOUT place347/Z BUF_X2 net347 13 mapped sinks 13 {('OAI21_X1', 'A'): 13} delay 0.062578
+ACTUAL_FANOUT clone405/ZN NAND2_X4 net405 8 mapped sinks 8 {('NAND2_X1', 'A2'): 1, ('XNOR2_X1', 'A'): 4, ('XNOR2_X2', 'A'): 1, ('BUF_X1', 'A'): 2} delay 0.021641
+EXACT_MAPPED_CONTROL E9_ALL_TO_RESULT clone405/ZN net405 E8 leaves ('op_r[1]', 'op_r[0]') truth 1 1 0 1 identity ['!sub_final']
+PATH_FAMILY E9_FINAL_SUM_TO_RESULT 7 cell arcs
+ACTUAL_FANOUT _2523_/ZN INV_X1 _0366_ 18 mapped sinks 18 {('OAI21_X1', 'A'): 16, ('BUF_X2', 'A'): 2} delay 0.111066
+ACTUAL_FANOUT place347/Z BUF_X2 net347 13 mapped sinks 13 {('OAI21_X1', 'A'): 13} delay 0.062577
+ACTUAL_FANOUT _2521_/ZN NAND2_X1 _0364_ 3 mapped sinks 3 {('NAND2_X1', 'A2'): 2, ('OAI21_X1', 'A'): 1} delay 0.022112
+EXACT_MAPPED_CONTROL E9_FINAL_SUM_TO_RESULT _2521_/ZN _0364_ E9 overflow leaves ('final_sum_r[40]', 'final_sum_r[39]') truth 1 1 0 1 identity ['!negative_overflow']
+CONTROL_CONE_AUDIT_COMPLETE
+Only explicit supported small cone matches are identities. Others are unclassified; fanout is mapped connectivity, not a sensitization assertion.

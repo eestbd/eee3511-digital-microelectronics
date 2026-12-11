@@ -1,0 +1,5 @@
+   PID   PPID STAT COMMAND
+ 79663  79647 S    sshd
+ 79667  79663 Ss   bash
+ 79688  79667 R    ps
+ 79689  79667 S    tee

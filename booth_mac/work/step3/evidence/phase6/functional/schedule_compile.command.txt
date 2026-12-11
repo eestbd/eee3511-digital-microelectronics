@@ -1,0 +1,1 @@
+iverilog -g2005 -Wall -s tb_step3_schedule -o schedule.vvp inputs/tb_step3_schedule.v inputs/rtl/adder.v inputs/rtl/booth_enc.v inputs/rtl/booth_mac_seq.v 

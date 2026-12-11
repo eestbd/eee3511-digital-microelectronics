@@ -1,0 +1,93 @@
+MANIFEST_PASS s3_02_p0p65 97/97
+MANIFEST_PASS s3_02_p0p65_sta_01 9/9
+PATH_GROUP_COUNT GLOBAL_MAX_SETUP observed=5 request=5
+PATH_GROUP_COUNT GLOBAL_MIN_HOLD observed=5 request=5
+PATH_GROUP_COUNT REG_TO_REG_MAX observed=5 request=5
+PATH_GROUP_COUNT CALC_ALL_TO_R observed=5 request=5
+PATH_GROUP_COUNT CALC_PP_Q_TO_R observed=3 request=3
+PATH_GROUP_COUNT CALC_PP_S_TO_R observed=3 request=3
+PATH_GROUP_COUNT CALC_R_FEEDBACK observed=3 request=3
+PATH_GROUP_COUNT E0_INPUT_TO_R observed=5 request=5
+PATH_GROUP_COUNT E0_INPUT_TO_CAPTURE observed=5 request=5
+PATH_GROUP_COUNT E8_ALL_TO_FINAL_SUM observed=5 request=5
+PATH_GROUP_COUNT E8_R_TO_FINAL_SUM observed=3 request=3
+PATH_GROUP_COUNT E8_OP_TO_FINAL_SUM observed=3 request=3
+PATH_GROUP_COUNT E8_RESULT_FEEDBACK observed=3 request=3
+PATH_GROUP_COUNT E9_ALL_TO_RESULT observed=5 request=5
+PATH_GROUP_COUNT E9_FINAL_SUM_TO_RESULT observed=3 request=3
+PATH_GROUP_COUNT E9_R_TO_RESULT observed=3 request=3
+PATH_GROUP_COUNT E9_OP_TO_RESULT observed=3 request=3
+PATH_GROUP_COUNT E9_RESULT_FEEDBACK observed=3 request=3
+CONNECTED_PATH GLOBAL_MAX_SETUP q_prev$_DFFE_PN0P_ -> R[23]$_DFFE_PN0P_ cells=22 wires=23
+MAX_CELL_INCREMENT {'group': 'GLOBAL_MAX_SETUP', 'step': 40, 'role': 'CELL', 'from_pin': '_2288_/A', 'to_pin': '_2288_/ZN', 'kind': 'XNOR2_X1', 'from_net': '_1593_', 'to_net': '_1602_', 'delay_ns': '0.041818', 'arrival_ns': '0.680100', 'fanout': '1', 'cap': '1.814287', 'slew_ns': '0.019001'}
+LONGEST_NAND2_FAMILY_SEQUENCE 4 sum_ns= 0.062146 sequence= _2019_/ZN -> _2022_/ZN -> _2147_/ZN -> _2150_/ZN
+MAX_WIRE_INCREMENT {'group': 'GLOBAL_MAX_SETUP', 'step': 7, 'role': 'WIRE', 'from_pin': 'split408/Z', 'to_pin': '_2005_/A3', 'kind': 'NAND3_X1', 'from_net': 'net408', 'to_net': 'net408', 'delay_ns': '0.000962', 'arrival_ns': '0.324181', 'fanout': '', 'cap': '', 'slew_ns': '0.014578'}
+CONNECTED_PATH GLOBAL_MIN_HOLD B[14] -> q[12]$_DFFE_PN0P_ cells=3 wires=4
+MAX_CELL_INCREMENT {'group': 'GLOBAL_MIN_HOLD', 'step': 2, 'role': 'CELL', 'from_pin': 'input22/A', 'to_pin': 'input22/Z', 'kind': 'BUF_X1', 'from_net': 'B[14]', 'to_net': 'net22', 'delay_ns': '0.018399', 'arrival_ns': '0.148417', 'fanout': '1', 'cap': '1.756441', 'slew_ns': '0.007051'}
+LONGEST_NAND2_FAMILY_SEQUENCE 1 sum_ns= 0.012703 sequence= _3380_/ZN
+MAX_WIRE_INCREMENT {'group': 'GLOBAL_MIN_HOLD', 'step': 3, 'role': 'WIRE', 'from_pin': 'input22/Z', 'to_pin': '_3380_/A2', 'kind': 'NAND2_X1', 'from_net': 'net22', 'to_net': 'net22', 'delay_ns': '0.000042', 'arrival_ns': '0.148458', 'fanout': '', 'cap': '', 'slew_ns': '0.007051'}
+CONNECTED_PATH REG_TO_REG_MAX q_prev$_DFFE_PN0P_ -> R[23]$_DFFE_PN0P_ cells=22 wires=23
+MAX_CELL_INCREMENT {'group': 'REG_TO_REG_MAX', 'step': 40, 'role': 'CELL', 'from_pin': '_2288_/A', 'to_pin': '_2288_/ZN', 'kind': 'XNOR2_X1', 'from_net': '_1593_', 'to_net': '_1602_', 'delay_ns': '0.041818', 'arrival_ns': '0.680100', 'fanout': '1', 'cap': '1.814287', 'slew_ns': '0.019001'}
+LONGEST_NAND2_FAMILY_SEQUENCE 4 sum_ns= 0.062146 sequence= _2019_/ZN -> _2022_/ZN -> _2147_/ZN -> _2150_/ZN
+MAX_WIRE_INCREMENT {'group': 'REG_TO_REG_MAX', 'step': 7, 'role': 'WIRE', 'from_pin': 'split408/Z', 'to_pin': '_2005_/A3', 'kind': 'NAND3_X1', 'from_net': 'net408', 'to_net': 'net408', 'delay_ns': '0.000962', 'arrival_ns': '0.324181', 'fanout': '', 'cap': '', 'slew_ns': '0.014578'}
+CONNECTED_PATH CALC_ALL_TO_R q_prev$_DFFE_PN0P_ -> R[23]$_DFFE_PN0P_ cells=22 wires=23
+MAX_CELL_INCREMENT {'group': 'CALC_ALL_TO_R', 'step': 40, 'role': 'CELL', 'from_pin': '_2288_/A', 'to_pin': '_2288_/ZN', 'kind': 'XNOR2_X1', 'from_net': '_1593_', 'to_net': '_1602_', 'delay_ns': '0.041818', 'arrival_ns': '0.680100', 'fanout': '1', 'cap': '1.814287', 'slew_ns': '0.019001'}
+LONGEST_NAND2_FAMILY_SEQUENCE 4 sum_ns= 0.062146 sequence= _2019_/ZN -> _2022_/ZN -> _2147_/ZN -> _2150_/ZN
+MAX_WIRE_INCREMENT {'group': 'CALC_ALL_TO_R', 'step': 7, 'role': 'WIRE', 'from_pin': 'split408/Z', 'to_pin': '_2005_/A3', 'kind': 'NAND3_X1', 'from_net': 'net408', 'to_net': 'net408', 'delay_ns': '0.000962', 'arrival_ns': '0.324181', 'fanout': '', 'cap': '', 'slew_ns': '0.014578'}
+CONNECTED_PATH CALC_PP_Q_TO_R q_prev$_DFFE_PN0P_ -> R[23]$_DFFE_PN0P_ cells=22 wires=23
+MAX_CELL_INCREMENT {'group': 'CALC_PP_Q_TO_R', 'step': 40, 'role': 'CELL', 'from_pin': '_2288_/A', 'to_pin': '_2288_/ZN', 'kind': 'XNOR2_X1', 'from_net': '_1593_', 'to_net': '_1602_', 'delay_ns': '0.041818', 'arrival_ns': '0.680100', 'fanout': '1', 'cap': '1.814287', 'slew_ns': '0.019001'}
+LONGEST_NAND2_FAMILY_SEQUENCE 4 sum_ns= 0.062146 sequence= _2019_/ZN -> _2022_/ZN -> _2147_/ZN -> _2150_/ZN
+MAX_WIRE_INCREMENT {'group': 'CALC_PP_Q_TO_R', 'step': 7, 'role': 'WIRE', 'from_pin': 'split408/Z', 'to_pin': '_2005_/A3', 'kind': 'NAND3_X1', 'from_net': 'net408', 'to_net': 'net408', 'delay_ns': '0.000962', 'arrival_ns': '0.324181', 'fanout': '', 'cap': '', 'slew_ns': '0.014578'}
+CONNECTED_PATH CALC_PP_S_TO_R S[2]$_DFFE_PN0P_ -> R[23]$_DFFE_PN0P_ cells=19 wires=20
+MAX_CELL_INCREMENT {'group': 'CALC_PP_S_TO_R', 'step': 34, 'role': 'CELL', 'from_pin': '_2288_/A', 'to_pin': '_2288_/ZN', 'kind': 'XNOR2_X1', 'from_net': '_1593_', 'to_net': '_1602_', 'delay_ns': '0.041818', 'arrival_ns': '0.610036', 'fanout': '1', 'cap': '1.814287', 'slew_ns': '0.019001'}
+LONGEST_NAND2_FAMILY_SEQUENCE 4 sum_ns= 0.076845 sequence= _1922_/ZN -> _1924_/ZN -> _1925_/ZN -> _1926_/ZN
+MAX_WIRE_INCREMENT {'group': 'CALC_PP_S_TO_R', 'step': 25, 'role': 'WIRE', 'from_pin': '_2152_/ZN', 'to_pin': '_2228_/A1', 'kind': 'NAND2_X1', 'from_net': '_1474_', 'to_net': '_1474_', 'delay_ns': '0.000838', 'arrival_ns': '0.490417', 'fanout': '', 'cap': '', 'slew_ns': '0.011390'}
+CONNECTED_PATH CALC_R_FEEDBACK R[2]$_DFFE_PN0P_ -> R[23]$_DFFE_PN0P_ cells=17 wires=18
+MAX_CELL_INCREMENT {'group': 'CALC_R_FEEDBACK', 'step': 30, 'role': 'CELL', 'from_pin': '_2288_/A', 'to_pin': '_2288_/ZN', 'kind': 'XNOR2_X1', 'from_net': '_1593_', 'to_net': '_1602_', 'delay_ns': '0.041818', 'arrival_ns': '0.550605', 'fanout': '1', 'cap': '1.814287', 'slew_ns': '0.019001'}
+LONGEST_NAND2_FAMILY_SEQUENCE 4 sum_ns= 0.076845 sequence= _1922_/ZN -> _1924_/ZN -> _1925_/ZN -> _1926_/ZN
+MAX_WIRE_INCREMENT {'group': 'CALC_R_FEEDBACK', 'step': 21, 'role': 'WIRE', 'from_pin': '_2152_/ZN', 'to_pin': '_2228_/A1', 'kind': 'NAND2_X1', 'from_net': '_1474_', 'to_net': '_1474_', 'delay_ns': '0.000838', 'arrival_ns': '0.430986', 'fanout': '', 'cap': '', 'slew_ns': '0.011390'}
+CONNECTED_PATH E0_INPUT_TO_R A[1] -> R[23]$_DFFE_PN0P_ cells=21 wires=22
+MAX_CELL_INCREMENT {'group': 'E0_INPUT_TO_R', 'step': 40, 'role': 'CELL', 'from_pin': '_2273_/A', 'to_pin': '_2273_/ZN', 'kind': 'AOI21_X1', 'from_net': '_1490_', 'to_net': '_1587_', 'delay_ns': '0.057854', 'arrival_ns': '0.599839', 'fanout': '1', 'cap': '3.306102', 'slew_ns': '0.029049'}
+LONGEST_NAND2_FAMILY_SEQUENCE 1 sum_ns= 0.017501 sequence= _1953_/ZN
+MAX_WIRE_INCREMENT {'group': 'E0_INPUT_TO_R', 'step': 39, 'role': 'WIRE', 'from_pin': '_2169_/ZN', 'to_pin': '_2273_/A', 'kind': 'AOI21_X1', 'from_net': '_1490_', 'to_net': '_1490_', 'delay_ns': '0.006302', 'arrival_ns': '0.541985', 'fanout': '', 'cap': '', 'slew_ns': '0.034071'}
+CONNECTED_PATH E0_INPUT_TO_CAPTURE A[1] -> R[23]$_DFFE_PN0P_ cells=21 wires=22
+MAX_CELL_INCREMENT {'group': 'E0_INPUT_TO_CAPTURE', 'step': 40, 'role': 'CELL', 'from_pin': '_2273_/A', 'to_pin': '_2273_/ZN', 'kind': 'AOI21_X1', 'from_net': '_1490_', 'to_net': '_1587_', 'delay_ns': '0.057854', 'arrival_ns': '0.599839', 'fanout': '1', 'cap': '3.306102', 'slew_ns': '0.029049'}
+LONGEST_NAND2_FAMILY_SEQUENCE 1 sum_ns= 0.017501 sequence= _1953_/ZN
+MAX_WIRE_INCREMENT {'group': 'E0_INPUT_TO_CAPTURE', 'step': 39, 'role': 'WIRE', 'from_pin': '_2169_/ZN', 'to_pin': '_2273_/A', 'kind': 'AOI21_X1', 'from_net': '_1490_', 'to_net': '_1490_', 'delay_ns': '0.006302', 'arrival_ns': '0.541985', 'fanout': '', 'cap': '', 'slew_ns': '0.034071'}
+CONNECTED_PATH E8_ALL_TO_FINAL_SUM op_r[1]$_DFFE_PN0P_ -> final_sum_r[7]$_DFFE_PN0P_ cells=16 wires=17
+MAX_CELL_INCREMENT {'group': 'E8_ALL_TO_FINAL_SUM', 'step': 30, 'role': 'CELL', 'from_pin': '_3355_/A', 'to_pin': '_3355_/Z', 'kind': 'XOR2_X1', 'from_net': '_1085_', 'to_net': '_1086_', 'delay_ns': '0.051113', 'arrival_ns': '0.690010', 'fanout': '1', 'cap': '1.804260', 'slew_ns': '0.021859'}
+LONGEST_NAND2_FAMILY_SEQUENCE 2 sum_ns= 0.038195 sequence= _3342_/ZN -> _3343_/ZN
+MAX_WIRE_INCREMENT {'group': 'E8_ALL_TO_FINAL_SUM', 'step': 5, 'role': 'WIRE', 'from_pin': 'clone405/ZN', 'to_pin': 'place370/A', 'kind': 'BUF_X1', 'from_net': 'net405', 'to_net': 'net405', 'delay_ns': '0.000509', 'arrival_ns': '0.284127', 'fanout': '', 'cap': '', 'slew_ns': '0.014062'}
+CONNECTED_PATH E8_R_TO_FINAL_SUM R[8]$_DFFE_PN0P_ -> final_sum_r[22]$_DFFE_PN0P_ cells=16 wires=17
+MAX_CELL_INCREMENT {'group': 'E8_R_TO_FINAL_SUM', 'step': 12, 'role': 'CELL', 'from_pin': '_2975_/A2', 'to_pin': '_2975_/ZN', 'kind': 'NOR3_X4', 'from_net': '_0733_', 'to_net': '_0737_', 'delay_ns': '0.053860', 'arrival_ns': '0.452726', 'fanout': '3', 'cap': '8.978093', 'slew_ns': '0.031443'}
+LONGEST_NAND2_FAMILY_SEQUENCE 2 sum_ns= 0.042308 sequence= _2976_/ZN -> _2984_/ZN
+MAX_WIRE_INCREMENT {'group': 'E8_R_TO_FINAL_SUM', 'step': 3, 'role': 'WIRE', 'from_pin': '_2501_/ZN', 'to_pin': '_2839_/B', 'kind': 'XNOR2_X2', 'from_net': '_0346_', 'to_net': '_0346_', 'delay_ns': '0.000552', 'arrival_ns': '0.247795', 'fanout': '', 'cap': '', 'slew_ns': '0.012605'}
+CONNECTED_PATH E8_OP_TO_FINAL_SUM op_r[1]$_DFFE_PN0P_ -> final_sum_r[7]$_DFFE_PN0P_ cells=16 wires=17
+MAX_CELL_INCREMENT {'group': 'E8_OP_TO_FINAL_SUM', 'step': 30, 'role': 'CELL', 'from_pin': '_3355_/A', 'to_pin': '_3355_/Z', 'kind': 'XOR2_X1', 'from_net': '_1085_', 'to_net': '_1086_', 'delay_ns': '0.051113', 'arrival_ns': '0.690010', 'fanout': '1', 'cap': '1.804260', 'slew_ns': '0.021859'}
+LONGEST_NAND2_FAMILY_SEQUENCE 2 sum_ns= 0.038195 sequence= _3342_/ZN -> _3343_/ZN
+MAX_WIRE_INCREMENT {'group': 'E8_OP_TO_FINAL_SUM', 'step': 5, 'role': 'WIRE', 'from_pin': 'clone405/ZN', 'to_pin': 'place370/A', 'kind': 'BUF_X1', 'from_net': 'net405', 'to_net': 'net405', 'delay_ns': '0.000509', 'arrival_ns': '0.284127', 'fanout': '', 'cap': '', 'slew_ns': '0.014062'}
+CONNECTED_PATH E8_RESULT_FEEDBACK Result[13]$_DFFE_PN0P_ -> final_sum_r[27]$_DFFE_PN0P_ cells=17 wires=18
+MAX_CELL_INCREMENT {'group': 'E8_RESULT_FEEDBACK', 'step': 4, 'role': 'CELL', 'from_pin': '_2934_/A2', 'to_pin': '_2934_/ZN', 'kind': 'OR2_X1', 'from_net': '_0402_', 'to_net': '_0699_', 'delay_ns': '0.052554', 'arrival_ns': '0.283397', 'fanout': '2', 'cap': '3.290572', 'slew_ns': '0.010723'}
+LONGEST_NAND2_FAMILY_SEQUENCE 2 sum_ns= 0.028743 sequence= _2979_/ZN -> _2982_/ZN
+MAX_WIRE_INCREMENT {'group': 'E8_RESULT_FEEDBACK', 'step': 27, 'role': 'WIRE', 'from_pin': '_3103_/ZN', 'to_pin': '_3139_/B1', 'kind': 'OAI21_X1', 'from_net': '_0856_', 'to_net': '_0856_', 'delay_ns': '0.001150', 'arrival_ns': '0.512642', 'fanout': '', 'cap': '', 'slew_ns': '0.031092'}
+CONNECTED_PATH E9_ALL_TO_RESULT op_r[1]$_DFFE_PN0P_ -> Result[4]$_DFFE_PN0P_ cells=8 wires=9
+MAX_CELL_INCREMENT {'group': 'E9_ALL_TO_RESULT', 'step': 10, 'role': 'CELL', 'from_pin': '_2523_/A', 'to_pin': '_2523_/ZN', 'kind': 'INV_X1', 'from_net': '_0365_', 'to_net': '_0366_', 'delay_ns': '0.111066', 'arrival_ns': '0.445230', 'fanout': '18', 'cap': '43.211258', 'slew_ns': '0.097037'}
+LONGEST_NAND2_FAMILY_SEQUENCE 3 sum_ns= 0.070763 sequence= clone405/ZN -> _2519_/ZN -> _2522_/ZN
+MAX_WIRE_INCREMENT {'group': 'E9_ALL_TO_RESULT', 'step': 11, 'role': 'WIRE', 'from_pin': '_2523_/ZN', 'to_pin': 'place347/A', 'kind': 'BUF_X2', 'from_net': '_0366_', 'to_net': '_0366_', 'delay_ns': '0.000826', 'arrival_ns': '0.446056', 'fanout': '', 'cap': '', 'slew_ns': '0.097044'}
+CONNECTED_PATH E9_FINAL_SUM_TO_RESULT final_sum_r[39]$_DFFE_PN0P_ -> Result[4]$_DFFE_PN0P_ cells=7 wires=8
+MAX_CELL_INCREMENT {'group': 'E9_FINAL_SUM_TO_RESULT', 'step': 8, 'role': 'CELL', 'from_pin': '_2523_/A', 'to_pin': '_2523_/ZN', 'kind': 'INV_X1', 'from_net': '_0365_', 'to_net': '_0366_', 'delay_ns': '0.111066', 'arrival_ns': '0.374964', 'fanout': '18', 'cap': '43.211258', 'slew_ns': '0.097037'}
+LONGEST_NAND2_FAMILY_SEQUENCE 2 sum_ns= 0.037532 sequence= _2521_/ZN -> _2522_/ZN
+MAX_WIRE_INCREMENT {'group': 'E9_FINAL_SUM_TO_RESULT', 'step': 9, 'role': 'WIRE', 'from_pin': '_2523_/ZN', 'to_pin': 'place347/A', 'kind': 'BUF_X2', 'from_net': '_0366_', 'to_net': '_0366_', 'delay_ns': '0.000826', 'arrival_ns': '0.375790', 'fanout': '', 'cap': '', 'slew_ns': '0.097044'}
+CONNECTED_PATH E9_R_TO_RESULT R[31]$_DFFE_PN0P_ -> Result[31]$_DFFE_PN0P_ cells=4 wires=5
+MAX_CELL_INCREMENT {'group': 'E9_R_TO_RESULT', 'step': 8, 'role': 'CELL', 'from_pin': '_2691_/A2', 'to_pin': '_2691_/ZN', 'kind': 'AOI22_X1', 'from_net': '_0508_', 'to_net': '_0111_', 'delay_ns': '0.038651', 'arrival_ns': '0.355378', 'fanout': '1', 'cap': '1.366842', 'slew_ns': '0.023714'}
+LONGEST_NAND2_FAMILY_SEQUENCE 0 sum_ns= 0 sequence= 
+MAX_WIRE_INCREMENT {'group': 'E9_R_TO_RESULT', 'step': 7, 'role': 'WIRE', 'from_pin': '_2689_/ZN', 'to_pin': '_2691_/A2', 'kind': 'AOI22_X1', 'from_net': '_0508_', 'to_net': '_0508_', 'delay_ns': '0.002268', 'arrival_ns': '0.316727', 'fanout': '', 'cap': '', 'slew_ns': '0.019564'}
+CONNECTED_PATH E9_OP_TO_RESULT op_r[1]$_DFFE_PN0P_ -> Result[4]$_DFFE_PN0P_ cells=8 wires=9
+MAX_CELL_INCREMENT {'group': 'E9_OP_TO_RESULT', 'step': 10, 'role': 'CELL', 'from_pin': '_2523_/A', 'to_pin': '_2523_/ZN', 'kind': 'INV_X1', 'from_net': '_0365_', 'to_net': '_0366_', 'delay_ns': '0.111066', 'arrival_ns': '0.445230', 'fanout': '18', 'cap': '43.211258', 'slew_ns': '0.097037'}
+LONGEST_NAND2_FAMILY_SEQUENCE 3 sum_ns= 0.070763 sequence= clone405/ZN -> _2519_/ZN -> _2522_/ZN
+MAX_WIRE_INCREMENT {'group': 'E9_OP_TO_RESULT', 'step': 11, 'role': 'WIRE', 'from_pin': '_2523_/ZN', 'to_pin': 'place347/A', 'kind': 'BUF_X2', 'from_net': '_0366_', 'to_net': '_0366_', 'delay_ns': '0.000826', 'arrival_ns': '0.446056', 'fanout': '', 'cap': '', 'slew_ns': '0.097044'}
+CONNECTED_PATH E9_RESULT_FEEDBACK Result[0]$_DFFE_PN0P_ -> Result[0]$_DFFE_PN0P_ cells=2 wires=3
+MAX_CELL_INCREMENT {'group': 'E9_RESULT_FEEDBACK', 'step': 4, 'role': 'CELL', 'from_pin': '_2541_/B1', 'to_pin': '_2541_/ZN', 'kind': 'AOI22_X1', 'from_net': '_0381_', 'to_net': '_0087_', 'delay_ns': '0.040187', 'arrival_ns': '0.285863', 'fanout': '1', 'cap': '1.472366', 'slew_ns': '0.024001'}
+LONGEST_NAND2_FAMILY_SEQUENCE 0 sum_ns= 0 sequence= 
+MAX_WIRE_INCREMENT {'group': 'E9_RESULT_FEEDBACK', 'step': 1, 'role': 'WIRE', 'from_pin': 'Result[0]$_DFFE_PN0P_/Q', 'to_pin': '_2538_/A', 'kind': 'INV_X1', 'from_net': 'net37', 'to_net': 'net37', 'delay_ns': '0.000121', 'arrival_ns': '0.228305', 'fanout': '', 'cap': '', 'slew_ns': '0.025715'}
+VERIFIED_CONNECTED_TRACE_WRITTEN booth_mac\work\step3\evidence\phase6\critical_path_trace.csv

@@ -1,0 +1,2 @@
+variant=s1_07_p0p75
+period_ns=0.75

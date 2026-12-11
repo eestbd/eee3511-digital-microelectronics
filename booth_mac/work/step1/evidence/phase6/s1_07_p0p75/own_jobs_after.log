@@ -1,0 +1,4 @@
+   PID   PPID STAT COMMAND
+ 20787  20770 S    sshd
+ 20791  20787 Ss   bash
+ 30022  20791 R    ps

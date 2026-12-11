@@ -1,0 +1,17 @@
+FROZEN_INPUT_MATCH rtl/adder.v 7bfecff3a9aecd4b2d85f11f670a4aa00cf216cfd72b8fccbec19a6ab14ef465
+FROZEN_INPUT_MATCH rtl/booth_enc.v eaf9cd550dd97b586b98c272727eebf552751dd5da07098ed2a9c2eeb77b72a1
+FROZEN_INPUT_MATCH rtl/booth_mac_seq.v 722b5001f52968ea2cc5e355f41858c87a03d6eb87988d83c7eda6ee4d21c91f
+FROZEN_INPUT_MATCH tb/tb_booth_mac.v 231c28316cc29d0b651ba488aea3497c5c12c5654e6206dfd202801255d6b77a
+FROZEN_INPUT_MATCH orfs/seq/config.mk 54d7925d821d648253a04caf90ac0fa56850bd1813eba8340c3b6844b7d2ba98
+SOURCE: only booth_mac_seq.v changed; frozen adder/encoder unchanged.
+  E0 independent first partial product: exact signed 17-bit negation, sign extension BEFORE optional scale shift.
+  E1-E7 original CALC; E8 widened final_sum_r register; E9 old saturation/selection uses registered arithmetic.
+  Top ports, FSM state encoding, existing reset branch; no multiplier or behavioral datapath arithmetic.
+Parent selected archive 97/97; exact six parent input hashes; Step3 frozen 5/5; only top changed
+Functional raw archive 66/66; actual CLA/legacy/full/wave/schedule PASS bound to physical sources
+Parent SDC exact SHA and Q03 reset false-path retained
+s3_01_p0p70: recorded/reparsed COMPLETE/PASS; archive 97/97; source 5/5; native hashes 4/4+5/5; SDC/environment/command/functional gate verified when present
+s3_02_p0p65: recorded/reparsed COMPLETE/PASS; archive 97/97; source 5/5; native hashes 4/4+5/5; SDC/environment/command/functional gate verified when present
+s3_03_p0p60: recorded/reparsed COMPLETE/FAIL; archive 97/97; source 5/5; native hashes 4/4+5/5; SDC/environment/command/functional gate verified when present
+Smallest observed complete PASS 0.65 ns (s3_02_p0p65); adjacent lower complete FAIL(s): ['s3_03_p0p60']
+SWEEP AUDIT PASS (3 sealed raw archives and exact summary reparse; CHECK/error never timing evidence). Not standalone Step3/gain/boundary judgment.

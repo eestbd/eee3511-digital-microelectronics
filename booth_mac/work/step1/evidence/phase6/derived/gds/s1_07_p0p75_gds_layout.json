@@ -1,0 +1,221 @@
+{
+  "variant": "s1_07_p0p75",
+  "period_ns": 0.75,
+  "timing_status": "PASS",
+  "source_gds": "C:\\Users\\super\\DigitalMicroelectronics_Project3\\booth_mac\\work\\step1\\evidence\\phase6\\s1_07_p0p75\\6_final.gds",
+  "source_gds_bytes": 1264626,
+  "gds_sha256": "fab6ad04bc6de188c6c1c5ed47fad0708b8375507beaf518f1b6c7b495fabe98",
+  "top_cell": "booth_mac_seq",
+  "top_hierarchy_bbox_um": {
+    "left": 0.0,
+    "bottom": 0.0,
+    "right": 73.95,
+    "top": 73.95,
+    "width": 73.95,
+    "height": 73.95
+  },
+  "database_unit_um": 0.0001,
+  "layer_count": 22,
+  "layer_infos": [
+    {
+      "layer": 11,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 13,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 12,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 19,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 21,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 20,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 15,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 14,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 17,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 18,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 16,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 23,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 22,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 235,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 3,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 2,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 4,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 5,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 10,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 63,
+      "datatype": 63,
+      "name": ""
+    },
+    {
+      "layer": 1,
+      "datatype": 0,
+      "name": ""
+    },
+    {
+      "layer": 9,
+      "datatype": 0,
+      "name": ""
+    }
+  ],
+  "direct_top_instance_refs": 12643,
+  "direct_top_instance_ref_type_counts": {
+    "AND2_X1": 7,
+    "AND2_X2": 1,
+    "AND3_X1": 3,
+    "AOI21_X1": 54,
+    "AOI21_X2": 13,
+    "AOI21_X4": 9,
+    "BUF_X1": 145,
+    "BUF_X16": 1,
+    "BUF_X2": 12,
+    "BUF_X4": 7,
+    "BUF_X8": 4,
+    "CLKBUF_X1": 2,
+    "CLKBUF_X3": 18,
+    "DFFR_X1": 129,
+    "FILLCELL_X1": 445,
+    "FILLCELL_X16": 122,
+    "FILLCELL_X2": 409,
+    "FILLCELL_X32": 151,
+    "FILLCELL_X4": 304,
+    "FILLCELL_X8": 204,
+    "INV_X1": 229,
+    "INV_X2": 10,
+    "INV_X4": 10,
+    "MUX2_X1": 24,
+    "NAND2_X1": 250,
+    "NAND2_X2": 19,
+    "NAND2_X4": 19,
+    "NAND3_X1": 91,
+    "NAND3_X2": 11,
+    "NAND3_X4": 2,
+    "NAND4_X4": 1,
+    "NOR2_X1": 102,
+    "NOR2_X2": 5,
+    "NOR2_X4": 1,
+    "NOR3_X1": 8,
+    "NOR3_X2": 2,
+    "NOR3_X4": 2,
+    "NOR4_X1": 1,
+    "OAI21_X1": 127,
+    "OAI21_X2": 1,
+    "OAI221_X1": 18,
+    "OAI22_X1": 46,
+    "OR2_X1": 25,
+    "OR2_X2": 3,
+    "TAPCELL_X1": 102,
+    "VIA_via1_2_960_340_1_3_300_300": 78,
+    "VIA_via1_4": 4002,
+    "VIA_via1_7": 900,
+    "VIA_via2_3_960_340_1_3_320_320": 78,
+    "VIA_via2_5": 3827,
+    "VIA_via3_2": 226,
+    "VIA_via3_4_960_340_1_3_320_320": 78,
+    "VIA_via4_0": 115,
+    "VIA_via4_5_960_2800_5_2_600_600": 6,
+    "VIA_via5_0": 30,
+    "VIA_via5_6_960_2800_5_2_600_600": 6,
+    "VIA_via6_7_960_2800_4_1_600_600": 6,
+    "XNOR2_X1": 128,
+    "XNOR2_X2": 6,
+    "XOR2_X1": 7,
+    "XOR2_X2": 1
+  },
+  "view_bbox_um": {
+    "left": -1.479,
+    "bottom": -1.479,
+    "right": 75.429,
+    "top": 75.429,
+    "width": 76.908,
+    "height": 76.908
+  },
+  "view_pixels": [
+    1600,
+    1400
+  ],
+  "klayout_version": "0.30.4-1",
+  "klayout_cached_wheel": "klayout-0.30.4.post1-cp312-cp312-win_amd64.whl",
+  "klayout_cached_wheel_sha256": "255d29a2d595512db52eca0254775c0ce9ae5749171abe13e51d44d0400a9263",
+  "native_evidence_manifest_sha256": "d03cf0e80762d03743bc52c653e6c4e2947ec4155b4690d3ae3c2d11e5f7b64c",
+  "native_manifest_hash_matches": 97,
+  "native_manifest_hash_entries": 97,
+  "notes": [
+    "Top instance ref counts are direct top references (not flattened array multiplicity).",
+    "Top hierarchy bbox is a measured geometry extent; do not confuse it with design area or independently measured die dimensions.",
+    "KLayout max hierarchy; grid/text suppressed; no GDS geometry was edited."
+  ],
+  "post_render_gds_sha256": "fab6ad04bc6de188c6c1c5ed47fad0708b8375507beaf518f1b6c7b495fabe98",
+  "raw_image_sha256": "3da975ac95e9f046de98c3334eac2e1e567c2f6e77ed5b30ca644061b102add4",
+  "labeled_image_sha256": "3de95b71a7f6edcbc681ac04a2f46e318e49078c380ae7194007e3e2733131a0"
+}

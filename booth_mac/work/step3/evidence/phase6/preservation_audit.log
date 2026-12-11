@@ -1,0 +1,17 @@
+Original distribution/PDF 13/13 PASS
+Phase1 24/24 PASS
+Phase2 raw 126/126 PASS
+Phase2 derived 16/16 PASS
+Phase3 historical 42/42 PASS
+Phase4 65/65 PASS
+Step0 Phase5 453/453 PASS (full preserved evidence)
+Step1 986/986 PASS (full preserved evidence)
+Step2 477/477 PASS (full preserved evidence)
+Step3 active inputs 5/5 PASS
+Step3 functional archive 66/66 PASS
+s3_01_p0p70 raw 97/97 PASS
+s3_02_p0p65 raw 97/97 PASS
+s3_03_p0p60 raw 97/97 PASS
+Step3 all 3 trials raw 291/291 PASS
+s3_02_p0p65_sta_01 raw 9/9 PASS
+Remote Step0/1/2 preserved and Part1 native 4/4, no own ORFS processes; Step3 archive/inputs confirmed. PASS

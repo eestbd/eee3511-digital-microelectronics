@@ -1,0 +1,1131 @@
+OpenROAD v2.0-24135-gb57dad1 
+Features included (+) or not (-): +GPU -GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+[INFO ODB-0227] LEF file: /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.tech.lef, created 22 layers, 27 vias
+[INFO ODB-0227] LEF file: /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef, created 135 library cells
+link_design booth_mac_seq
+
+==========================================================================
+Floorplan check_setup
+--------------------------------------------------------------------------
+number instances in verilog is 1195
+[WARNING IFP-0028] Core area lower left (1.000, 1.000) snapped to (1.140, 1.400).
+[INFO IFP-0001] Added 50 rows of 370 site FreePDK45_38x28_10R_NP_162NW_34O.
+source /home/OpenROAD-flow-scripts/flow/platforms/nangate45/make_tracks.tcl
+source /home/OpenROAD-flow-scripts/flow/platforms/nangate45/fastroute.tcl
+Repair tie lo fanout...
+Repair tie hi fanout...
+repair_timing -setup -verbose -setup_margin 0 -sequence unbuffer,sizeup,swap,buffer,vt_swap -repair_tns 100 -skip_last_gasp
+[WARNING EST-0027] no estimated parasitics. Using wire load models.
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove 
+[INFO RSZ-0094] Found 42 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 42 out of 42 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   TNS      |  Viol  | Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpt
+--------------------------------------------------------------------------------------------------------------
+        0 |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.061 |       -1.9 |     42 | Result[18]$_DFFE_PN0P_/D
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+       10 |       0 |       3 |        0 |      0 |     6 |    +0.6% |   -0.071 |       -2.4 |     42 | Result[18]$_DFFE_PN0P_/D
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+       20 |       0 |      12 |        0 |      0 |     7 |    +1.1% |   -0.060 |       -2.0 |     42 | Result[18]$_DFFE_PN0P_/D
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1716_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1716_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1704_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1716_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1704_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1691_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1716_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1704_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1691_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1679_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1716_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1704_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1691_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1679_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1667_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1716_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1704_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1691_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1679_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1667_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1655_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1822_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1716_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1704_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1691_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1679_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1667_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1655_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1822_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1814_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1716_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1704_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1691_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1679_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1667_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1655_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1822_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1814_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1716_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1704_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1691_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1679_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1667_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1655_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1805_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1643_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1840_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1822_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1814_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1716_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1704_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1691_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1679_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1667_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1655_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1805_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1643_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1840_/Z
+       30 |       0 |      20 |        0 |      0 |     9 |    +1.5% |   -0.055 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1822_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1814_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1716_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1704_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1691_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1679_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1667_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1655_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1805_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1643_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1840_/Z
+       30 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1822_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1814_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1716_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1704_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1691_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1679_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1667_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1655_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1805_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1643_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1840_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1822_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1814_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1716_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1704_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1691_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1679_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1667_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1655_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1805_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1643_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1840_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1822_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1814_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1716_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1704_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1691_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1679_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1667_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1655_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1805_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1643_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1840_/Z
+       33 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1822_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1814_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1716_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1704_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1691_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1679_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1667_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1655_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1805_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1643_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1840_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1822_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1814_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1716_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1704_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1691_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1685_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1679_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1673_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1667_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1661_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1655_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1636_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1805_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1643_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1840_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1838_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver op_r\[0\]$_DFFE_PN0P_/Q
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1839_/Z
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1626_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1609_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1625_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1826_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1608_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1836_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1630_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1818_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1810_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1822_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1814_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1801_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1795_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1789_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1783_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1777_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1771_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1765_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1759_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1753_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1746_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1740_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1734_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1728_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1722_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1716_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1704_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1698_/ZN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1691_/ZN
+[WARNING RSZ-0075] message limit (1000) reached. This message will no longer print.
+       36 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+       39 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+       40 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+       42 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+       45 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+       48 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+       50 |       0 |      20 |        0 |      0 |     8 |    +1.5% |   -0.050 |       -1.6 |     42 | Result[13]$_DFFE_PN0P_/D
+       51 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+       54 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+       57 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+       60 |       0 |      22 |        0 |      0 |     7 |    +1.7% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+       68 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+       70 |       0 |      21 |        0 |      0 |     7 |    +1.6% |   -0.051 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+       79 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+       80 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+       90 |       0 |      28 |        0 |      0 |     9 |    +1.9% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+       90 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      100 |       0 |      28 |        0 |      0 |     8 |    +1.9% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+      101 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      110 |       0 |      27 |        0 |      0 |     8 |    +1.9% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+      112 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      120 |       0 |      26 |        0 |      0 |     8 |    +1.8% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+      123 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      130 |       0 |      25 |        0 |      0 |     8 |    +1.8% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+      134 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      140 |       0 |      24 |        0 |      0 |     8 |    +1.7% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+      145 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      150 |       0 |      24 |        0 |      0 |     7 |    +1.7% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+      156 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      160 |       0 |      23 |        0 |      0 |     7 |    +1.7% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+      167 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      170 |       0 |      22 |        0 |      0 |     7 |    +1.7% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+      178 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      180 |       0 |      21 |        0 |      0 |     7 |    +1.6% |   -0.051 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      189 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      190 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      200 |       0 |      28 |        0 |      0 |     9 |    +1.9% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+      200 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      210 |       0 |      28 |        0 |      0 |     8 |    +1.9% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+      211 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      220 |       0 |      27 |        0 |      0 |     8 |    +1.9% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+      222 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      230 |       0 |      26 |        0 |      0 |     8 |    +1.8% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+      233 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      240 |       0 |      25 |        0 |      0 |     8 |    +1.8% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+      244 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      250 |       0 |      24 |        0 |      0 |     8 |    +1.7% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+      255 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      260 |       0 |      24 |        0 |      0 |     7 |    +1.7% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+      266 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      270 |       0 |      23 |        0 |      0 |     7 |    +1.7% |   -0.054 |       -1.7 |     42 | Result[18]$_DFFE_PN0P_/D
+      277 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      280 |       0 |      21 |        0 |      0 |     8 |    +1.6% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      286 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      290 |       0 |      22 |        0 |      0 |     8 |    +1.6% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      295 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      300 |       0 |      23 |        0 |      0 |     8 |    +1.7% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      304 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      310 |       0 |      24 |        0 |      0 |     8 |    +1.7% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      313 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      320 |       0 |      25 |        0 |      0 |     8 |    +1.8% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      322 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      330 |       0 |      25 |        0 |      0 |     9 |    +1.8% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      331 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      340 |       0 |      25 |        0 |      0 |    10 |    +1.8% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      340 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      349 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      350 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      358 |       0 |      20 |        0 |      0 |     7 |    +1.5% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      360 |       0 |      21 |        0 |      0 |     7 |    +1.6% |   -0.049 |       -1.6 |     42 | Result[18]$_DFFE_PN0P_/D
+      368 |       0 |      28 |        0 |      0 |     8 |    +1.9% |   -0.049 |       -1.5 |     40 | Result[18]$_DFFE_PN0P_/D
+      369 |       0 |      28 |        0 |      0 |     8 |    +1.9% |   -0.049 |       -1.5 |     39 | Result[18]$_DFFE_PN0P_/D
+      370 |       0 |      28 |        0 |      0 |     8 |    +1.9% |   -0.049 |       -1.5 |     39 | Result[18]$_DFFE_PN0P_/D
+      370 |       0 |      28 |        0 |      0 |     8 |    +1.9% |   -0.049 |       -1.5 |     38 | Result[18]$_DFFE_PN0P_/D
+    final |       0 |      28 |        0 |      0 |     8 |    +1.9% |   -0.049 |       -1.5 |     38 | Result[18]$_DFFE_PN0P_/D
+--------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0051] Resized 28 instances: 28 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 8 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+Default units for flow
+ time 1ns
+ capacitance 1fF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1nW
+ distance 1um
+Report metrics stage 2, floorplan final...
+
+==========================================================================
+floorplan final report_design_area
+--------------------------------------------------------------------------
+Design area 2031 u^2 41% utilization.
+Elapsed time: 0:04.01[h:]min:sec. CPU time: user 5.45 sys 2.66 (202%). Peak memory: 91720KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+2_1_floorplan                      4             89 85b5affa61e8d8c68c3b

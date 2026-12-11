@@ -1,0 +1,15 @@
+VCD info: dumpfile tb.vcd opened for output.
+PLAN MODE=1 FULL_ASSERTIONS=34045 WAVE_ASSERTIONS=31 RANDOM_N=2000 SEED=13579bdf
+PROTOCOL T-06 op=00 A=3 B=27 E0_ns=25 E9_ns=115 latency_ns=90 Result=81 out_valid=1
+LITERAL T-06 lecture MUL 3x27 actual=81 expected=81 PASS
+PROTOCOL B2B T-06 previous_E0_ns=25 next_E0_ns=125 interval_ns=100
+PROTOCOL T-06 op=01 A=2 B=5 E0_ns=125 E9_ns=215 latency_ns=90 Result=91 out_valid=1
+LITERAL T-06 next MAC at E10 actual=91 expected=91 PASS
+EXTRA T-06 exact one back-to-back acceptance PASS
+TOTAL REQUESTS=2 COMPLETED=2 OBSERVED=2 OP_PASS=2 ABORTED=0
+CHECK COUNTS EDGES=24 ASYNC=1 LITERALS=2 LATENCY=2 EXTRA=1 GROUPS=0
+PROTOCOL COUNTS B2B=1 BUSY_POISON=0
+ASSERTIONS PLANNED=31 EXECUTED=31
+PASS 31  FAIL 0  TIMEOUT 0
+WAVE SUITE PASS
+inputs/tb/tb_booth_mac.v:353: $finish called at 236000 (1ps)

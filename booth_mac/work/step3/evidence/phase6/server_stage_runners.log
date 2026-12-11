@@ -1,0 +1,17 @@
+﻿tb_step0_units.v: OK
+tb_block_cla.v: OK
+tb_step3_schedule.v: OK
+server_run_functional_step3.sh: OK
+functional_inputs.sha256: OK
+server_flow_step3.sh: OK
+critical_paths.tcl: OK
+run_critical_paths_step3.sh: OK
+finalize_step3.sh: OK
+tb_step0_units.v: OK
+tb_block_cla.v: OK
+tb_step3_schedule.v: OK
+server_run_functional_step3.sh: OK
+reference/constraint_parent.sdc: OK
+expected_step3_inputs.sha256: OK
+STEP3_RUNNERS_STAGE_OK
+SSH_EXIT=0

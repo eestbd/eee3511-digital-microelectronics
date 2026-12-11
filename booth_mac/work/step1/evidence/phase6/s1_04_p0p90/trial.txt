@@ -1,0 +1,2 @@
+variant=s1_04_p0p90
+period_ns=0.90

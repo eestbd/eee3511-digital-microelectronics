@@ -1,0 +1,2 @@
+cwd=/home/DM26_060/booth_mac/phase5_work/orfs/seq
+nice -n 19 make --file=/home/OpenROAD-flow-scripts/flow/Makefile DESIGN_CONFIG=/home/DM26_060/booth_mac/phase5_work/orfs/seq/config.mk WORK_HOME=/home/DM26_060/booth_mac/phase5_work/orfs/seq FLOW_VARIANT=s0_03_p1p45 NUM_CORES=2

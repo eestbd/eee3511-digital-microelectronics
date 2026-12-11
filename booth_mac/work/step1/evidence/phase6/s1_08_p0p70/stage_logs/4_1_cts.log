@@ -1,0 +1,312 @@
+OpenROAD v2.0-24135-gb57dad1 
+Features included (+) or not (-): +GPU -GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/booth_mac/step1_work/orfs/seq/results/nangate45/booth_mac_seq/s1_08_p0p70/3_place.odb
+clock_tree_synthesis -sink_clustering_enable -balance_levels -repair_clock_nets
+[INFO CTS-0050] Root buffer is CLKBUF_X3.
+[INFO CTS-0051] Sink buffer is CLKBUF_X3.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    CLKBUF_X3
+[INFO CTS-0049] Characterization buffer is CLKBUF_X3.
+[INFO CTS-0007] Net "clk" found for clock "core_clock".
+[INFO CTS-0010]  Clock net "clk" has 129 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 129.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0023]  Original sink region: [(10905, 7420), (135775, 138180)].
+[INFO CTS-0024]  Normalized sink region: [(0.778929, 0.53), (9.69821, 9.87)].
+[INFO CTS-0025]     Width:  8.9193.
+[INFO CTS-0026]     Height: 9.3400.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 65
+    Sub-region size: 8.9193 X 4.6700
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 33
+    Sub-region size: 4.4596 X 4.6700
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 17
+    Sub-region size: 4.4596 X 2.3350
+[INFO CTS-0034]     Segment length (rounded): 1.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 9
+    Sub-region size: 2.2298 X 2.3350
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 129.
+[INFO CTS-0018]     Created 17 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 17 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 5:2, 6:1, 7:3, 8:4, 9:2, 10:3, 12:1..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 144
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 106.63 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Leaf load cells 15
+Placement Analysis
+---------------------------------
+total displacement         52.8 u
+average displacement        0.0 u
+max displacement            2.4 u
+original HPWL            8364.6 u
+legalized HPWL           8579.5 u
+delta HPWL                    3 %
+
+repair_timing -verbose -setup_margin 0 -repair_tns 100
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 44 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 44 out of 44 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   TNS      |  Viol  | Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpt
+--------------------------------------------------------------------------------------------------------------
+        0 |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.038 |       -1.3 |     44 | Result[10]$_DFFE_PN0P_/D
+       10 |       0 |       7 |        0 |      1 |     1 |    +0.5% |   -0.040 |       -1.4 |     44 | Result[10]$_DFFE_PN0P_/D
+       20 |       0 |      12 |        3 |      1 |     3 |    +0.8% |   -0.038 |       -1.4 |     44 | Result[5]$_DFFE_PN0P_/D
+       30 |       0 |      19 |        4 |      2 |     4 |    +1.5% |   -0.043 |       -1.5 |     44 | Result[2]$_DFFE_PN0P_/D
+       40 |       0 |      26 |        6 |      3 |     5 |    +2.0% |   -0.047 |       -1.7 |     44 | Result[26]$_DFFE_PN0P_/D
+       50 |       0 |      34 |        8 |      4 |     5 |    +2.7% |   -0.043 |       -1.6 |     44 | Result[10]$_DFFE_PN0P_/D
+       55 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+       60 |       0 |       6 |        0 |      1 |     1 |    +0.4% |   -0.037 |       -1.4 |     44 | Result[26]$_DFFE_PN0P_/D
+       70 |       0 |      14 |        1 |      1 |     2 |    +0.7% |   -0.038 |       -1.3 |     44 | Result[34]$_DFFE_PN0P_/D
+       80 |       0 |      19 |        3 |      1 |     5 |    +1.0% |   -0.042 |       -1.5 |     44 | Result[10]$_DFFE_PN0P_/D
+       90 |       0 |      23 |        5 |      2 |     8 |    +1.6% |   -0.042 |       -1.5 |     44 | Result[26]$_DFFE_PN0P_/D
+      100 |       0 |      29 |        6 |      3 |    10 |    +2.0% |   -0.044 |       -1.5 |     44 | Result[2]$_DFFE_PN0P_/D
+      106 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      110 |       0 |       5 |        0 |      1 |     1 |    +0.3% |   -0.035 |       -1.2 |     44 | Result[34]$_DFFE_PN0P_/D
+      120 |       0 |      14 |        1 |      1 |     1 |    +0.7% |   -0.038 |       -1.2 |     44 | Result[34]$_DFFE_PN0P_/D
+      130 |       0 |      23 |        1 |      2 |     1 |    +1.2% |   -0.041 |       -1.4 |     44 | Result[2]$_DFFE_PN0P_/D
+      140 |       0 |      32 |        2 |      2 |     1 |    +1.6% |   -0.038 |       -1.3 |     44 | Result[2]$_DFFE_PN0P_/D
+      150 |       0 |      41 |        2 |      2 |     2 |    +1.9% |   -0.040 |       -1.4 |     44 | Result[2]$_DFFE_PN0P_/D
+      157 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      160 |       0 |       4 |        0 |      1 |     1 |    +0.3% |   -0.032 |       -1.2 |     44 | Result[26]$_DFFE_PN0P_/D
+      170 |       0 |      13 |        1 |      1 |     1 |    +0.6% |   -0.036 |       -1.3 |     44 | Result[34]$_DFFE_PN0P_/D
+      180 |       0 |      22 |        2 |      1 |     1 |    +1.0% |   -0.031 |       -1.1 |     44 | Result[34]$_DFFE_PN0P_/D
+      190 |       0 |      30 |        2 |      3 |     1 |    +1.6% |   -0.039 |       -1.3 |     44 | Result[2]$_DFFE_PN0P_/D
+      200 |       0 |      40 |        2 |      3 |     1 |    +2.0% |   -0.035 |       -1.2 |     44 | Result[2]$_DFFE_PN0P_/D
+      208 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      210 |       0 |       3 |        0 |      1 |     1 |    +0.2% |   -0.031 |       -1.0 |     44 | Result[34]$_DFFE_PN0P_/D
+      220 |       0 |      12 |        1 |      1 |     1 |    +0.6% |   -0.037 |       -1.3 |     44 | Result[10]$_DFFE_PN0P_/D
+      230 |       0 |      22 |        1 |      1 |     1 |    +0.9% |   -0.031 |       -1.1 |     44 | Result[34]$_DFFE_PN0P_/D
+      240 |       0 |      29 |        2 |      3 |     1 |    +1.6% |   -0.039 |       -1.3 |     44 | Result[2]$_DFFE_PN0P_/D
+      250 |       0 |      39 |        2 |      3 |     1 |    +2.0% |   -0.035 |       -1.2 |     44 | Result[2]$_DFFE_PN0P_/D
+      259 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      260 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      270 |       0 |      11 |        1 |      1 |     1 |    +0.6% |   -0.038 |       -1.3 |     44 | Result[34]$_DFFE_PN0P_/D
+      280 |       0 |      21 |        1 |      1 |     1 |    +0.9% |   -0.033 |       -1.1 |     44 | Result[34]$_DFFE_PN0P_/D
+      290 |       0 |      29 |        2 |      2 |     1 |    +1.5% |   -0.038 |       -1.3 |     44 | Result[2]$_DFFE_PN0P_/D
+      300 |       0 |      39 |        2 |      2 |     1 |    +1.8% |   -0.037 |       -1.2 |     44 | Result[2]$_DFFE_PN0P_/D
+      310 |       0 |      49 |        2 |      2 |     1 |    +2.2% |   -0.036 |       -1.2 |     44 | Result[2]$_DFFE_PN0P_/D
+      310 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      320 |       0 |      10 |        1 |      1 |     1 |    +0.6% |   -0.043 |       -1.4 |     44 | Result[34]$_DFFE_PN0P_/D
+      330 |       0 |      20 |        1 |      1 |     1 |    +0.9% |   -0.033 |       -1.2 |     44 | Result[10]$_DFFE_PN0P_/D
+      340 |       0 |      27 |        2 |      3 |     1 |    +1.5% |   -0.039 |       -1.3 |     44 | Result[5]$_DFFE_PN0P_/D
+      350 |       0 |      37 |        2 |      3 |     1 |    +1.8% |   -0.037 |       -1.2 |     44 | Result[5]$_DFFE_PN0P_/D
+      360 |       0 |      46 |        2 |      3 |     2 |    +2.2% |   -0.037 |       -1.3 |     44 | Result[26]$_DFFE_PN0P_/D
+      361 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      370 |       0 |       9 |        1 |      1 |     1 |    +0.5% |   -0.038 |       -1.3 |     44 | Result[34]$_DFFE_PN0P_/D
+      380 |       0 |      19 |        1 |      1 |     1 |    +0.8% |   -0.033 |       -1.2 |     44 | Result[34]$_DFFE_PN0P_/D
+      390 |       0 |      26 |        2 |      3 |     1 |    +1.5% |   -0.038 |       -1.3 |     44 | Result[2]$_DFFE_PN0P_/D
+      400 |       0 |      36 |        2 |      3 |     1 |    +1.9% |   -0.035 |       -1.2 |     44 | Result[2]$_DFFE_PN0P_/D
+      410 |       0 |      45 |        2 |      4 |     1 |    +2.4% |   -0.040 |       -1.4 |     44 | Result[26]$_DFFE_PN0P_/D
+      412 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      420 |       0 |       8 |        1 |      1 |     1 |    +0.5% |   -0.037 |       -1.3 |     44 | Result[10]$_DFFE_PN0P_/D
+      430 |       0 |      18 |        1 |      1 |     1 |    +0.8% |   -0.033 |       -1.2 |     44 | Result[34]$_DFFE_PN0P_/D
+      440 |       0 |      25 |        2 |      3 |     1 |    +1.4% |   -0.039 |       -1.3 |     44 | Result[2]$_DFFE_PN0P_/D
+      450 |       0 |      35 |        2 |      3 |     1 |    +1.7% |   -0.038 |       -1.3 |     44 | Result[2]$_DFFE_PN0P_/D
+      460 |       0 |      45 |        2 |      3 |     1 |    +2.1% |   -0.037 |       -1.3 |     44 | Result[26]$_DFFE_PN0P_/D
+      463 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      470 |       0 |       8 |        0 |      1 |     1 |    +0.5% |   -0.037 |       -1.4 |     44 | Result[10]$_DFFE_PN0P_/D
+      480 |       0 |      17 |        1 |      1 |     1 |    +0.8% |   -0.033 |       -1.2 |     44 | Result[34]$_DFFE_PN0P_/D
+      490 |       0 |      24 |        2 |      3 |     1 |    +1.4% |   -0.038 |       -1.3 |     44 | Result[2]$_DFFE_PN0P_/D
+      500 |       0 |      34 |        2 |      3 |     1 |    +1.7% |   -0.036 |       -1.2 |     44 | Result[2]$_DFFE_PN0P_/D
+      510 |       0 |      44 |        2 |      3 |     1 |    +2.2% |   -0.036 |       -1.2 |     44 | Result[2]$_DFFE_PN0P_/D
+      514 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      520 |       0 |       7 |        0 |      1 |     1 |    +0.4% |   -0.037 |       -1.3 |     44 | Result[26]$_DFFE_PN0P_/D
+      530 |       0 |      16 |        1 |      1 |     1 |    +0.7% |   -0.038 |       -1.2 |     44 | Result[34]$_DFFE_PN0P_/D
+      540 |       0 |      25 |        1 |      2 |     1 |    +1.3% |   -0.038 |       -1.3 |     44 | Result[2]$_DFFE_PN0P_/D
+      550 |       0 |      34 |        2 |      2 |     1 |    +1.6% |   -0.036 |       -1.2 |     44 | Result[2]$_DFFE_PN0P_/D
+      560 |       0 |      44 |        2 |      2 |     1 |    +2.0% |   -0.036 |       -1.3 |     44 | Result[10]$_DFFE_PN0P_/D
+      565 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      570 |       0 |       6 |        0 |      1 |     1 |    +0.4% |   -0.037 |       -1.4 |     44 | Result[26]$_DFFE_PN0P_/D
+      580 |       0 |      15 |        1 |      1 |     1 |    +0.7% |   -0.038 |       -1.2 |     44 | Result[34]$_DFFE_PN0P_/D
+      590 |       0 |      24 |        1 |      2 |     1 |    +1.2% |   -0.040 |       -1.3 |     44 | Result[2]$_DFFE_PN0P_/D
+      600 |       0 |      33 |        2 |      2 |     1 |    +1.6% |   -0.037 |       -1.2 |     44 | Result[2]$_DFFE_PN0P_/D
+      610 |       0 |      43 |        2 |      2 |     1 |    +2.0% |   -0.037 |       -1.3 |     44 | Result[2]$_DFFE_PN0P_/D
+      616 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      620 |       0 |       5 |        0 |      1 |     1 |    +0.3% |   -0.035 |       -1.2 |     44 | Result[34]$_DFFE_PN0P_/D
+      630 |       0 |      14 |        1 |      1 |     1 |    +0.7% |   -0.038 |       -1.2 |     44 | Result[34]$_DFFE_PN0P_/D
+      640 |       0 |      24 |        1 |      1 |     1 |    +1.1% |   -0.034 |       -1.2 |     44 | Result[5]$_DFFE_PN0P_/D
+      650 |       0 |      32 |        2 |      2 |     1 |    +1.6% |   -0.038 |       -1.3 |     44 | Result[5]$_DFFE_PN0P_/D
+      660 |       0 |      42 |        2 |      2 |     1 |    +2.0% |   -0.037 |       -1.3 |     44 | Result[5]$_DFFE_PN0P_/D
+      667 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      670 |       0 |       4 |        0 |      1 |     1 |    +0.2% |   -0.033 |       -1.1 |     44 | Result[5]$_DFFE_PN0P_/D
+      680 |       0 |      13 |        1 |      1 |     1 |    +0.6% |   -0.037 |       -1.2 |     44 | Result[34]$_DFFE_PN0P_/D
+      690 |       0 |      23 |        1 |      1 |     1 |    +0.9% |   -0.033 |       -1.1 |     44 | Result[34]$_DFFE_PN0P_/D
+      700 |       0 |      29 |        2 |      2 |     3 |    +1.2% |   -0.032 |       -1.1 |     44 | Result[5]$_DFFE_PN0P_/D
+      710 |       0 |      38 |        2 |      2 |     4 |    +1.6% |   -0.031 |       -1.0 |     44 | Result[5]$_DFFE_PN0P_/D
+      718 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      720 |       0 |       3 |        0 |      1 |     1 |    +0.2% |   -0.031 |       -1.0 |     44 | Result[34]$_DFFE_PN0P_/D
+      730 |       0 |      12 |        1 |      1 |     1 |    +0.6% |   -0.038 |       -1.4 |     44 | Result[10]$_DFFE_PN0P_/D
+      740 |       0 |      22 |        1 |      1 |     1 |    +0.9% |   -0.031 |       -1.1 |     44 | Result[34]$_DFFE_PN0P_/D
+      750 |       0 |      29 |        2 |      3 |     1 |    +1.6% |   -0.040 |       -1.4 |     44 | Result[2]$_DFFE_PN0P_/D
+      760 |       0 |      38 |        2 |      4 |     1 |    +2.1% |   -0.041 |       -1.5 |     44 | Result[26]$_DFFE_PN0P_/D
+      769 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      770 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      780 |       0 |      11 |        1 |      1 |     1 |    +0.6% |   -0.038 |       -1.3 |     44 | Result[34]$_DFFE_PN0P_/D
+      790 |       0 |      21 |        1 |      1 |     1 |    +0.9% |   -0.033 |       -1.1 |     44 | Result[34]$_DFFE_PN0P_/D
+      800 |       0 |      29 |        2 |      2 |     1 |    +1.5% |   -0.039 |       -1.3 |     44 | Result[5]$_DFFE_PN0P_/D
+      810 |       0 |      39 |        2 |      2 |     1 |    +1.8% |   -0.037 |       -1.2 |     44 | Result[5]$_DFFE_PN0P_/D
+      820 |       0 |      49 |        2 |      2 |     1 |    +2.2% |   -0.036 |       -1.2 |     44 | Result[5]$_DFFE_PN0P_/D
+      820 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      830 |       0 |      10 |        1 |      1 |     1 |    +0.6% |   -0.038 |       -1.3 |     44 | Result[34]$_DFFE_PN0P_/D
+      840 |       0 |      20 |        1 |      1 |     1 |    +0.8% |   -0.033 |       -1.2 |     44 | Result[34]$_DFFE_PN0P_/D
+      850 |       0 |      28 |        2 |      2 |     1 |    +1.3% |   -0.031 |       -1.1 |     44 | Result[34]$_DFFE_PN0P_/D
+      860 |       0 |      38 |        2 |      2 |     1 |    +1.6% |   -0.032 |       -1.1 |     44 | Result[34]$_DFFE_PN0P_/D
+      870 |       0 |      45 |        2 |      3 |     3 |    +2.2% |   -0.039 |       -1.4 |     44 | Result[5]$_DFFE_PN0P_/D
+      871 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      880 |       0 |       9 |        1 |      1 |     1 |    +0.5% |   -0.038 |       -1.3 |     44 | Result[34]$_DFFE_PN0P_/D
+      890 |       0 |      19 |        1 |      1 |     1 |    +1.0% |   -0.034 |       -1.2 |     44 | Result[5]$_DFFE_PN0P_/D
+      900 |       0 |      27 |        2 |      2 |     1 |    +1.4% |   -0.037 |       -1.3 |     44 | Result[5]$_DFFE_PN0P_/D
+      910 |       0 |      37 |        2 |      2 |     1 |    +1.7% |   -0.036 |       -1.2 |     44 | Result[5]$_DFFE_PN0P_/D
+      920 |       0 |      47 |        2 |      2 |     1 |    +2.1% |   -0.035 |       -1.2 |     44 | Result[5]$_DFFE_PN0P_/D
+      922 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      930 |       0 |       8 |        1 |      1 |     1 |    +0.5% |   -0.038 |       -1.4 |     44 | Result[34]$_DFFE_PN0P_/D
+      940 |       0 |      18 |        1 |      1 |     1 |    +0.8% |   -0.036 |       -1.2 |     44 | Result[34]$_DFFE_PN0P_/D
+      950 |       0 |      26 |        2 |      2 |     1 |    +1.4% |   -0.038 |       -1.3 |     44 | Result[5]$_DFFE_PN0P_/D
+      960 |       0 |      36 |        2 |      2 |     1 |    +1.7% |   -0.043 |       -1.5 |     44 | Result[5]$_DFFE_PN0P_/D
+      970 |       0 |      46 |        2 |      2 |     1 |    +2.1% |   -0.036 |       -1.2 |     44 | Result[5]$_DFFE_PN0P_/D
+      973 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+      980 |       0 |       7 |        1 |      1 |     1 |    +0.4% |   -0.037 |       -1.3 |     44 | Result[5]$_DFFE_PN0P_/D
+      990 |       0 |      17 |        1 |      1 |     1 |    +0.8% |   -0.034 |       -1.2 |     44 | Result[5]$_DFFE_PN0P_/D
+     1000 |       0 |      25 |        2 |      2 |     1 |    +1.2% |   -0.037 |       -1.2 |     44 | Result[5]$_DFFE_PN0P_/D
+     1010 |       0 |      35 |        2 |      2 |     1 |    +1.6% |   -0.035 |       -1.2 |     44 | Result[5]$_DFFE_PN0P_/D
+     1020 |       0 |      42 |        3 |      2 |     3 |    +1.9% |   -0.036 |       -1.2 |     44 | Result[5]$_DFFE_PN0P_/D
+     1024 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+     1030 |       0 |       7 |        0 |      1 |     1 |    +0.4% |   -0.037 |       -1.3 |     44 | Result[26]$_DFFE_PN0P_/D
+     1040 |       0 |      16 |        1 |      1 |     1 |    +0.7% |   -0.036 |       -1.2 |     44 | Result[34]$_DFFE_PN0P_/D
+     1050 |       0 |      25 |        1 |      2 |     1 |    +1.2% |   -0.038 |       -1.3 |     44 | Result[5]$_DFFE_PN0P_/D
+     1060 |       0 |      34 |        2 |      2 |     1 |    +1.6% |   -0.039 |       -1.3 |     44 | Result[5]$_DFFE_PN0P_/D
+     1070 |       0 |      44 |        2 |      2 |     1 |    +2.0% |   -0.037 |       -1.3 |     44 | Result[5]$_DFFE_PN0P_/D
+     1075 |       0 |       3 |        0 |      0 |     1 |    +0.1% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+     1080 |       0 |       6 |        0 |      1 |     1 |    +0.3% |   -0.043 |       -1.5 |     44 | Result[5]$_DFFE_PN0P_/D
+     1090 |       0 |      14 |        1 |      1 |     2 |    +0.7% |   -0.033 |       -1.1 |     44 | Result[5]$_DFFE_PN0P_/D
+     1100 |       0 |      21 |        4 |      1 |     3 |    +1.1% |   -0.027 |       -0.8 |     44 | Result[5]$_DFFE_PN0P_/D
+     1110 |       0 |      31 |        4 |      1 |     3 |    +1.4% |   -0.026 |       -0.8 |     44 | Result[5]$_DFFE_PN0P_/D
+     1120 |       0 |      40 |        4 |      2 |     3 |    +1.9% |   -0.025 |       -0.8 |     44 | Result[5]$_DFFE_PN0P_/D
+     1130 |       0 |      47 |        5 |      2 |     5 |    +2.2% |   -0.031 |       -1.0 |     44 | Result[5]$_DFFE_PN0P_/D
+     1139 |       0 |      38 |        4 |      1 |     3 |    +1.8% |   -0.024 |       -0.7 |     44 | Result[5]$_DFFE_PN0P_/D
+     1140 |       0 |      38 |        4 |      1 |     3 |    +1.8% |   -0.024 |       -0.7 |     44 | Result[5]$_DFFE_PN0P_/D
+     1150 |       0 |      46 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     44 | Result[34]$_DFFE_PN0P_/D
+     1160 |       0 |      55 |        4 |      2 |     5 |    +2.4% |   -0.026 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+     1170 |       0 |      65 |        4 |      2 |     5 |    +2.8% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+     1178 |       0 |      46 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     44 | Result[34]$_DFFE_PN0P_/D
+     1180 |       0 |      46 |        4 |      2 |     5 |    +2.1% |   -0.025 |       -0.8 |     44 | Result[5]$_DFFE_PN0P_/D
+     1190 |       0 |      55 |        5 |      2 |     5 |    +2.5% |   -0.025 |       -0.8 |     44 | Result[5]$_DFFE_PN0P_/D
+     1200 |       0 |      63 |        5 |      2 |     7 |    +2.8% |   -0.030 |       -1.0 |     44 | Result[31]$_DFFE_PN0P_/D
+     1200 |       0 |      46 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     44 | Result[34]$_DFFE_PN0P_/D
+     1210 |       0 |      52 |        4 |      2 |     7 |    +2.5% |   -0.037 |       -1.2 |     44 | Result[2]$_DFFE_PN0P_/D
+     1220 |       0 |      61 |        4 |      2 |     8 |    +2.9% |   -0.041 |       -1.4 |     44 | Result[2]$_DFFE_PN0P_/D
+     1226 |       0 |      46 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     44 | Result[34]$_DFFE_PN0P_/D
+     1230 |       0 |      48 |        4 |      2 |     5 |    +2.3% |   -0.033 |       -1.1 |     44 | Result[5]$_DFFE_PN0P_/D
+     1240 |       0 |      58 |        4 |      2 |     5 |    +2.7% |   -0.036 |       -1.1 |     44 | Result[5]$_DFFE_PN0P_/D
+     1246 |       0 |      46 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     44 | Result[34]$_DFFE_PN0P_/D
+     1250 |       0 |      49 |        4 |      1 |     5 |    +2.1% |   -0.025 |       -0.8 |     44 | Result[34]$_DFFE_PN0P_/D
+     1260 |       0 |      58 |        4 |      2 |     5 |    +2.5% |   -0.027 |       -0.9 |     44 | Result[5]$_DFFE_PN0P_/D
+     1270 |       0 |      68 |        4 |      2 |     5 |    +2.9% |   -0.031 |       -1.0 |     44 | Result[5]$_DFFE_PN0P_/D
+     1274 |       0 |      46 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     44 | Result[34]$_DFFE_PN0P_/D
+     1280 |       0 |      50 |        4 |      2 |     5 |    +2.2% |   -0.025 |       -0.8 |     44 | Result[5]$_DFFE_PN0P_/D
+     1290 |       0 |      60 |        4 |      2 |     5 |    +2.6% |   -0.030 |       -1.0 |     44 | Result[5]$_DFFE_PN0P_/D
+     1295 |       0 |      46 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     44 | Result[34]$_DFFE_PN0P_/D
+     1300 |       0 |      49 |        4 |      2 |     5 |    +2.4% |   -0.033 |       -1.0 |     44 | Result[2]$_DFFE_PN0P_/D
+     1300 |       0 |      46 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     44 | Result[34]$_DFFE_PN0P_/D
+    1300* |       0 |      46 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1301* |       0 |      46 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1302* |       0 |      46 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1303* |       0 |      46 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1304* |       0 |      46 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1305* |       0 |      46 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1306* |       0 |      46 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1307* |       0 |      46 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1308* |       0 |      47 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1309* |       0 |      47 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1310* |       0 |      47 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1310* |       0 |      48 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1311* |       0 |      48 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1312* |       0 |      49 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1313* |       0 |      49 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1314* |       0 |      49 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1315* |       0 |      49 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1316* |       0 |      49 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1317* |       0 |      50 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1318* |       0 |      50 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1319* |       0 |      50 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1320* |       0 |      50 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1320* |       0 |      51 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1321* |       0 |      52 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1322* |       0 |      52 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1323* |       0 |      53 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1324* |       0 |      54 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1325* |       0 |      54 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1326* |       0 |      54 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1327* |       0 |      55 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1328* |       0 |      56 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1329* |       0 |      56 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1330* |       0 |      56 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1330* |       0 |      57 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1331* |       0 |      58 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1332* |       0 |      58 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1333* |       0 |      58 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1334* |       0 |      58 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1335* |       0 |      58 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1336* |       0 |      58 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1337* |       0 |      58 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1338* |       0 |      58 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1340* |       0 |      59 |        4 |      1 |     5 |    +2.0% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1341* |       0 |      60 |        4 |      1 |     5 |    +2.1% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1342* |       0 |      61 |        4 |      1 |     5 |    +2.1% |   -0.023 |       -0.7 |     43 | Result[34]$_DFFE_PN0P_/D
+    1344* |       0 |      61 |        4 |      1 |     6 |    +2.1% |   -0.023 |       -0.7 |     41 | Result[34]$_DFFE_PN0P_/D
+    1345* |       0 |      61 |        4 |      1 |     6 |    +2.1% |   -0.023 |       -0.7 |     40 | Result[34]$_DFFE_PN0P_/D
+    1346* |       0 |      61 |        4 |      1 |     6 |    +2.1% |   -0.023 |       -0.7 |     39 | Result[34]$_DFFE_PN0P_/D
+    final |       0 |      61 |        4 |      1 |     6 |    +2.1% |   -0.023 |       -0.7 |     39 | Result[34]$_DFFE_PN0P_/D
+--------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0040] Inserted 4 buffers.
+[INFO RSZ-0051] Resized 61 instances: 48 up, 13 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 6 instances.
+[INFO RSZ-0049] Cloned 1 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0033] No hold violations found.
+Took 23 seconds: repair_timing -verbose -setup_margin 0 -repair_tns 100
+Placement Analysis
+---------------------------------
+total displacement        119.7 u
+average displacement        0.1 u
+max displacement            3.4 u
+original HPWL            8630.2 u
+legalized HPWL           8759.4 u
+delta HPWL                    1 %
+
+Report metrics stage 4, cts final...
+
+==========================================================================
+cts final report_design_area
+--------------------------------------------------------------------------
+Design area 2341 u^2 46% utilization.
+Elapsed time: 0:26.27[h:]min:sec. CPU time: user 39.63 sys 21.34 (232%). Peak memory: 107772KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+4_1_cts                           26            105 7f543d68f7c188fe0494

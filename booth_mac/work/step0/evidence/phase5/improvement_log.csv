@@ -1,0 +1,2 @@
+﻿"step","parent","variant","change","functional","timing","Tmin_ns","adjacent_fail_ns","fmax_MHz","area_um2","latency_9T_ns","acceptance_10T_ns","setup_ws_ns","hold_ws_ns","setup_count","hold_count","setup_path","gain_pct","recognized_improvement","evidence"
+"Step 0","N/A","s0_03_p1p45","RCA baseline, no optimization","G4 PASS","PASS","1.45","1.40","689.655172413793","2207","13.05","14.50","0.00155953","0.111559","0","0","op_r[0] -> Result[9]","N/A","0","s0_03_p1p45/; s0_04_p1p40/; s0_03_p1p45_sta_01/"

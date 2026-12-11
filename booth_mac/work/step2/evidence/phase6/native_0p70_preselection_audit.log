@@ -1,0 +1,17 @@
+Step2 .70 ns actual native preselection audit; no Tmin claim.
+NATIVE_ARCHIVE booth_mac\work\step2\evidence\phase6\s2_02_p0p70
+MANIFEST_PASS s2_02_p0p70 97/97
+SYNTH_INSTANCES 1742 DFFR_X1 129
+SYNTH_COUNTS {'AND2_X1': 4, 'AND3_X1': 1, 'AOI21_X1': 68, 'AOI21_X2': 19, 'AOI22_X1': 14, 'BUF_X1': 28, 'BUF_X16': 6, 'BUF_X2': 7, 'BUF_X4': 14, 'BUF_X8': 6, 'CLKBUF_X1': 6, 'CLKBUF_X2': 1, 'CLKBUF_X3': 1, 'DFFR_X1': 129, 'INV_X1': 297, 'INV_X2': 9, 'INV_X4': 5, 'INV_X8': 1, 'NAND2_X1': 464, 'NAND2_X2': 63, 'NAND2_X4': 20, 'NAND3_X1': 171, 'NAND3_X2': 18, 'NAND3_X4': 2, 'NAND4_X1': 4, 'NAND4_X4': 1, 'NOR2_X1': 100, 'NOR2_X2': 16, 'NOR2_X4': 7, 'NOR3_X1': 2, 'OAI21_X1': 96, 'OAI21_X2': 2, 'OAI221_X1': 25, 'OAI22_X1': 41, 'OR2_X1': 11, 'OR3_X1': 1, 'XNOR2_X1': 66, 'XNOR2_X2': 12, 'XOR2_X1': 4}
+FINAL_INSTANCES_INCL_FILLER_TAP 3847
+CONNECTED_WORST_SETUP op_r[0]$_DFFE_PN0P_ -> Result[9]$_DFFE_PN0P_ cell_arcs=21 wire_pin_arcs=22
+PATH_CELL_TYPES {'AOI21_X1': 2, 'BUF_X4': 2, 'INV_X1': 1, 'INV_X8': 1, 'NAND2_X1': 3, 'NAND2_X2': 2, 'NAND2_X4': 4, 'NAND3_X1': 1, 'NAND3_X4': 1, 'NAND4_X4': 1, 'NOR2_X2': 1, 'NOR2_X4': 1, 'XNOR2_X1': 1}
+LONGEST_CONTIGUOUS_NAND2_FAMILY 3 ['_2761_/ZN', '_2768_/ZN', '_2777_/ZN']
+LARGEST_ROUNDED_CELL_INCREMENTS [{'to_pin': '_2637_/ZN', 'kind': 'XNOR2_X1', 'delay_ns': '0.05', 'fanout': '1', 'cap': '2.97', 'net': '_0363_'}, {'to_pin': 'place325/Z', 'kind': 'BUF_X4', 'delay_ns': '0.04', 'fanout': '14', 'cap': '38.89', 'net': 'net325'}, {'to_pin': 'place298/Z', 'kind': 'BUF_X4', 'delay_ns': '0.04', 'fanout': '22', 'cap': '65.28', 'net': 'net298'}, {'to_pin': '_2388_/ZN', 'kind': 'NAND2_X4', 'delay_ns': '0.03', 'fanout': '6', 'cap': '32.72', 'net': '_1598_'}]
+LARGEST_REPORTED_FANOUT [{'to_pin': 'place298/Z', 'kind': 'BUF_X4', 'delay_ns': '0.04', 'fanout': '22', 'cap': '65.28', 'net': 'net298'}, {'to_pin': 'place325/Z', 'kind': 'BUF_X4', 'delay_ns': '0.04', 'fanout': '14', 'cap': '38.89', 'net': 'net325'}, {'to_pin': '_2388_/ZN', 'kind': 'NAND2_X4', 'delay_ns': '0.03', 'fanout': '6', 'cap': '32.72', 'net': '_1598_'}]
+LARGEST_ROUNDED_WIRE_PIN_INCREMENTS [{'from_pin': 'place298/Z', 'to_pin': '_3202_/A2', 'delay_ns': '0.01', 'net': 'net298'}, {'from_pin': 'op_r[0]$_DFFE_PN0P_/Q', 'to_pin': '_2386_/A', 'delay_ns': '0.00', 'net': 'op_r[0]'}, {'from_pin': '_2386_/ZN', 'to_pin': '_2388_/A1', 'delay_ns': '0.00', 'net': '_1596_'}]
+HIGH_FANOUT_NET net298 SINK_COUNT 22 SINK_TYPES {('NAND3_X2', 'A2'): 11, ('NAND3_X1', 'A2'): 9, ('NAND3_X1', 'A3'): 2}
+REACHABLE_REG_PINS 3 cell levels 22 [('Result[0]$_DFFE_PN0P_', 'D'), ('Result[10]$_DFFE_PN0P_', 'D'), ('Result[11]$_DFFE_PN0P_', 'D'), ('Result[12]$_DFFE_PN0P_', 'D'), ('Result[13]$_DFFE_PN0P_', 'D'), ('Result[14]$_DFFE_PN0P_', 'D'), ('Result[15]$_DFFE_PN0P_', 'D'), ('Result[16]$_DFFE_PN0P_', 'D'), ('Result[17]$_DFFE_PN0P_', 'D'), ('Result[1]$_DFFE_PN0P_', 'D'), ('Result[22]$_DFFE_PN0P_', 'D'), ('Result[2]$_DFFE_PN0P_', 'D'), ('Result[36]$_DFFE_PN0P_', 'D'), ('Result[37]$_DFFE_PN0P_', 'D'), ('Result[38]$_DFFE_PN0P_', 'D'), ('Result[3]$_DFFE_PN0P_', 'D'), ('Result[4]$_DFFE_PN0P_', 'D'), ('Result[5]$_DFFE_PN0P_', 'D'), ('Result[6]$_DFFE_PN0P_', 'D'), ('Result[7]$_DFFE_PN0P_', 'D'), ('Result[8]$_DFFE_PN0P_', 'D'), ('Result[9]$_DFFE_PN0P_', 'D')]
+NATIVE_DETAILED_PATH_CONNECTIVITY_PASS
+Native report delay rows use two decimals; exact setup/hold from 6_report.json.
+No isolated RTL boundary or exact saturation mapping inferred.

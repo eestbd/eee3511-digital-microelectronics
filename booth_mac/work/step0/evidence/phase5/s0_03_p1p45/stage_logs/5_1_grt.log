@@ -1,0 +1,1691 @@
+OpenROAD v2.0-24135-gb57dad1 
+Features included (+) or not (-): +GPU -GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/booth_mac/phase5_work/orfs/seq/results/nangate45/booth_mac_seq/s0_03_p1p45/4_cts.odb
+[INFO DRT-0149] Reading tech and libs.
+
+Units:                2000
+Number of layers:     21
+Number of macros:     135
+Number of vias:       33
+Number of viarulegen: 19
+
+[INFO DRT-0150] Reading design.
+
+Design:                   booth_mac_seq
+Die area:                 ( 0 0 ) ( 145170 145170 )
+Number of track patterns: 20
+Number of DEF vias:       0
+Number of components:     1398
+Number of terminals:      78
+Number of snets:          2
+Number of nets:           1450
+
+[INFO DRT-0167] List of default vias:
+  Layer via2
+    default via: via2_5
+  Layer via3
+    default via: via3_2
+  Layer via4
+    default via: via4_0
+  Layer via5
+    default via: via5_0
+  Layer via6
+    default via: via6_0
+  Layer via7
+    default via: via7_0
+  Layer via8
+    default via: via8_0
+  Layer via9
+    default via: via9_0
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 67.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete active.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete metal1.
+[INFO DRT-0024]   Complete via1.
+[INFO DRT-0024]   Complete metal2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete metal3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete metal4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete metal5.
+[INFO DRT-0024]   Complete via5.
+[INFO DRT-0024]   Complete metal6.
+[INFO DRT-0024]   Complete via6.
+[INFO DRT-0024]   Complete metal7.
+[INFO DRT-0024]   Complete via7.
+[INFO DRT-0024]   Complete metal8.
+[INFO DRT-0024]   Complete via8.
+[INFO DRT-0024]   Complete metal9.
+[INFO DRT-0024]   Complete via9.
+[INFO DRT-0024]   Complete metal10.
+[INFO DRT-0033] active shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] metal1 shape region query size = 24785.
+[INFO DRT-0033] via1 shape region query size = 231.
+[INFO DRT-0033] metal2 shape region query size = 154.
+[INFO DRT-0033] via2 shape region query size = 231.
+[INFO DRT-0033] metal3 shape region query size = 154.
+[INFO DRT-0033] via3 shape region query size = 231.
+[INFO DRT-0033] metal4 shape region query size = 86.
+[INFO DRT-0033] via4 shape region query size = 60.
+[INFO DRT-0033] metal5 shape region query size = 58.
+[INFO DRT-0033] via5 shape region query size = 60.
+[INFO DRT-0033] metal6 shape region query size = 44.
+[INFO DRT-0033] via6 shape region query size = 24.
+[INFO DRT-0033] metal7 shape region query size = 9.
+[INFO DRT-0033] via7 shape region query size = 0.
+[INFO DRT-0033] metal8 shape region query size = 0.
+[INFO DRT-0033] via8 shape region query size = 0.
+[INFO DRT-0033] metal9 shape region query size = 0.
+[INFO DRT-0033] via9 shape region query size = 0.
+[INFO DRT-0033] metal10 shape region query size = 0.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0078]   Complete 350 pins.
+[INFO DRT-0081]   Complete 67 unique inst patterns.
+[INFO DRT-0084]   Complete 722 groups.
+#scanned instances     = 1398
+#unique  instances     = 67
+#stdCellGenAp          = 1798
+#stdCellValidPlanarAp  = 0
+#stdCellValidViaAp     = 1337
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 4185
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:00:42, elapsed time = 00:00:19, memory = 70.81 (MB), peak = 71.30 (MB)
+global_route -congestion_report_file /home/DM26_060/booth_mac/phase5_work/orfs/seq/reports/nangate45/booth_mac_seq/s0_03_p1p45/congestion.rpt -congestion_iterations 30 -congestion_report_iter_step 5 -verbose
+[INFO GRT-0020] Min routing layer: metal2
+[INFO GRT-0021] Max routing layer: metal10
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer metal1  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1350
+[INFO GRT-0088] Layer metal2  Track-Pitch = 0.1900  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal3  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal4  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal5  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal6  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal7  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal8  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal9  Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0088] Layer metal10 Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 0
+[INFO GRT-0019] Found 18 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 58
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+metal1     Horizontal          0             0          0.00%
+metal2     Vertical        12920          5635          56.39%
+metal3     Horizontal      17612          7986          54.66%
+metal4     Vertical         8228          5513          33.00%
+metal5     Horizontal       8228          5683          30.93%
+metal6     Vertical         8228          5697          30.76%
+metal7     Horizontal       2380          1104          53.61%
+metal8     Vertical         2380          1188          50.08%
+metal9     Horizontal       1190          1089          8.49%
+metal10    Vertical         1190          1089          8.49%
+---------------------------------------------------------------
+
+[INFO GRT-0197] Via related to pin nodes: 7294
+[INFO GRT-0198] Via related Steiner nodes: 143
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 8980
+[INFO GRT-0112] Final usage 3D: 31503
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+metal1               0             0            0.00%             0 /  0 /  0
+metal2            5635          2002           35.53%             0 /  0 /  0
+metal3            7986          2114           26.47%             0 /  0 /  0
+metal4            5513           307            5.57%             0 /  0 /  0
+metal5            5683           134            2.36%             0 /  0 /  0
+metal6            5697             6            0.11%             0 /  0 /  0
+metal7            1104             0            0.00%             0 /  0 /  0
+metal8            1188             0            0.00%             0 /  0 /  0
+metal9            1089             0            0.00%             0 /  0 /  0
+metal10           1089             0            0.00%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total            34984          4563           13.04%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 15844 um
+[INFO GRT-0014] Routed nets: 1394
+Perform buffer insertion and gate resizing...
+repair_design -verbose
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |      1464
+       10 |     +0.0% |       0 |       0 |             0 |      1454
+       20 |     +0.0% |       0 |       0 |             0 |      1444
+       30 |     +0.0% |       0 |       0 |             0 |      1434
+       40 |     +0.0% |       0 |       0 |             0 |      1424
+       50 |     +0.0% |       0 |       0 |             0 |      1414
+       60 |     +0.0% |       0 |       0 |             0 |      1404
+       70 |     +0.0% |       0 |       0 |             0 |      1394
+       80 |     +0.0% |       0 |       0 |             0 |      1384
+       90 |     +0.0% |       0 |       0 |             0 |      1374
+      100 |     +0.0% |       0 |       0 |             0 |      1364
+      110 |     +0.0% |       0 |       0 |             0 |      1354
+      120 |     +0.0% |       0 |       0 |             0 |      1344
+      130 |     +0.0% |       0 |       0 |             0 |      1334
+      140 |     +0.0% |       0 |       0 |             0 |      1324
+      150 |     +0.0% |       0 |       0 |             0 |      1314
+      160 |     +0.0% |       0 |       0 |             0 |      1304
+      170 |     +0.0% |       0 |       0 |             0 |      1294
+      180 |     +0.0% |       0 |       0 |             0 |      1284
+      190 |     +0.0% |       0 |       0 |             0 |      1274
+      200 |     +0.0% |       0 |       0 |             0 |      1264
+      210 |     +0.0% |       0 |       0 |             0 |      1254
+      220 |     +0.0% |       0 |       0 |             0 |      1244
+      230 |     +0.0% |       0 |       0 |             0 |      1234
+      240 |     +0.0% |       0 |       0 |             0 |      1224
+      250 |     +0.0% |       0 |       0 |             0 |      1214
+      260 |     +0.0% |       0 |       0 |             0 |      1204
+      270 |     +0.0% |       0 |       0 |             0 |      1194
+      280 |     +0.0% |       0 |       0 |             0 |      1184
+      290 |     +0.0% |       0 |       0 |             0 |      1174
+      300 |     +0.0% |       0 |       0 |             0 |      1164
+      310 |     +0.0% |       0 |       0 |             0 |      1154
+      320 |     +0.0% |       0 |       0 |             0 |      1144
+      330 |     +0.0% |       0 |       0 |             0 |      1134
+      340 |     +0.0% |       0 |       0 |             0 |      1124
+      350 |     +0.0% |       0 |       0 |             0 |      1114
+      360 |     +0.0% |       0 |       0 |             0 |      1104
+      370 |     +0.0% |       0 |       0 |             0 |      1094
+      380 |     +0.0% |       0 |       0 |             0 |      1084
+      390 |     +0.0% |       0 |       0 |             0 |      1074
+      400 |     +0.0% |       0 |       0 |             0 |      1064
+      410 |     +0.0% |       0 |       0 |             0 |      1054
+      420 |     +0.0% |       0 |       0 |             0 |      1044
+      430 |     +0.0% |       0 |       0 |             0 |      1034
+      440 |     +0.0% |       0 |       0 |             0 |      1024
+      450 |     +0.0% |       0 |       0 |             0 |      1014
+      460 |     +0.0% |       0 |       0 |             0 |      1004
+      470 |     +0.0% |       0 |       0 |             0 |       994
+      480 |     +0.0% |       0 |       0 |             0 |       984
+      490 |     +0.0% |       0 |       0 |             0 |       974
+      500 |     +0.0% |       0 |       0 |             0 |       964
+      510 |     +0.0% |       0 |       0 |             0 |       954
+      520 |     +0.0% |       0 |       0 |             0 |       944
+      530 |     +0.0% |       0 |       0 |             0 |       934
+      540 |     +0.0% |       0 |       0 |             0 |       924
+      550 |     +0.0% |       0 |       0 |             0 |       914
+      560 |     +0.0% |       0 |       0 |             0 |       904
+      570 |     +0.0% |       0 |       0 |             0 |       894
+      580 |     +0.0% |       0 |       0 |             0 |       884
+      590 |     +0.0% |       0 |       0 |             0 |       874
+      600 |     +0.0% |       0 |       0 |             0 |       864
+      610 |     +0.0% |       0 |       0 |             0 |       854
+      620 |     +0.0% |       0 |       0 |             0 |       844
+      630 |     +0.0% |       0 |       0 |             0 |       834
+      640 |     +0.0% |       0 |       0 |             0 |       824
+      650 |     +0.0% |       0 |       0 |             0 |       814
+      660 |     +0.0% |       0 |       0 |             0 |       804
+      670 |     +0.0% |       0 |       0 |             0 |       794
+      680 |     +0.0% |       0 |       0 |             0 |       784
+      690 |     +0.0% |       0 |       0 |             0 |       774
+      700 |     +0.0% |       0 |       0 |             0 |       764
+      710 |     +0.0% |       0 |       0 |             0 |       754
+      720 |     +0.0% |       0 |       0 |             0 |       744
+      730 |     +0.0% |       0 |       0 |             0 |       734
+      740 |     +0.0% |       0 |       0 |             0 |       724
+      750 |     +0.0% |       0 |       0 |             0 |       714
+      760 |     +0.0% |       0 |       0 |             0 |       704
+      770 |     +0.0% |       0 |       0 |             0 |       694
+      780 |     +0.0% |       0 |       0 |             0 |       684
+      790 |     +0.0% |       0 |       0 |             0 |       674
+      800 |     +0.0% |       0 |       0 |             0 |       664
+      810 |     +0.0% |       0 |       0 |             0 |       654
+      820 |     +0.0% |       0 |       0 |             0 |       644
+      830 |     +0.0% |       0 |       0 |             0 |       634
+      840 |     +0.0% |       0 |       0 |             0 |       624
+      850 |     +0.0% |       0 |       0 |             0 |       614
+      860 |     +0.0% |       0 |       0 |             0 |       604
+      870 |     +0.0% |       0 |       0 |             0 |       594
+      880 |     +0.0% |       0 |       0 |             0 |       584
+      890 |     +0.0% |       0 |       0 |             0 |       574
+      900 |     +0.0% |       0 |       0 |             0 |       564
+      910 |     +0.0% |       0 |       0 |             0 |       554
+      920 |     +0.0% |       0 |       0 |             0 |       544
+      930 |     +0.0% |       0 |       0 |             0 |       534
+      940 |     +0.0% |       0 |       0 |             0 |       524
+      950 |     +0.0% |       0 |       0 |             0 |       514
+      960 |     +0.0% |       0 |       0 |             0 |       504
+      970 |     +0.0% |       0 |       0 |             0 |       494
+      980 |     +0.0% |       0 |       0 |             0 |       484
+      990 |     +0.0% |       0 |       0 |             0 |       474
+     1000 |     +0.0% |       0 |       0 |             0 |       464
+     1010 |     +0.0% |       0 |       0 |             0 |       454
+     1020 |     +0.0% |       0 |       0 |             0 |       444
+     1030 |     +0.0% |       0 |       0 |             0 |       434
+     1040 |     +0.0% |       0 |       0 |             0 |       424
+     1050 |     +0.0% |       0 |       0 |             0 |       414
+     1060 |     +0.0% |       0 |       0 |             0 |       404
+     1070 |     +0.0% |       0 |       0 |             0 |       394
+     1080 |     +0.0% |       0 |       0 |             0 |       384
+     1090 |     +0.0% |       0 |       0 |             0 |       374
+     1100 |     +0.0% |       0 |       0 |             0 |       364
+     1110 |     +0.0% |       0 |       0 |             0 |       354
+     1120 |     +0.0% |       0 |       0 |             0 |       344
+     1130 |     +0.0% |       0 |       0 |             0 |       334
+     1140 |     +0.0% |       0 |       0 |             0 |       324
+     1150 |     +0.0% |       0 |       0 |             0 |       314
+     1160 |     +0.0% |       0 |       0 |             0 |       304
+     1170 |     +0.0% |       0 |       0 |             0 |       294
+     1180 |     +0.0% |       0 |       0 |             0 |       284
+     1190 |     +0.0% |       0 |       0 |             0 |       274
+     1200 |     +0.0% |       0 |       0 |             0 |       264
+     1210 |     +0.0% |       0 |       0 |             0 |       254
+     1220 |     +0.0% |       0 |       0 |             0 |       244
+     1230 |     +0.0% |       0 |       0 |             0 |       234
+     1240 |     +0.0% |       0 |       0 |             0 |       224
+     1250 |     +0.0% |       0 |       0 |             0 |       214
+     1260 |     +0.0% |       0 |       0 |             0 |       204
+     1270 |     +0.0% |       0 |       0 |             0 |       194
+     1280 |     +0.0% |       0 |       0 |             0 |       184
+     1290 |     +0.0% |       0 |       0 |             0 |       174
+     1300 |     +0.0% |       0 |       0 |             0 |       164
+     1310 |     +0.0% |       0 |       0 |             0 |       154
+     1320 |     +0.0% |       0 |       0 |             0 |       144
+     1330 |     +0.0% |       0 |       0 |             0 |       134
+     1340 |     +0.0% |       0 |       0 |             0 |       124
+     1350 |     +0.0% |       0 |       0 |             0 |       114
+     1360 |     +0.0% |       0 |       0 |             0 |       104
+     1370 |     +0.0% |       0 |       0 |             0 |        94
+     1380 |     +0.0% |       0 |       0 |             0 |        84
+     1390 |     +0.0% |       0 |       0 |             0 |        74
+     1400 |     +0.0% |       0 |       0 |             0 |        64
+     1410 |     +0.0% |       0 |       0 |             0 |        54
+     1420 |     +0.0% |       0 |       0 |             0 |        44
+     1430 |     +0.0% |       0 |       0 |             0 |        34
+     1440 |     +0.0% |       0 |       0 |             0 |        24
+     1450 |     +0.0% |       0 |       0 |             0 |        14
+     1460 |     +0.0% |       0 |       0 |             0 |         4
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+global_route -start_incremental
+detailed_placement
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL            7585.9 u
+legalized HPWL           7585.9 u
+delta HPWL                    0 %
+
+global_route -end_incremental -congestion_report_file /home/DM26_060/booth_mac/phase5_work/orfs/seq/reports/nangate45/booth_mac_seq/s0_03_p1p45/congestion_post_repair_design.rpt
+Repair setup and hold violations...
+repair_timing -verbose -setup_margin 0 -repair_tns 100
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 41 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 41 out of 41 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   TNS      |  Viol  | Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpt
+--------------------------------------------------------------------------------------------------------------
+        0 |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.029 |       -1.0 |     41 | Result[22]$_DFFE_PN0P_/D
+       10 |       0 |       4 |        2 |      2 |     1 |    +1.0% |   -0.044 |       -1.5 |     41 | Result[32]$_DFFE_PN0P_/D
+       20 |       0 |       5 |        6 |      2 |     6 |    +1.3% |   -0.028 |       -0.9 |     41 | R[31]$_DFFE_PN0P_/D
+       30 |       0 |       8 |       12 |      2 |     7 |    +1.7% |   -0.020 |       -0.6 |     41 | Result[29]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+       40 |       0 |      15 |       15 |      2 |     7 |    +2.2% |   -0.015 |       -0.5 |     41 | Result[32]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+       50 |       0 |      25 |       15 |      2 |     7 |    +2.5% |   -0.015 |       -0.5 |     41 | Result[30]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+       60 |       0 |      35 |       15 |      2 |     7 |    +2.8% |   -0.015 |       -0.5 |     41 | Result[21]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+       70 |       0 |      45 |       15 |      2 |     7 |    +3.2% |   -0.015 |       -0.5 |     41 | Result[30]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+       80 |       0 |      55 |       15 |      2 |     7 |    +3.5% |   -0.015 |       -0.5 |     41 | Result[37]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+       90 |       0 |      65 |       15 |      2 |     7 |    +3.8% |   -0.015 |       -0.5 |     41 | Result[36]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+      100 |       0 |      75 |       15 |      2 |     7 |    +4.2% |   -0.015 |       -0.4 |     41 | Result[2]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      110 |       0 |      85 |       15 |      2 |     7 |    +4.7% |   -0.016 |       -0.5 |     41 | Result[17]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+      120 |       0 |      93 |       15 |      3 |     8 |    +5.5% |   -0.017 |       -0.5 |     41 | Result[27]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      127 |       0 |      76 |       15 |      2 |     7 |    +4.2% |   -0.014 |       -0.4 |     41 | Result[6]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      130 |       0 |      78 |       15 |      2 |     7 |    +4.3% |   -0.014 |       -0.5 |     41 | Result[24]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      134 |       0 |      76 |       15 |      2 |     7 |    +4.2% |   -0.014 |       -0.4 |     41 | Result[6]$_DFFE_PN0P_/D
+      138 |       0 |      79 |       15 |      2 |     7 |    +4.3% |   -0.014 |       -0.4 |     39 | Result[6]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      140 |       0 |      80 |       15 |      2 |     7 |    +4.4% |   -0.015 |       -0.4 |     39 | Result[6]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      145 |       0 |      79 |       15 |      2 |     7 |    +4.3% |   -0.014 |       -0.4 |     39 | Result[6]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      150 |       0 |      82 |       15 |      2 |     8 |    +4.8% |   -0.016 |       -0.5 |     39 | Result[28]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      153 |       0 |      79 |       15 |      2 |     7 |    +4.3% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      160 |       0 |      82 |       15 |      3 |     9 |    +5.1% |   -0.019 |       -0.5 |     39 | Result[28]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      160 |       0 |      79 |       15 |      2 |     7 |    +4.3% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      167 |       0 |      79 |       15 |      2 |     7 |    +4.3% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+      170 |       0 |      81 |       15 |      2 |     7 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      176 |       0 |      81 |       15 |      2 |     7 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      180 |       0 |      84 |       15 |      2 |     7 |    +4.8% |   -0.016 |       -0.5 |     39 | Result[28]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      183 |       0 |      81 |       15 |      2 |     7 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[6]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      190 |       0 |      84 |       15 |      2 |    10 |    +4.8% |   -0.016 |       -0.5 |     39 | Result[28]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      192 |       0 |      81 |       15 |      2 |     7 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[6]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      199 |       0 |      81 |       15 |      2 |     7 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+      200 |       0 |      81 |       15 |      2 |     7 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      207 |       0 |      81 |       15 |      2 |     7 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      210 |       0 |      82 |       15 |      2 |     8 |    +4.5% |   -0.015 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      215 |       0 |      81 |       15 |      2 |     7 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      220 |       0 |      82 |       15 |      3 |     9 |    +5.0% |   -0.017 |       -0.5 |     39 | Result[28]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      220 |       0 |      81 |       15 |      2 |     7 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[6]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      228 |       0 |      81 |       15 |      2 |     7 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      230 |       0 |      81 |       15 |      2 |     8 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      236 |       0 |      81 |       15 |      2 |     7 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      240 |       0 |      84 |       15 |      2 |     7 |    +4.8% |   -0.015 |       -0.5 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      243 |       0 |      82 |       15 |      2 |     7 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      249 |       0 |      82 |       15 |      2 |     7 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+      250 |       0 |      82 |       15 |      2 |     7 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      254 |       0 |      82 |       15 |      2 |     7 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[6]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      259 |       0 |      82 |       15 |      2 |     7 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+      260 |       0 |      82 |       15 |      2 |     7 |    +4.4% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      268 |       0 |      83 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+      270 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      277 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+      280 |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      286 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      290 |       0 |      86 |       15 |      2 |     8 |    +4.9% |   -0.016 |       -0.5 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      293 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      300 |       0 |      87 |       15 |      3 |     9 |    +5.3% |   -0.017 |       -0.5 |     39 | Result[28]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      300 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      308 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      310 |       0 |      85 |       15 |      2 |     7 |    +4.8% |   -0.016 |       -0.5 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      314 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      319 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+      320 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      323 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      329 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+      330 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      337 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      340 |       0 |      85 |       15 |      2 |     8 |    +4.8% |   -0.016 |       -0.5 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      345 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      350 |       0 |      87 |       15 |      2 |     8 |    +4.9% |   -0.016 |       -0.5 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      352 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      356 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      360 |       0 |      85 |       15 |      2 |     9 |    +4.8% |   -0.015 |       -0.5 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      360 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      368 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      370 |       0 |      85 |       15 |      2 |     7 |    +4.8% |   -0.016 |       -0.5 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      375 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      380 |       0 |      87 |       15 |      2 |     8 |    +4.9% |   -0.016 |       -0.5 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      382 |       0 |      84 |       15 |      2 |     7 |    +4.5% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      390 |       0 |      90 |       15 |      2 |     8 |    +5.0% |   -0.015 |       -0.5 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      391 |       0 |      85 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      400 |       0 |      91 |       15 |      2 |     9 |    +5.1% |   -0.015 |       -0.5 |     39 | Result[9]$_DFFE_PN0P_/D
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+[WARNING RSZ-0073] driver pin _1710_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1710_/ZN
+[WARNING RSZ-0073] driver pin _1649_/ZN not found in global routes
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1649_/ZN
+      401 |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+      402 |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     38 | Result[9]$_DFFE_PN0P_/D
+     403* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     404* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     405* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     406* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     407* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     408* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     409* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     410* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     410* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     411* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     412* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     413* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     414* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     415* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     416* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     417* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     418* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     419* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     420* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     420* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     421* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     422* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     423* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     424* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     425* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     426* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     427* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     428* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     429* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     430* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     430* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     431* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     432* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     433* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     434* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     435* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     436* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     437* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     438* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     439* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     440* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     440* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+     441* |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+    final |       0 |      86 |       15 |      2 |     7 |    +4.6% |   -0.014 |       -0.4 |     39 | Result[9]$_DFFE_PN0P_/D
+--------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0040] Inserted 15 buffers.
+[INFO RSZ-0051] Resized 86 instances: 86 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 7 instances.
+[INFO RSZ-0049] Cloned 2 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0033] No hold violations found.
+Took 10 seconds: repair_timing -verbose -setup_margin 0 -repair_tns 100
+global_route -start_incremental
+detailed_placement
+Placement Analysis
+---------------------------------
+total displacement         91.5 u
+average displacement        0.1 u
+max displacement            2.8 u
+original HPWL            7800.8 u
+legalized HPWL           7900.6 u
+delta HPWL                    1 %
+
+global_route -end_incremental -congestion_report_file /home/DM26_060/booth_mac/phase5_work/orfs/seq/reports/nangate45/booth_mac_seq/s0_03_p1p45/congestion_post_repair_timing.rpt
+global_route -start_incremental
+global_route -end_incremental -congestion_report_file /home/DM26_060/booth_mac/phase5_work/orfs/seq/reports/nangate45/booth_mac_seq/s0_03_p1p45/congestion_post_recover_power.rpt
+Repair antennas...
+[WARNING GRT-0246] No diode with LEF class CORE ANTENNACELL found.
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Estimate parasitics...
+Report metrics stage 5, global route...
+
+==========================================================================
+global route report_design_area
+--------------------------------------------------------------------------
+Design area 2207 u^2 45% utilization.
+[INFO FLW-0007] clock core_clock period 1.450000
+[INFO FLW-0008] Clock core_clock period 1.393
+[INFO FLW-0009] Clock core_clock slack -0.016
+[INFO FLW-0011] Path endpoint path count 369
+Elapsed time: 0:34.32[h:]min:sec. CPU time: user 63.01 sys 7.50 (205%). Peak memory: 200132KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+5_1_grt                           34            195 aeea5c8258890c273226

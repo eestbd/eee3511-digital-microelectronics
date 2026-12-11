@@ -1,0 +1,27 @@
+DM26_060
+/home/DM26_060
+2026-12-07T21:13:54+0900
+OWN_PROCESSES
+   PID   PPID STAT COMMAND
+ 50295  50276 S    sshd
+ 50297  50295 Ss   bash
+ 50318  50297 R    ps
+PROJECT
+/home/DM26_060/booth_mac
+drwx------. 7 DM26_060 DM26_060 115 Dec  7 01:55 .
+drwx------. 4 DM26_060 DM26_060  46 Dec  7 02:11 evidence
+drwx------. 2 DM26_060 DM26_060  57 Dec  7 01:55 orfs/seq
+drwx------. 2 DM26_060 DM26_060  79 Dec  7 01:55 rtl
+drwx------. 2 DM26_060 DM26_060  36 Dec  7 01:55 tb
+README.md: OK
+rtl/adder.v: OK
+rtl/booth_enc.v: OK
+rtl/booth_mac_seq.v: OK
+tb/tb_booth_mac.v: OK
+orfs/seq/config.mk: OK
+orfs/seq/constraint.sdc: OK
+evidence/phase4/tb_step0_units.v: OK
+evidence/phase4/server_run_suite.sh: OK
+grep: SUITE: No such file or directory
+grep: PASS: No such file or directory
+SSH_EXIT=2

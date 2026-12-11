@@ -1,0 +1,2 @@
+openroad exit = 0
+tee exit = 0

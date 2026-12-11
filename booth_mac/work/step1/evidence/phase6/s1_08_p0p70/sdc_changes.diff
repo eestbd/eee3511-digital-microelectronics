@@ -1,0 +1,11 @@
+--- /home/DM26_060/booth_mac/evidence/phase6_step1/reference/constraint_parent.sdc	2026-12-07 21:43:56.128845743 +0900
++++ /home/DM26_060/booth_mac/step1_work/orfs/seq/constraint.sdc	2026-12-07 22:02:57.853768661 +0900
+@@ -3,7 +3,7 @@
+ 
+ set clk_name      core_clock
+ set clk_port_name clk
+-set clk_period    1.45         ;# ns  <- change only this value
++set clk_period    0.70         ;# ns  <- change only this value
+ set clk_io_pct    0.2
+ 
+ set clk_port [get_ports $clk_port_name]

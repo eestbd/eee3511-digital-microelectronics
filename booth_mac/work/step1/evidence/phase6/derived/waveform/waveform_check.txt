@@ -1,0 +1,10 @@
+Raw actual VCD: C:\Users\super\DigitalMicroelectronics_Project3\booth_mac\work\step1\evidence\phase6\functional\tb.vcd
+SHA256: a7f1518f6c78bbda032f10fd0868e9494335a1430261052e48c050ebfb512fd8
+Timescale: 1ps; last timestamp: 236.000 ns
+Signals: {'clk': 'tb_booth_mac.clk', 'rst_n': 'tb_booth_mac.rst_n', 'in_valid': 'tb_booth_mac.in_valid', 'op': 'tb_booth_mac.op', 'A': 'tb_booth_mac.A', 'B': 'tb_booth_mac.B', 'Result': 'tb_booth_mac.Result', 'out_valid': 'tb_booth_mac.out_valid', 'state': 'tb_booth_mac.dut.state', 'cnt': 'tb_booth_mac.dut.cnt', 'R': 'tb_booth_mac.dut.R'}
+Pre samples: strictly before rising timestamp; post samples: final value at timestamp. Multiple delta updates within one timestamp are settled, not separately observable.
+Accepted rising edges (ns): ['25.000', '125.000']
+out_valid rising transitions (ns): ['115.000', '215.000']
+Observed Result after E9/E19: 81, 91
+Observed R after E0..E10: [0, -3, -15, 81, 81, 81, 81, 81, 81, 81, 0]
+PASS 218 FAIL 0 TOTAL 218

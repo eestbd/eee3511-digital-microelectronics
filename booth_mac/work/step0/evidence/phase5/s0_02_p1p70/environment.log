@@ -1,0 +1,8 @@
+/home/OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+/home/OpenROAD-flow-scripts/tools/install/yosys/bin/yosys
+/usr/bin/klayout
+/usr/bin/make
+v2.0-24135-gb57dad1 
+Yosys 0.57 (git sha1 3aca86049, g++ 11.2.1 -fPIC -O3)
+KLayout 0.30.4
+PYTHON_EXE=unset

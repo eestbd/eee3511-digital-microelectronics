@@ -1,0 +1,5 @@
+rtl/adder.v: OK
+rtl/booth_enc.v: OK
+rtl/booth_mac_seq.v: OK
+tb/tb_booth_mac.v: OK
+orfs/seq/config.mk: OK

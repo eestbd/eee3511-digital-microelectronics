@@ -1,0 +1,444 @@
+===== TRIAL s0_01_p2p00 =====
+PATH C:\Users\super\DigitalMicroelectronics_Project3\booth_mac\work\step0\evidence\phase5\s0_01_p2p00
+STATUS make exit = 0
+STAGE 2_1_floorplan.json
+  hold_ws=0.105656
+    RAW[1] floorplan__timing__hold__ws = 0.105656
+  hold_tns=0
+    RAW[1] floorplan__timing__hold__tns = 0
+  hold_count=NOT_REPORTED
+STAGE 2_2_floorplan_macro.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 2_3_floorplan_tapcell.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 2_4_floorplan_pdn.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 3_1_place_gp_skip_io.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 3_2_place_iop.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 3_3_place_gp.json
+  hold_ws=0.106475
+    RAW[1] globalplace__timing__hold__ws = 0.106475
+  hold_tns=0
+    RAW[1] globalplace__timing__hold__tns = 0
+  hold_count=NOT_REPORTED
+STAGE 3_4_place_resized.json
+  hold_ws=0.106475
+    RAW[1] placeopt__timing__hold__ws = 0.106475
+  hold_tns=0
+    RAW[1] placeopt__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] placeopt__timing__drv__hold_violation_count = 0
+STAGE 3_5_place_dp.json
+  hold_ws=0.107191
+    RAW[1] detailedplace__timing__hold__ws = 0.107191
+  hold_tns=0
+    RAW[1] detailedplace__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] detailedplace__timing__drv__hold_violation_count = 0
+STAGE 4_1_cts.json
+  hold_ws=0.110203
+    RAW[1] cts__timing__hold__ws = 0.110203
+  hold_tns=0
+    RAW[1] cts__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] cts__timing__drv__hold_violation_count = 0
+STAGE 5_1_grt.json
+  hold_ws=0.112626
+    RAW[1] globalroute__timing__hold__ws = 0.112626
+  hold_tns=0
+    RAW[1] globalroute__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] globalroute__timing__drv__hold_violation_count = 0
+STAGE 5_2_route.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 5_3_fillcell.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 6_1_fill.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 6_report.json
+  hold_ws=0.109862
+    RAW[1] finish__timing__hold__ws = 0.109862
+  hold_tns=0
+    RAW[1] finish__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] finish__timing__drv__hold_violation_count = 0
+  FINAL_JSON_ARCHIVE_MATCH=True
+REPAIR LOG 4_1_cts.log
+  4_1_cts.log:71: repair_timing -verbose -setup_margin 0 -repair_tns 100
+  4_1_cts.log:74: [INFO RSZ-0033] No hold violations found.
+  EXPLICIT_HOLD_LINES=1 NO_HOLD_VIOLATIONS_LINES=1
+REPAIR LOG 5_1_grt.log
+  5_1_grt.log:330: Repair setup and hold violations...
+  5_1_grt.log:331: repair_timing -verbose -setup_margin 0 -repair_tns 100
+  5_1_grt.log:334: [INFO RSZ-0033] No hold violations found.
+  EXPLICIT_HOLD_LINES=2 NO_HOLD_VIOLATIONS_LINES=1
+FIRST VS FINAL REPORTED HOLD METRICS
+  hold_ws first reported 2_1_floorplan.json=0.105656
+  hold_ws final 6_report.json=0.109862
+  hold_ws final minus first=0.004206
+  hold_tns first reported 2_1_floorplan.json=0
+  hold_tns final 6_report.json=0
+  hold_tns final minus first=0
+  hold_count first reported 3_4_place_resized.json=0
+  hold_count final 6_report.json=0
+  hold_count final minus first=0
+NEGATIVE_REPORTED_HOLD_SLACK_STAGES=NONE_OBSERVED
+POSITIVE_REPORTED_HOLD_VIOLATION_COUNT_STAGES=NONE_OBSERVED
+STAGES_WITH_MISSING_OR_CONFLICTING_HOLD_WS_OR_COUNT=2_1_floorplan.json,2_2_floorplan_macro.json,2_3_floorplan_tapcell.json,2_4_floorplan_pdn.json,3_1_place_gp_skip_io.json,3_2_place_iop.json,3_3_place_gp.json,5_2_route.json,5_3_fillcell.json,6_1_fill.json
+FINAL_HOLD=PASS (actual signed final metric and count)
+NOTE: A missing stage metric is not zero. Generic repair buffers are not evidence of hold repair. Positive final hold does not establish setup PASS.
+===== TRIAL s0_02_p1p70 =====
+PATH C:\Users\super\DigitalMicroelectronics_Project3\booth_mac\work\step0\evidence\phase5\s0_02_p1p70
+STATUS make exit = 0
+STAGE 2_1_floorplan.json
+  hold_ws=0.105656
+    RAW[1] floorplan__timing__hold__ws = 0.105656
+  hold_tns=0
+    RAW[1] floorplan__timing__hold__tns = 0
+  hold_count=NOT_REPORTED
+STAGE 2_2_floorplan_macro.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 2_3_floorplan_tapcell.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 2_4_floorplan_pdn.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 3_1_place_gp_skip_io.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 3_2_place_iop.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 3_3_place_gp.json
+  hold_ws=0.10647
+    RAW[1] globalplace__timing__hold__ws = 0.10647
+  hold_tns=0
+    RAW[1] globalplace__timing__hold__tns = 0
+  hold_count=NOT_REPORTED
+STAGE 3_4_place_resized.json
+  hold_ws=0.10647
+    RAW[1] placeopt__timing__hold__ws = 0.10647
+  hold_tns=0
+    RAW[1] placeopt__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] placeopt__timing__drv__hold_violation_count = 0
+STAGE 3_5_place_dp.json
+  hold_ws=0.107198
+    RAW[1] detailedplace__timing__hold__ws = 0.107198
+  hold_tns=0
+    RAW[1] detailedplace__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] detailedplace__timing__drv__hold_violation_count = 0
+STAGE 4_1_cts.json
+  hold_ws=0.110191
+    RAW[1] cts__timing__hold__ws = 0.110191
+  hold_tns=0
+    RAW[1] cts__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] cts__timing__drv__hold_violation_count = 0
+STAGE 5_1_grt.json
+  hold_ws=0.111904
+    RAW[1] globalroute__timing__hold__ws = 0.111904
+  hold_tns=0
+    RAW[1] globalroute__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] globalroute__timing__drv__hold_violation_count = 0
+STAGE 5_2_route.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 5_3_fillcell.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 6_1_fill.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 6_report.json
+  hold_ws=0.11001
+    RAW[1] finish__timing__hold__ws = 0.11001
+  hold_tns=0
+    RAW[1] finish__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] finish__timing__drv__hold_violation_count = 0
+  FINAL_JSON_ARCHIVE_MATCH=True
+REPAIR LOG 4_1_cts.log
+  4_1_cts.log:71: repair_timing -verbose -setup_margin 0 -repair_tns 100
+  4_1_cts.log:74: [INFO RSZ-0033] No hold violations found.
+  EXPLICIT_HOLD_LINES=1 NO_HOLD_VIOLATIONS_LINES=1
+REPAIR LOG 5_1_grt.log
+  5_1_grt.log:330: Repair setup and hold violations...
+  5_1_grt.log:331: repair_timing -verbose -setup_margin 0 -repair_tns 100
+  5_1_grt.log:334: [INFO RSZ-0033] No hold violations found.
+  EXPLICIT_HOLD_LINES=2 NO_HOLD_VIOLATIONS_LINES=1
+FIRST VS FINAL REPORTED HOLD METRICS
+  hold_ws first reported 2_1_floorplan.json=0.105656
+  hold_ws final 6_report.json=0.11001
+  hold_ws final minus first=0.004354
+  hold_tns first reported 2_1_floorplan.json=0
+  hold_tns final 6_report.json=0
+  hold_tns final minus first=0
+  hold_count first reported 3_4_place_resized.json=0
+  hold_count final 6_report.json=0
+  hold_count final minus first=0
+NEGATIVE_REPORTED_HOLD_SLACK_STAGES=NONE_OBSERVED
+POSITIVE_REPORTED_HOLD_VIOLATION_COUNT_STAGES=NONE_OBSERVED
+STAGES_WITH_MISSING_OR_CONFLICTING_HOLD_WS_OR_COUNT=2_1_floorplan.json,2_2_floorplan_macro.json,2_3_floorplan_tapcell.json,2_4_floorplan_pdn.json,3_1_place_gp_skip_io.json,3_2_place_iop.json,3_3_place_gp.json,5_2_route.json,5_3_fillcell.json,6_1_fill.json
+FINAL_HOLD=PASS (actual signed final metric and count)
+NOTE: A missing stage metric is not zero. Generic repair buffers are not evidence of hold repair. Positive final hold does not establish setup PASS.
+===== TRIAL s0_03_p1p45 =====
+PATH C:\Users\super\DigitalMicroelectronics_Project3\booth_mac\work\step0\evidence\phase5\s0_03_p1p45
+STATUS make exit = 0
+STAGE 2_1_floorplan.json
+  hold_ws=0.105656
+    RAW[1] floorplan__timing__hold__ws = 0.105656
+  hold_tns=0
+    RAW[1] floorplan__timing__hold__tns = 0
+  hold_count=NOT_REPORTED
+STAGE 2_2_floorplan_macro.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 2_3_floorplan_tapcell.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 2_4_floorplan_pdn.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 3_1_place_gp_skip_io.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 3_2_place_iop.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 3_3_place_gp.json
+  hold_ws=0.10656
+    RAW[1] globalplace__timing__hold__ws = 0.10656
+  hold_tns=0
+    RAW[1] globalplace__timing__hold__tns = 0
+  hold_count=NOT_REPORTED
+STAGE 3_4_place_resized.json
+  hold_ws=0.10656
+    RAW[1] placeopt__timing__hold__ws = 0.10656
+  hold_tns=0
+    RAW[1] placeopt__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] placeopt__timing__drv__hold_violation_count = 0
+STAGE 3_5_place_dp.json
+  hold_ws=0.107855
+    RAW[1] detailedplace__timing__hold__ws = 0.107855
+  hold_tns=0
+    RAW[1] detailedplace__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] detailedplace__timing__drv__hold_violation_count = 0
+STAGE 4_1_cts.json
+  hold_ws=0.111327
+    RAW[1] cts__timing__hold__ws = 0.111327
+  hold_tns=0
+    RAW[1] cts__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] cts__timing__drv__hold_violation_count = 0
+STAGE 5_1_grt.json
+  hold_ws=0.111006
+    RAW[1] globalroute__timing__hold__ws = 0.111006
+  hold_tns=0
+    RAW[1] globalroute__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] globalroute__timing__drv__hold_violation_count = 0
+STAGE 5_2_route.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 5_3_fillcell.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 6_1_fill.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 6_report.json
+  hold_ws=0.111559
+    RAW[1] finish__timing__hold__ws = 0.111559
+  hold_tns=0
+    RAW[1] finish__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] finish__timing__drv__hold_violation_count = 0
+  FINAL_JSON_ARCHIVE_MATCH=True
+REPAIR LOG 4_1_cts.log
+  4_1_cts.log:71: repair_timing -verbose -setup_margin 0 -repair_tns 100
+  4_1_cts.log:118: [GENERIC TIMING REPAIR, NO HOLD ATTRIBUTION] [INFO RSZ-0051] Resized 7 instances: 7 up, 0 up match, 0 down, 0 VT
+  4_1_cts.log:119: [GENERIC TIMING REPAIR, NO HOLD ATTRIBUTION] [INFO RSZ-0043] Swapped pins on 1 instances.
+  4_1_cts.log:120: [INFO RSZ-0033] No hold violations found.
+  EXPLICIT_HOLD_LINES=1 NO_HOLD_VIOLATIONS_LINES=1
+REPAIR LOG 5_1_grt.log
+  5_1_grt.log:334: Repair setup and hold violations...
+  5_1_grt.log:335: repair_timing -verbose -setup_margin 0 -repair_tns 100
+  5_1_grt.log:1653: [GENERIC TIMING REPAIR, NO HOLD ATTRIBUTION] [INFO RSZ-0040] Inserted 15 buffers.
+  5_1_grt.log:1654: [GENERIC TIMING REPAIR, NO HOLD ATTRIBUTION] [INFO RSZ-0051] Resized 86 instances: 86 up, 0 up match, 0 down, 0 VT
+  5_1_grt.log:1655: [GENERIC TIMING REPAIR, NO HOLD ATTRIBUTION] [INFO RSZ-0043] Swapped pins on 7 instances.
+  5_1_grt.log:1656: [GENERIC TIMING REPAIR, NO HOLD ATTRIBUTION] [INFO RSZ-0049] Cloned 2 instances.
+  5_1_grt.log:1658: [INFO RSZ-0033] No hold violations found.
+  5_1_grt.log:1659: Took 10 seconds: repair_timing -verbose -setup_margin 0 -repair_tns 100
+  EXPLICIT_HOLD_LINES=2 NO_HOLD_VIOLATIONS_LINES=1
+FIRST VS FINAL REPORTED HOLD METRICS
+  hold_ws first reported 2_1_floorplan.json=0.105656
+  hold_ws final 6_report.json=0.111559
+  hold_ws final minus first=0.005903
+  hold_tns first reported 2_1_floorplan.json=0
+  hold_tns final 6_report.json=0
+  hold_tns final minus first=0
+  hold_count first reported 3_4_place_resized.json=0
+  hold_count final 6_report.json=0
+  hold_count final minus first=0
+NEGATIVE_REPORTED_HOLD_SLACK_STAGES=NONE_OBSERVED
+POSITIVE_REPORTED_HOLD_VIOLATION_COUNT_STAGES=NONE_OBSERVED
+STAGES_WITH_MISSING_OR_CONFLICTING_HOLD_WS_OR_COUNT=2_1_floorplan.json,2_2_floorplan_macro.json,2_3_floorplan_tapcell.json,2_4_floorplan_pdn.json,3_1_place_gp_skip_io.json,3_2_place_iop.json,3_3_place_gp.json,5_2_route.json,5_3_fillcell.json,6_1_fill.json
+FINAL_HOLD=PASS (actual signed final metric and count)
+NOTE: A missing stage metric is not zero. Generic repair buffers are not evidence of hold repair. Positive final hold does not establish setup PASS.
+===== TRIAL s0_04_p1p40 =====
+PATH C:\Users\super\DigitalMicroelectronics_Project3\booth_mac\work\step0\evidence\phase5\s0_04_p1p40
+STATUS make exit = 0
+STAGE 2_1_floorplan.json
+  hold_ws=0.105656
+    RAW[1] floorplan__timing__hold__ws = 0.105656
+  hold_tns=0
+    RAW[1] floorplan__timing__hold__tns = 0
+  hold_count=NOT_REPORTED
+STAGE 2_2_floorplan_macro.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 2_3_floorplan_tapcell.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 2_4_floorplan_pdn.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 3_1_place_gp_skip_io.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 3_2_place_iop.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 3_3_place_gp.json
+  hold_ws=0.106558
+    RAW[1] globalplace__timing__hold__ws = 0.106558
+  hold_tns=0
+    RAW[1] globalplace__timing__hold__tns = 0
+  hold_count=NOT_REPORTED
+STAGE 3_4_place_resized.json
+  hold_ws=0.106558
+    RAW[1] placeopt__timing__hold__ws = 0.106558
+  hold_tns=0
+    RAW[1] placeopt__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] placeopt__timing__drv__hold_violation_count = 0
+STAGE 3_5_place_dp.json
+  hold_ws=0.107287
+    RAW[1] detailedplace__timing__hold__ws = 0.107287
+  hold_tns=0
+    RAW[1] detailedplace__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] detailedplace__timing__drv__hold_violation_count = 0
+STAGE 4_1_cts.json
+  hold_ws=0.110296
+    RAW[1] cts__timing__hold__ws = 0.110296
+  hold_tns=0
+    RAW[1] cts__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] cts__timing__drv__hold_violation_count = 0
+STAGE 5_1_grt.json
+  hold_ws=0.111554
+    RAW[1] globalroute__timing__hold__ws = 0.111554
+  hold_tns=0
+    RAW[1] globalroute__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] globalroute__timing__drv__hold_violation_count = 0
+STAGE 5_2_route.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 5_3_fillcell.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 6_1_fill.json
+  hold_ws=NOT_REPORTED
+  hold_tns=NOT_REPORTED
+  hold_count=NOT_REPORTED
+STAGE 6_report.json
+  hold_ws=0.11004
+    RAW[1] finish__timing__hold__ws = 0.11004
+  hold_tns=0
+    RAW[1] finish__timing__hold__tns = 0
+  hold_count=0
+    RAW[1] finish__timing__drv__hold_violation_count = 0
+  FINAL_JSON_ARCHIVE_MATCH=True
+REPAIR LOG 4_1_cts.log
+  4_1_cts.log:71: repair_timing -verbose -setup_margin 0 -repair_tns 100
+  4_1_cts.log:203: [GENERIC TIMING REPAIR, NO HOLD ATTRIBUTION] [INFO RSZ-0040] Inserted 4 buffers.
+  4_1_cts.log:204: [GENERIC TIMING REPAIR, NO HOLD ATTRIBUTION] [INFO RSZ-0051] Resized 49 instances: 49 up, 0 up match, 0 down, 0 VT
+  4_1_cts.log:205: [GENERIC TIMING REPAIR, NO HOLD ATTRIBUTION] [INFO RSZ-0043] Swapped pins on 9 instances.
+  4_1_cts.log:206: [GENERIC TIMING REPAIR, NO HOLD ATTRIBUTION] [INFO RSZ-0049] Cloned 2 instances.
+  4_1_cts.log:208: [INFO RSZ-0033] No hold violations found.
+  4_1_cts.log:209: Took 8 seconds: repair_timing -verbose -setup_margin 0 -repair_tns 100
+  EXPLICIT_HOLD_LINES=1 NO_HOLD_VIOLATIONS_LINES=1
+REPAIR LOG 5_1_grt.log
+  5_1_grt.log:340: Repair setup and hold violations...
+  5_1_grt.log:341: repair_timing -verbose -setup_margin 0 -repair_tns 100
+  5_1_grt.log:1470: [GENERIC TIMING REPAIR, NO HOLD ATTRIBUTION] [INFO RSZ-0051] Resized 38 instances: 38 up, 0 up match, 0 down, 0 VT
+  5_1_grt.log:1471: [GENERIC TIMING REPAIR, NO HOLD ATTRIBUTION] [INFO RSZ-0043] Swapped pins on 6 instances.
+  5_1_grt.log:1473: [INFO RSZ-0033] No hold violations found.
+  5_1_grt.log:1474: Took 8 seconds: repair_timing -verbose -setup_margin 0 -repair_tns 100
+  EXPLICIT_HOLD_LINES=2 NO_HOLD_VIOLATIONS_LINES=1
+FIRST VS FINAL REPORTED HOLD METRICS
+  hold_ws first reported 2_1_floorplan.json=0.105656
+  hold_ws final 6_report.json=0.11004
+  hold_ws final minus first=0.004384
+  hold_tns first reported 2_1_floorplan.json=0
+  hold_tns final 6_report.json=0
+  hold_tns final minus first=0
+  hold_count first reported 3_4_place_resized.json=0
+  hold_count final 6_report.json=0
+  hold_count final minus first=0
+NEGATIVE_REPORTED_HOLD_SLACK_STAGES=NONE_OBSERVED
+POSITIVE_REPORTED_HOLD_VIOLATION_COUNT_STAGES=NONE_OBSERVED
+STAGES_WITH_MISSING_OR_CONFLICTING_HOLD_WS_OR_COUNT=2_1_floorplan.json,2_2_floorplan_macro.json,2_3_floorplan_tapcell.json,2_4_floorplan_pdn.json,3_1_place_gp_skip_io.json,3_2_place_iop.json,3_3_place_gp.json,5_2_route.json,5_3_fillcell.json,6_1_fill.json
+FINAL_HOLD=PASS (actual signed final metric and count)
+NOTE: A missing stage metric is not zero. Generic repair buffers are not evidence of hold repair. Positive final hold does not establish setup PASS.
+python exit=0

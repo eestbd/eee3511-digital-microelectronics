@@ -1,0 +1,11 @@
+OpenROAD v2.0-24135-gb57dad1 
+Features included (+) or not (-): +GPU -GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+read_liberty /home/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db /home/DM26_060/booth_mac/phase5_work/orfs/seq/results/nangate45/booth_mac_seq/s0_02_p1p70/2_3_floorplan_tapcell.odb
+[INFO PDN-0001] Inserting grid: grid
+Elapsed time: 0:00.59[h:]min:sec. CPU time: user 0.54 sys 0.04 (100%). Peak memory: 67096KB.
+Log                        Elapsed/s Peak Memory/MB  sha1sum .odb [0:20)
+2_4_floorplan_pdn                  0             65 1bf2ca94d56f30ee7176

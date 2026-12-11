@@ -1,0 +1,543 @@
+
+==========================================================================
+global route report_tns
+--------------------------------------------------------------------------
+tns max 0.00
+
+==========================================================================
+global route report_wns
+--------------------------------------------------------------------------
+wns max 0.00
+
+==========================================================================
+global route report_worst_slack
+--------------------------------------------------------------------------
+worst slack max 0.00
+
+==========================================================================
+global route report_clock_min_period
+--------------------------------------------------------------------------
+core_clock period_min = 0.70 fmax = 1432.16
+
+==========================================================================
+global route report_clock_skew
+--------------------------------------------------------------------------
+Clock core_clock
+   0.11 source latency R[21]$_DFFE_PN0P_/CK ^
+  -0.11 target latency Result[34]$_DFFE_PN0P_/CK ^
+   0.00 CRPR
+--------------
+  -0.00 setup skew
+
+
+==========================================================================
+global route report_checks -path_delay min
+--------------------------------------------------------------------------
+Startpoint: A[0] (input port clocked by core_clock)
+Endpoint: S[0]$_DFFE_PN0P_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (propagated)
+                          0.14    0.14 ^ input external delay
+     1    1.19    0.00    0.00    0.14 ^ A[0] (in)
+                                         A[0] (net)
+                  0.00    0.00    0.14 ^ input1/A (BUF_X1)
+     1    1.88    0.01    0.02    0.16 ^ input1/Z (BUF_X1)
+                                         net1 (net)
+                  0.01    0.00    0.16 ^ _3208_/A2 (NAND2_X1)
+     1    1.66    0.01    0.01    0.17 v _3208_/ZN (NAND2_X1)
+                                         _0894_ (net)
+                  0.01    0.00    0.17 v _3210_/A (OAI21_X1)
+     1    1.35    0.01    0.02    0.19 ^ _3210_/ZN (OAI21_X1)
+                                         _0096_ (net)
+                  0.01    0.00    0.19 ^ S[0]$_DFFE_PN0P_/D (DFFR_X1)
+                                  0.19   data arrival time
+
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock source latency
+     1    9.14    0.00    0.00    0.00 ^ clk (in)
+                                         clk (net)
+                  0.00    0.00    0.00 ^ clkbuf_0_clk/A (CLKBUF_X3)
+    16   41.04    0.03    0.06    0.06 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+                                         clknet_0_clk (net)
+                  0.03    0.00    0.06 ^ clkbuf_4_2_0_clk/A (CLKBUF_X3)
+    13   17.57    0.02    0.05    0.11 ^ clkbuf_4_2_0_clk/Z (CLKBUF_X3)
+                                         clknet_4_2_0_clk (net)
+                  0.02    0.00    0.11 ^ S[0]$_DFFE_PN0P_/CK (DFFR_X1)
+                          0.00    0.11   clock reconvergence pessimism
+                          0.01    0.12   library hold time
+                                  0.12   data required time
+-----------------------------------------------------------------------------
+                                  0.12   data required time
+                                 -0.19   data arrival time
+-----------------------------------------------------------------------------
+                                  0.07   slack (MET)
+
+
+
+==========================================================================
+global route report_checks -path_delay max
+--------------------------------------------------------------------------
+Startpoint: op_r[0]$_DFFE_PN0P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: Result[19]$_DFFE_PN0P_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock source latency
+     1    9.14    0.00    0.00    0.00 ^ clk (in)
+                                         clk (net)
+                  0.00    0.00    0.00 ^ clkbuf_0_clk/A (CLKBUF_X3)
+    16   41.04    0.03    0.06    0.06 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+                                         clknet_0_clk (net)
+                  0.03    0.00    0.06 ^ clkbuf_4_12_0_clk/A (CLKBUF_X3)
+     8   15.32    0.02    0.05    0.11 ^ clkbuf_4_12_0_clk/Z (CLKBUF_X3)
+                                         clknet_4_12_0_clk (net)
+                  0.02    0.00    0.11 ^ op_r[0]$_DFFE_PN0P_/CK (DFFR_X1)
+     2   13.98    0.03    0.13    0.24 ^ op_r[0]$_DFFE_PN0P_/Q (DFFR_X1)
+                                         op_r[0] (net)
+                  0.03    0.00    0.24 ^ _2386_/A (INV_X8)
+     2    7.08    0.01    0.01    0.25 v _2386_/ZN (INV_X8)
+                                         _1596_ (net)
+                  0.01    0.00    0.25 v _2388_/A1 (NAND2_X4)
+     6   32.72    0.02    0.03    0.28 ^ _2388_/ZN (NAND2_X4)
+                                         _1598_ (net)
+                  0.02    0.00    0.28 ^ place326/A (BUF_X8)
+    10   30.33    0.01    0.03    0.31 ^ place326/Z (BUF_X8)
+                                         net326 (net)
+                  0.01    0.00    0.31 ^ _2476_/A (XNOR2_X1)
+     1    1.91    0.02    0.04    0.35 ^ _2476_/ZN (XNOR2_X1)
+                                         _0202_ (net)
+                  0.02    0.00    0.35 ^ _2478_/A1 (NAND2_X1)
+     1    3.48    0.01    0.02    0.37 v _2478_/ZN (NAND2_X1)
+                                         _0204_ (net)
+                  0.01    0.00    0.37 v _2479_/A2 (NAND2_X2)
+     4    9.96    0.02    0.03    0.40 ^ _2479_/ZN (NAND2_X2)
+                                         _0205_ (net)
+                  0.02    0.00    0.40 ^ _2480_/A (INV_X2)
+     1    3.42    0.01    0.01    0.41 v _2480_/ZN (INV_X2)
+                                         _0206_ (net)
+                  0.01    0.00    0.41 v _2481_/A2 (NAND2_X2)
+     2    5.18    0.01    0.02    0.42 ^ _2481_/ZN (NAND2_X2)
+                                         _0207_ (net)
+                  0.01    0.00    0.43 ^ _2482_/A (INV_X2)
+     2    3.22    0.00    0.01    0.43 v _2482_/ZN (INV_X2)
+                                         _0208_ (net)
+                  0.00    0.00    0.43 v _2552_/B1 (AOI21_X1)
+     1    2.14    0.02    0.03    0.46 ^ _2552_/ZN (AOI21_X1)
+                                         _0278_ (net)
+                  0.02    0.00    0.46 ^ _2553_/A2 (NAND2_X1)
+     1    1.81    0.01    0.02    0.48 v _2553_/ZN (NAND2_X1)
+                                         _0279_ (net)
+                  0.01    0.00    0.48 v _2554_/A (INV_X1)
+     1    7.02    0.02    0.03    0.50 ^ _2554_/ZN (INV_X1)
+                                         _0280_ (net)
+                  0.02    0.00    0.50 ^ _2555_/A2 (NAND2_X2)
+     2    2.96    0.01    0.02    0.52 v _2555_/ZN (NAND2_X2)
+                                         _0281_ (net)
+                  0.01    0.00    0.52 v place300/A (BUF_X1)
+     4    7.31    0.01    0.03    0.55 v place300/Z (BUF_X1)
+                                         net300 (net)
+                  0.01    0.00    0.55 v _2877_/A1 (NOR2_X1)
+     2    5.12    0.03    0.04    0.59 ^ _2877_/ZN (NOR2_X1)
+                                         _0596_ (net)
+                  0.03    0.00    0.59 ^ _2878_/A (INV_X1)
+     2    3.23    0.01    0.01    0.61 v _2878_/ZN (INV_X1)
+                                         _0597_ (net)
+                  0.01    0.00    0.61 v _2880_/A1 (NAND2_X1)
+     2    3.56    0.01    0.02    0.63 ^ _2880_/ZN (NAND2_X1)
+                                         _0599_ (net)
+                  0.01    0.00    0.63 ^ _2889_/A1 (NAND2_X1)
+     2    3.98    0.01    0.02    0.65 v _2889_/ZN (NAND2_X1)
+                                         _0607_ (net)
+                  0.01    0.00    0.65 v _2909_/A1 (NAND2_X1)
+     1    1.85    0.01    0.02    0.66 ^ _2909_/ZN (NAND2_X1)
+                                         _0625_ (net)
+                  0.01    0.00    0.66 ^ _2912_/A1 (NAND2_X1)
+     1    2.23    0.01    0.01    0.68 v _2912_/ZN (NAND2_X1)
+                                         _0628_ (net)
+                  0.01    0.00    0.68 v _2914_/A (XNOR2_X1)
+     1    3.55    0.01    0.04    0.72 v _2914_/ZN (XNOR2_X1)
+                                         _0630_ (net)
+                  0.01    0.00    0.72 v _2915_/A3 (NAND3_X2)
+     1    1.74    0.01    0.02    0.74 ^ _2915_/ZN (NAND3_X2)
+                                         _0631_ (net)
+                  0.01    0.00    0.74 ^ _2917_/A1 (NAND2_X1)
+     1    3.23    0.01    0.02    0.75 v _2917_/ZN (NAND2_X1)
+                                         _0633_ (net)
+                  0.01    0.00    0.75 v _2921_/B1 (AOI21_X2)
+     1    1.68    0.02    0.02    0.77 ^ _2921_/ZN (AOI21_X2)
+                                         _0066_ (net)
+                  0.02    0.00    0.77 ^ Result[19]$_DFFE_PN0P_/D (DFFR_X1)
+                                  0.77   data arrival time
+
+                          0.70    0.70   clock core_clock (rise edge)
+                          0.00    0.70   clock source latency
+     1    9.14    0.00    0.00    0.70 ^ clk (in)
+                                         clk (net)
+                  0.00    0.00    0.70 ^ clkbuf_0_clk/A (CLKBUF_X3)
+    16   41.04    0.03    0.06    0.76 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+                                         clknet_0_clk (net)
+                  0.03    0.00    0.76 ^ clkbuf_4_7_0_clk/A (CLKBUF_X3)
+     8   17.56    0.02    0.05    0.81 ^ clkbuf_4_7_0_clk/Z (CLKBUF_X3)
+                                         clknet_4_7_0_clk (net)
+                  0.02    0.00    0.81 ^ Result[19]$_DFFE_PN0P_/CK (DFFR_X1)
+                          0.00    0.81   clock reconvergence pessimism
+                         -0.03    0.78   library setup time
+                                  0.78   data required time
+-----------------------------------------------------------------------------
+                                  0.78   data required time
+                                 -0.77   data arrival time
+-----------------------------------------------------------------------------
+                                  0.00   slack (MET)
+
+
+
+==========================================================================
+global route report_checks -unconstrained
+--------------------------------------------------------------------------
+Startpoint: op_r[0]$_DFFE_PN0P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: Result[19]$_DFFE_PN0P_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock source latency
+     1    9.14    0.00    0.00    0.00 ^ clk (in)
+                                         clk (net)
+                  0.00    0.00    0.00 ^ clkbuf_0_clk/A (CLKBUF_X3)
+    16   41.04    0.03    0.06    0.06 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+                                         clknet_0_clk (net)
+                  0.03    0.00    0.06 ^ clkbuf_4_12_0_clk/A (CLKBUF_X3)
+     8   15.32    0.02    0.05    0.11 ^ clkbuf_4_12_0_clk/Z (CLKBUF_X3)
+                                         clknet_4_12_0_clk (net)
+                  0.02    0.00    0.11 ^ op_r[0]$_DFFE_PN0P_/CK (DFFR_X1)
+     2   13.98    0.03    0.13    0.24 ^ op_r[0]$_DFFE_PN0P_/Q (DFFR_X1)
+                                         op_r[0] (net)
+                  0.03    0.00    0.24 ^ _2386_/A (INV_X8)
+     2    7.08    0.01    0.01    0.25 v _2386_/ZN (INV_X8)
+                                         _1596_ (net)
+                  0.01    0.00    0.25 v _2388_/A1 (NAND2_X4)
+     6   32.72    0.02    0.03    0.28 ^ _2388_/ZN (NAND2_X4)
+                                         _1598_ (net)
+                  0.02    0.00    0.28 ^ place326/A (BUF_X8)
+    10   30.33    0.01    0.03    0.31 ^ place326/Z (BUF_X8)
+                                         net326 (net)
+                  0.01    0.00    0.31 ^ _2476_/A (XNOR2_X1)
+     1    1.91    0.02    0.04    0.35 ^ _2476_/ZN (XNOR2_X1)
+                                         _0202_ (net)
+                  0.02    0.00    0.35 ^ _2478_/A1 (NAND2_X1)
+     1    3.48    0.01    0.02    0.37 v _2478_/ZN (NAND2_X1)
+                                         _0204_ (net)
+                  0.01    0.00    0.37 v _2479_/A2 (NAND2_X2)
+     4    9.96    0.02    0.03    0.40 ^ _2479_/ZN (NAND2_X2)
+                                         _0205_ (net)
+                  0.02    0.00    0.40 ^ _2480_/A (INV_X2)
+     1    3.42    0.01    0.01    0.41 v _2480_/ZN (INV_X2)
+                                         _0206_ (net)
+                  0.01    0.00    0.41 v _2481_/A2 (NAND2_X2)
+     2    5.18    0.01    0.02    0.42 ^ _2481_/ZN (NAND2_X2)
+                                         _0207_ (net)
+                  0.01    0.00    0.43 ^ _2482_/A (INV_X2)
+     2    3.22    0.00    0.01    0.43 v _2482_/ZN (INV_X2)
+                                         _0208_ (net)
+                  0.00    0.00    0.43 v _2552_/B1 (AOI21_X1)
+     1    2.14    0.02    0.03    0.46 ^ _2552_/ZN (AOI21_X1)
+                                         _0278_ (net)
+                  0.02    0.00    0.46 ^ _2553_/A2 (NAND2_X1)
+     1    1.81    0.01    0.02    0.48 v _2553_/ZN (NAND2_X1)
+                                         _0279_ (net)
+                  0.01    0.00    0.48 v _2554_/A (INV_X1)
+     1    7.02    0.02    0.03    0.50 ^ _2554_/ZN (INV_X1)
+                                         _0280_ (net)
+                  0.02    0.00    0.50 ^ _2555_/A2 (NAND2_X2)
+     2    2.96    0.01    0.02    0.52 v _2555_/ZN (NAND2_X2)
+                                         _0281_ (net)
+                  0.01    0.00    0.52 v place300/A (BUF_X1)
+     4    7.31    0.01    0.03    0.55 v place300/Z (BUF_X1)
+                                         net300 (net)
+                  0.01    0.00    0.55 v _2877_/A1 (NOR2_X1)
+     2    5.12    0.03    0.04    0.59 ^ _2877_/ZN (NOR2_X1)
+                                         _0596_ (net)
+                  0.03    0.00    0.59 ^ _2878_/A (INV_X1)
+     2    3.23    0.01    0.01    0.61 v _2878_/ZN (INV_X1)
+                                         _0597_ (net)
+                  0.01    0.00    0.61 v _2880_/A1 (NAND2_X1)
+     2    3.56    0.01    0.02    0.63 ^ _2880_/ZN (NAND2_X1)
+                                         _0599_ (net)
+                  0.01    0.00    0.63 ^ _2889_/A1 (NAND2_X1)
+     2    3.98    0.01    0.02    0.65 v _2889_/ZN (NAND2_X1)
+                                         _0607_ (net)
+                  0.01    0.00    0.65 v _2909_/A1 (NAND2_X1)
+     1    1.85    0.01    0.02    0.66 ^ _2909_/ZN (NAND2_X1)
+                                         _0625_ (net)
+                  0.01    0.00    0.66 ^ _2912_/A1 (NAND2_X1)
+     1    2.23    0.01    0.01    0.68 v _2912_/ZN (NAND2_X1)
+                                         _0628_ (net)
+                  0.01    0.00    0.68 v _2914_/A (XNOR2_X1)
+     1    3.55    0.01    0.04    0.72 v _2914_/ZN (XNOR2_X1)
+                                         _0630_ (net)
+                  0.01    0.00    0.72 v _2915_/A3 (NAND3_X2)
+     1    1.74    0.01    0.02    0.74 ^ _2915_/ZN (NAND3_X2)
+                                         _0631_ (net)
+                  0.01    0.00    0.74 ^ _2917_/A1 (NAND2_X1)
+     1    3.23    0.01    0.02    0.75 v _2917_/ZN (NAND2_X1)
+                                         _0633_ (net)
+                  0.01    0.00    0.75 v _2921_/B1 (AOI21_X2)
+     1    1.68    0.02    0.02    0.77 ^ _2921_/ZN (AOI21_X2)
+                                         _0066_ (net)
+                  0.02    0.00    0.77 ^ Result[19]$_DFFE_PN0P_/D (DFFR_X1)
+                                  0.77   data arrival time
+
+                          0.70    0.70   clock core_clock (rise edge)
+                          0.00    0.70   clock source latency
+     1    9.14    0.00    0.00    0.70 ^ clk (in)
+                                         clk (net)
+                  0.00    0.00    0.70 ^ clkbuf_0_clk/A (CLKBUF_X3)
+    16   41.04    0.03    0.06    0.76 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+                                         clknet_0_clk (net)
+                  0.03    0.00    0.76 ^ clkbuf_4_7_0_clk/A (CLKBUF_X3)
+     8   17.56    0.02    0.05    0.81 ^ clkbuf_4_7_0_clk/Z (CLKBUF_X3)
+                                         clknet_4_7_0_clk (net)
+                  0.02    0.00    0.81 ^ Result[19]$_DFFE_PN0P_/CK (DFFR_X1)
+                          0.00    0.81   clock reconvergence pessimism
+                         -0.03    0.78   library setup time
+                                  0.78   data required time
+-----------------------------------------------------------------------------
+                                  0.78   data required time
+                                 -0.77   data arrival time
+-----------------------------------------------------------------------------
+                                  0.00   slack (MET)
+
+
+
+==========================================================================
+global route report_check_types -max_slew -max_cap -max_fanout -violators
+--------------------------------------------------------------------------
+
+==========================================================================
+global route max_slew_check_slack
+--------------------------------------------------------------------------
+0.09237853437662125
+
+==========================================================================
+global route max_slew_check_limit
+--------------------------------------------------------------------------
+0.1985349953174591
+
+==========================================================================
+global route max_slew_check_slack_limit
+--------------------------------------------------------------------------
+0.4653
+
+==========================================================================
+global route max_fanout_check_slack
+--------------------------------------------------------------------------
+1.0000000150474662e+30
+
+==========================================================================
+global route max_fanout_check_limit
+--------------------------------------------------------------------------
+1.0000000150474662e+30
+
+==========================================================================
+global route max_capacitance_check_slack
+--------------------------------------------------------------------------
+13.622875213623047
+
+==========================================================================
+global route max_capacitance_check_limit
+--------------------------------------------------------------------------
+60.65370559692383
+
+==========================================================================
+global route max_capacitance_check_slack_limit
+--------------------------------------------------------------------------
+0.2246
+
+==========================================================================
+global route max_slew_violation_count
+--------------------------------------------------------------------------
+max slew violation count 0
+
+==========================================================================
+global route max_fanout_violation_count
+--------------------------------------------------------------------------
+max fanout violation count 0
+
+==========================================================================
+global route max_cap_violation_count
+--------------------------------------------------------------------------
+max cap violation count 0
+
+==========================================================================
+global route setup_violation_count
+--------------------------------------------------------------------------
+setup violation count 0
+
+==========================================================================
+global route hold_violation_count
+--------------------------------------------------------------------------
+hold violation count 0
+
+==========================================================================
+global route report_checks -path_delay max reg to reg
+--------------------------------------------------------------------------
+Startpoint: op_r[0]$_DFFE_PN0P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: Result[19]$_DFFE_PN0P_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.06    0.06 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.05    0.11 ^ clkbuf_4_12_0_clk/Z (CLKBUF_X3)
+   0.00    0.11 ^ op_r[0]$_DFFE_PN0P_/CK (DFFR_X1)
+   0.13    0.24 ^ op_r[0]$_DFFE_PN0P_/Q (DFFR_X1)
+   0.01    0.25 v _2386_/ZN (INV_X8)
+   0.03    0.28 ^ _2388_/ZN (NAND2_X4)
+   0.03    0.31 ^ place326/Z (BUF_X8)
+   0.04    0.35 ^ _2476_/ZN (XNOR2_X1)
+   0.02    0.37 v _2478_/ZN (NAND2_X1)
+   0.03    0.40 ^ _2479_/ZN (NAND2_X2)
+   0.01    0.41 v _2480_/ZN (INV_X2)
+   0.02    0.42 ^ _2481_/ZN (NAND2_X2)
+   0.01    0.43 v _2482_/ZN (INV_X2)
+   0.03    0.46 ^ _2552_/ZN (AOI21_X1)
+   0.02    0.48 v _2553_/ZN (NAND2_X1)
+   0.03    0.50 ^ _2554_/ZN (INV_X1)
+   0.02    0.52 v _2555_/ZN (NAND2_X2)
+   0.04    0.55 v place300/Z (BUF_X1)
+   0.04    0.59 ^ _2877_/ZN (NOR2_X1)
+   0.01    0.61 v _2878_/ZN (INV_X1)
+   0.02    0.63 ^ _2880_/ZN (NAND2_X1)
+   0.02    0.65 v _2889_/ZN (NAND2_X1)
+   0.02    0.66 ^ _2909_/ZN (NAND2_X1)
+   0.01    0.68 v _2912_/ZN (NAND2_X1)
+   0.04    0.72 v _2914_/ZN (XNOR2_X1)
+   0.02    0.74 ^ _2915_/ZN (NAND3_X2)
+   0.02    0.75 v _2917_/ZN (NAND2_X1)
+   0.02    0.77 ^ _2921_/ZN (AOI21_X2)
+   0.00    0.77 ^ Result[19]$_DFFE_PN0P_/D (DFFR_X1)
+           0.77   data arrival time
+
+   0.70    0.70   clock core_clock (rise edge)
+   0.00    0.70   clock source latency
+   0.00    0.70 ^ clk (in)
+   0.06    0.76 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.05    0.81 ^ clkbuf_4_7_0_clk/Z (CLKBUF_X3)
+   0.00    0.81 ^ Result[19]$_DFFE_PN0P_/CK (DFFR_X1)
+   0.00    0.81   clock reconvergence pessimism
+  -0.03    0.78   library setup time
+           0.78   data required time
+---------------------------------------------------------
+           0.78   data required time
+          -0.77   data arrival time
+---------------------------------------------------------
+           0.00   slack (MET)
+
+
+
+==========================================================================
+global route report_checks -path_delay min reg to reg
+--------------------------------------------------------------------------
+Startpoint: cnt[2]$_DFFE_PN0P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: cnt[2]$_DFFE_PN0P_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.06    0.06 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.05    0.11 ^ clkbuf_4_2_0_clk/Z (CLKBUF_X3)
+   0.00    0.11 ^ cnt[2]$_DFFE_PN0P_/CK (DFFR_X1)
+   0.09    0.20 v cnt[2]$_DFFE_PN0P_/Q (DFFR_X1)
+   0.01    0.21 ^ _3297_/ZN (INV_X1)
+   0.01    0.23 v _3300_/ZN (OAI22_X1)
+   0.00    0.23 v cnt[2]$_DFFE_PN0P_/D (DFFR_X1)
+           0.23   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.06    0.06 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.05    0.11 ^ clkbuf_4_2_0_clk/Z (CLKBUF_X3)
+   0.00    0.11 ^ cnt[2]$_DFFE_PN0P_/CK (DFFR_X1)
+   0.00    0.11   clock reconvergence pessimism
+   0.01    0.12   library hold time
+           0.12   data required time
+---------------------------------------------------------
+           0.12   data required time
+          -0.23   data arrival time
+---------------------------------------------------------
+           0.11   slack (MET)
+
+
+
+==========================================================================
+global route critical path target clock latency max path
+--------------------------------------------------------------------------
+0.1086
+
+==========================================================================
+global route critical path target clock latency min path
+--------------------------------------------------------------------------
+0.1104
+
+==========================================================================
+global route critical path source clock latency min path
+--------------------------------------------------------------------------
+0.0000
+
+==========================================================================
+global route critical path delay
+--------------------------------------------------------------------------
+0.7749
+
+==========================================================================
+global route critical path slack
+--------------------------------------------------------------------------
+0.0018
+
+==========================================================================
+global route slack div critical path delay
+--------------------------------------------------------------------------
+0.232288
+
+==========================================================================
+global route report_power
+--------------------------------------------------------------------------
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             2.65e-03   8.69e-04   1.11e-05   3.53e-03  14.4%
+Combinational          9.38e-03   1.07e-02   4.31e-05   2.01e-02  81.8%
+Clock                  3.95e-04   5.38e-04   1.28e-06   9.34e-04   3.8%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.24e-02   1.21e-02   5.54e-05   2.46e-02 100.0%
+                          50.6%      49.2%       0.2%

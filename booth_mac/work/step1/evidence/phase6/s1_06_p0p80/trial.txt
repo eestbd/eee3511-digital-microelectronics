@@ -1,0 +1,2 @@
+variant=s1_06_p0p80
+period_ns=0.80

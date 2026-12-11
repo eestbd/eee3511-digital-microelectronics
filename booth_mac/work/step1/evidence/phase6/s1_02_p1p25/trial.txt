@@ -1,0 +1,2 @@
+variant=s1_02_p1p25
+period_ns=1.25

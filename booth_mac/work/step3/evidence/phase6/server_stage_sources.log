@@ -1,0 +1,22 @@
+﻿sha256sum: rtl/adder.v
+rtl/adder.v
+: FAILED open or read
+rtl/booth_enc.v
+: FAILED open or read
+rtl/booth_mac_seq.v
+: FAILED open or read
+tb/tb_booth_mac.v
+: FAILED open or read
+orfs/seq/config.mk
+: FAILED open or read
+: No such file or directory
+sha256sum: rtl/booth_enc.v
+: No such file or directory
+sha256sum: rtl/booth_mac_seq.v
+: No such file or directory
+sha256sum: tb/tb_booth_mac.v
+: No such file or directory
+sha256sum: orfs/seq/config.mk
+: No such file or directory
+sha256sum: WARNING: 5 listed files could not be read
+SSH_EXIT=1

@@ -1,0 +1,20 @@
+MANIFEST_PASS s2_02_p0p70 97/97
+EXACT_MAPPED_CELL _1746_ INV_X1 {'A': 'q[0]', 'ZN': '_0988_'}
+EXACT_MAPPED_CELL _1747_ INV_X1 {'A': 'q_prev', 'ZN': '_0989_'}
+EXACT_MAPPED_CELL _1748_ NAND2_X2 {'A1': '_0988_', 'A2': '_0989_', 'ZN': '_0990_'}
+EXACT_MAPPED_CELL _1749_ NAND2_X4 {'A1': 'q[0]', 'A2': 'q_prev', 'ZN': '_0991_'}
+EXACT_MAPPED_CELL _1750_ NAND2_X4 {'A1': '_0990_', 'A2': '_0991_', 'ZN': '_0992_'}
+EXACT_MAPPED_CELL _1751_ INV_X4 {'A': '_0992_', 'ZN': '_0993_'}
+BOOLEAN_IDENTITY _0993_ = (q[0] | q_prev) & ~(q[0] & q_prev) = q[0] XOR q_prev
+EXACT_MAPPED_CELL _2386_ INV_X8 {'A': 'op_r[0]', 'ZN': '_1596_'}
+EXACT_MAPPED_CELL _2388_ NAND2_X4 {'A1': '_1596_', 'A2': 'op_r[1]', 'ZN': '_1598_'}
+EXACT_MAPPED_CELL place325 BUF_X4 {'A': '_1598_', 'Z': 'net325'}
+BOOLEAN_IDENTITY net325 = ~(~op_r[0] & op_r[1]) = !sub_final
+EXACT_MAPPED_CELL place298 BUF_X4 {'A': '_0513_', 'Z': 'net298'}
+EXACT_MAPPED_CELL _2787_ NAND4_X4 {'A1': '_0503_', 'A2': 'net69', 'A3': 'net315', 'A4': '_0506_', 'ZN': '_0513_'}
+Late broadcast next D-stage net; not assigned an isolated RTL saturation flag.
+IMMEDIATE_FANOUT _0993_ 25 {('NAND2_X1', 'A1'): 24, ('NAND3_X1', 'A1'): 1}
+IMMEDIATE_FANOUT net325 14 {('NAND2_X1', 'A1'): 4, ('NAND2_X2', 'A1'): 3, ('XNOR2_X2', 'A'): 2, ('XNOR2_X1', 'A'): 3, ('OAI21_X1', 'B1'): 1, ('OAI21_X1', 'B2'): 1}
+IMMEDIATE_FANOUT net298 22 {('NAND3_X2', 'A2'): 11, ('NAND3_X1', 'A2'): 9, ('NAND3_X1', 'A3'): 2}
+REACHABLE_REG_PINS net298 3 cell levels 22 [('Result[0]$_DFFE_PN0P_', 'D'), ('Result[10]$_DFFE_PN0P_', 'D'), ('Result[11]$_DFFE_PN0P_', 'D'), ('Result[12]$_DFFE_PN0P_', 'D'), ('Result[13]$_DFFE_PN0P_', 'D'), ('Result[14]$_DFFE_PN0P_', 'D'), ('Result[15]$_DFFE_PN0P_', 'D'), ('Result[16]$_DFFE_PN0P_', 'D'), ('Result[17]$_DFFE_PN0P_', 'D'), ('Result[1]$_DFFE_PN0P_', 'D'), ('Result[22]$_DFFE_PN0P_', 'D'), ('Result[2]$_DFFE_PN0P_', 'D'), ('Result[36]$_DFFE_PN0P_', 'D'), ('Result[37]$_DFFE_PN0P_', 'D'), ('Result[38]$_DFFE_PN0P_', 'D'), ('Result[3]$_DFFE_PN0P_', 'D'), ('Result[4]$_DFFE_PN0P_', 'D'), ('Result[5]$_DFFE_PN0P_', 'D'), ('Result[6]$_DFFE_PN0P_', 'D'), ('Result[7]$_DFFE_PN0P_', 'D'), ('Result[8]$_DFFE_PN0P_', 'D'), ('Result[9]$_DFFE_PN0P_', 'D')]
+SELECTED CONTROL CONES PASS

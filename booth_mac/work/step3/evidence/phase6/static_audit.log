@@ -1,0 +1,12 @@
+SCOPE rtl/adder.v: parent=7bfecff3a9aecd4b2d85f11f670a4aa00cf216cfd72b8fccbec19a6ab14ef465 candidate=7bfecff3a9aecd4b2d85f11f670a4aa00cf216cfd72b8fccbec19a6ab14ef465
+SCOPE rtl/booth_enc.v: parent=eaf9cd550dd97b586b98c272727eebf552751dd5da07098ed2a9c2eeb77b72a1 candidate=eaf9cd550dd97b586b98c272727eebf552751dd5da07098ed2a9c2eeb77b72a1
+SCOPE rtl/booth_mac_seq.v: parent=ed3fe28a2e7e782b15a200d1b5f62520ef7b3b54eed590b3c6b424da3d04d83e candidate=722b5001f52968ea2cc5e355f41858c87a03d6eb87988d83c7eda6ee4d21c91f
+SCOPE tb/tb_booth_mac.v: parent=231c28316cc29d0b651ba488aea3497c5c12c5654e6206dfd202801255d6b77a candidate=231c28316cc29d0b651ba488aea3497c5c12c5654e6206dfd202801255d6b77a
+SCOPE orfs/seq/config.mk: parent=54d7925d821d648253a04caf90ac0fa56850bd1813eba8340c3b6844b7d2ba98 candidate=54d7925d821d648253a04caf90ac0fa56850bd1813eba8340c3b6844b7d2ba98
+SCOPE orfs/seq/constraint.sdc: parent=c161819973779ba5d14067c3624f14508269f482aadaf1171099429dc9b2ccd3 candidate=c161819973779ba5d14067c3624f14508269f482aadaf1171099429dc9b2ccd3
+SOURCE_SCOPE_PASS interface and FSM identical, adder/encoder/CALC/final combinational cones unchanged; only top changed; 5/5 other inputs preserved.
+SOURCE_SCHEDULE_PASS exact E0 group initialization, E1..E7 group update, E8 widened final latch, E9 saturation/commit mapped source; async reset unchanged plus new latch; top + only counter; no forbidden operators.
+ALGEBRA_E0 symbolic integer identity verified for 262144 signed A/code combinations (not HDL simulation).
+ALGEBRA_RADIX4 exact reconstruction verified for all 65536 B words; one group per E0..E7, E8 no group, E9 commit, E10 next acceptance.
+ALGEBRA_WIDE 17-bit -A covers +/-32768, sign extension before doubling covers +65536; 41-bit sum/sub covers 40-bit previous result +/- every signed 16x16 product.
+STEP3_STATIC_AUDIT_PASS (scope/source/algebra only; functional/physical execution separate).

@@ -1,0 +1,15 @@
+drwx------. 2 DM26_060 DM26_060 10 12월  7 21:43 evidence/phase6_step1
+drwx------. 2 DM26_060 DM26_060 10 12월  7 21:43 step1_work
+rtl/adder.v: OK
+rtl/booth_enc.v: OK
+rtl/booth_mac_seq.v: OK
+tb/tb_booth_mac.v: OK
+orfs/seq/config.mk: OK
+tb_step0_units.v: OK
+tb_block_cla.v: OK
+server_run_functional_step1.sh: OK
+reference/constraint_parent.sdc: OK
+expected_step1_inputs.sha256: OK
+5d0a47c0acf76ff2558d427904d9abff0cea574ed3601cfaf7ec22591f029929  server_flow_step1.sh
+STAGE_OK
+SSH_EXIT=0

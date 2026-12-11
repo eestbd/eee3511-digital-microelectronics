@@ -1,0 +1,151 @@
+﻿DM26_060
+2026-12-07T22:44:57+0900
+   PID   PPID STAT COMMAND
+130761 130751 S    sshd
+130765 130761 Ss   bash
+130784 130765 R    ps
+700 .
+700 step2_work
+README.md: 성공
+rtl/adder.v: 성공
+rtl/booth_enc.v: 성공
+rtl/booth_mac_seq.v: 성공
+tb/tb_booth_mac.v: 성공
+orfs/seq/config.mk: 성공
+orfs/seq/constraint.sdc: 성공
+evidence/phase4/tb_step0_units.v: 성공
+evidence/phase4/server_run_suite.sh: 성공
+rtl/adder.v: 성공
+rtl/booth_enc.v: 성공
+rtl/booth_mac_seq.v: 성공
+tb/tb_booth_mac.v: 성공
+orfs/seq/config.mk: 성공
+./6_final.gds: 성공
+./6_finish.rpt: 성공
+./6_report.json: 성공
+./6_report.log: 성공
+./adder_changes.diff: 성공
+./artifact_checks.log: 성공
+./command.log: 성공
+./constraint_active.sdc: 성공
+./constraint_reverse_check.sdc: 성공
+./environment.log: 성공
+./expected_step2_inputs.sha256: 성공
+./expected_synthesis_source_paths.log: 성공
+./final_native/6_final.def: 성공
+./final_native/6_final.odb: 성공
+./final_native/6_final.sdc: 성공
+./final_native/6_final.spef: 성공
+./final_native/6_final.v: 성공
+./final_native_source_hashes.log: 성공
+./finished_at.txt: 성공
+./flow.log: 성공
+./functional_evidence_check.log: 성공
+./functional_gate.log: 성공
+./functional_manifest_hash.log: 성공
+./inputs/orfs/seq/config.mk: 성공
+./inputs/orfs/seq/constraint.sdc: 성공
+./inputs/rtl/adder.v: 성공
+./inputs/rtl/booth_enc.v: 성공
+./inputs/rtl/booth_mac_seq.v: 성공
+./inputs/server_flow_step2.sh: 성공
+./inputs/tb/tb_booth_mac.v: 성공
+./inputs_sha256.log: 성공
+./make_exit.txt: 성공
+./native_source_hashes.log: 성공
+./own_jobs_after.log: 성공
+./own_jobs_before.log: 성공
+./own_orfs_jobs_before.txt: 성공
+./own_orfs_jobs_prelaunch.txt: 성공
+./parent_archive_check.log: 성공
+./period.log: 성공
+./phase4_source_check.log: 성공
+./prelaunch_source_check.log: 성공
+./reference_check.log: 성공
+./runner.exit.txt: 성공
+./sdc_changes.diff: 성공
+./seal_copy_exit.txt: 성공
+./source_check.log: 성공
+./stage_logs/1_1_yosys_canonicalize.log: 성공
+./stage_logs/1_2_yosys.log: 성공
+./stage_logs/2_1_floorplan.json: 성공
+./stage_logs/2_1_floorplan.log: 성공
+./stage_logs/2_2_floorplan_macro.json: 성공
+./stage_logs/2_2_floorplan_macro.log: 성공
+./stage_logs/2_3_floorplan_tapcell.json: 성공
+./stage_logs/2_3_floorplan_tapcell.log: 성공
+./stage_logs/2_4_floorplan_pdn.json: 성공
+./stage_logs/2_4_floorplan_pdn.log: 성공
+./stage_logs/3_1_place_gp_skip_io.json: 성공
+./stage_logs/3_1_place_gp_skip_io.log: 성공
+./stage_logs/3_2_place_iop.json: 성공
+./stage_logs/3_2_place_iop.log: 성공
+./stage_logs/3_3_place_gp.json: 성공
+./stage_logs/3_3_place_gp.log: 성공
+./stage_logs/3_4_place_resized.json: 성공
+./stage_logs/3_4_place_resized.log: 성공
+./stage_logs/3_5_place_dp.json: 성공
+./stage_logs/3_5_place_dp.log: 성공
+./stage_logs/4_1_cts.json: 성공
+./stage_logs/4_1_cts.log: 성공
+./stage_logs/5_1_grt.json: 성공
+./stage_logs/5_1_grt.log: 성공
+./stage_logs/5_2_route.json: 성공
+./stage_logs/5_2_route.log: 성공
+./stage_logs/5_3_fillcell.json: 성공
+./stage_logs/5_3_fillcell.log: 성공
+./stage_logs/6_1_fill.json: 성공
+./stage_logs/6_1_fill.log: 성공
+./stage_logs/6_1_merge.log: 성공
+./stage_logs/6_report.json: 성공
+./stage_logs/6_report.log: 성공
+./stage_reports/2_floorplan_final.rpt: 성공
+./stage_reports/3_detailed_place.rpt: 성공
+./stage_reports/3_global_place.rpt: 성공
+./stage_reports/3_resizer.rpt: 성공
+./stage_reports/4_cts_final.rpt: 성공
+./stage_reports/5_global_route.rpt: 성공
+./stage_reports/5_route_drc.rpt: 성공
+./stage_reports/6_finish.rpt: 성공
+./stage_reports/drt_antennas.log: 성공
+./stage_reports/grt_antennas.log: 성공
+./stage_reports/synth_check.txt: 성공
+./stage_reports/synth_stat.txt: 성공
+./started_at.txt: 성공
+./synth_netlist/1_2_yosys.v: 성공
+./synth_netlist/1_synth.v: 성공
+./synthesis_source_paths.log: 성공
+./tee_exit.txt: 성공
+./trial.txt: 성공
+/home/DM26_060/booth_mac/step2_work/orfs/seq/results/nangate45/booth_mac_seq/s2_02_p0p70/6_final.gds: 성공
+/home/DM26_060/booth_mac/step2_work/orfs/seq/reports/nangate45/booth_mac_seq/s2_02_p0p70/6_finish.rpt: 성공
+/home/DM26_060/booth_mac/step2_work/orfs/seq/logs/nangate45/booth_mac_seq/s2_02_p0p70/6_report.log: 성공
+/home/DM26_060/booth_mac/step2_work/orfs/seq/logs/nangate45/booth_mac_seq/s2_02_p0p70/6_report.json: 성공
+/home/DM26_060/booth_mac/step2_work/orfs/seq/results/nangate45/booth_mac_seq/s2_02_p0p70/6_final.odb: 성공
+/home/DM26_060/booth_mac/step2_work/orfs/seq/results/nangate45/booth_mac_seq/s2_02_p0p70/6_final.sdc: 성공
+/home/DM26_060/booth_mac/step2_work/orfs/seq/results/nangate45/booth_mac_seq/s2_02_p0p70/6_final.spef: 성공
+/home/DM26_060/booth_mac/step2_work/orfs/seq/results/nangate45/booth_mac_seq/s2_02_p0p70/6_final.v: 성공
+/home/DM26_060/booth_mac/step2_work/orfs/seq/results/nangate45/booth_mac_seq/s2_02_p0p70/6_final.def: 성공
+./command.log: 성공
+./critical_paths.log: 성공
+./critical_paths.tcl: 성공
+./inputs_sha256.log: 성공
+./own_jobs_before.log: 성공
+./raw_trial_hash_check.log: 성공
+./runner.exit.txt: 성공
+./sta_exit.txt: 성공
+./tool_version.txt: 성공
+c161819973779ba5d14067c3624f14508269f482aadaf1171099429dc9b2ccd3  step2_work/orfs/seq/constraint.sdc
+eb1af3c0aee28218d8c0547fd4258fe6d7b0164dc66132ecbdeb80774502b4ce  evidence/phase6_step2/s2_02_p0p70/evidence.sha256
+OPENROAD: /home/OpenROAD-flow-scripts/tools/OpenROAD
+/home/OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+/home/OpenROAD-flow-scripts/tools/install/yosys/bin/yosys
+/usr/bin/klayout
+v2.0-24135-gb57dad1 
+Yosys 0.57 (git sha1 3aca86049, g++ 11.2.1 -fPIC -O3)
+KLayout 0.30.4
+STEP3_COLLISION_CHECK
+Filesystem                   Size  Used Avail Use% Mounted on
+/dev/mapper/vg_home-lv_home   30T 1011G   29T   4% /home
+STEP3_PREFLIGHT_OK
+SSH_EXIT=0

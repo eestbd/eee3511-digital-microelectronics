@@ -1,0 +1,12 @@
+Raw actual VCD: booth_mac\work\step3\evidence\phase6\functional\tb.vcd
+SHA256: 3023daaece432903b721ceb35cfd5eaebb73ef03e8395290dc1e07664e41c4e1
+Timescale: 1ps; last timestamp: 236.000 ns
+Signals: {'clk': 'tb_booth_mac.clk', 'rst_n': 'tb_booth_mac.rst_n', 'in_valid': 'tb_booth_mac.in_valid', 'op': 'tb_booth_mac.op', 'A': 'tb_booth_mac.A', 'B': 'tb_booth_mac.B', 'Result': 'tb_booth_mac.Result', 'out_valid': 'tb_booth_mac.out_valid', 'state': 'tb_booth_mac.dut.state', 'cnt': 'tb_booth_mac.dut.cnt', 'R': 'tb_booth_mac.dut.R', 'S': 'tb_booth_mac.dut.S', 'q': 'tb_booth_mac.dut.q', 'q_prev': 'tb_booth_mac.dut.q_prev', 'final_sum_r': 'tb_booth_mac.dut.final_sum_r'}
+Pre samples: strictly before rising timestamp; post samples: final value at timestamp. Multiple delta updates within one timestamp are settled, not separately observable.
+Accepted rising edges (ns): ['25.000', '125.000']
+out_valid rising transitions (ns): ['115.000', '215.000']
+Observed Result after E9/E19: 81, 91
+Observed R after E0..E10: [-3, -15, 81, 81, 81, 81, 81, 81, 81, 81, 2]
+Observed final_sum_r after E8/E18: 81, 91
+Step3-specific E0..E7 radix-4 partial sums and shift/window registers, E8 final_sum_r capture/hold; same external checks.
+PASS 303 FAIL 0 TOTAL 303
